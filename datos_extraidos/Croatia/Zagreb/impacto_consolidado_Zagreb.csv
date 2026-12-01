@@ -1,0 +1,9 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,24000.0,0.0,0.0,DAMAGED_UNITS,45.365844,15.657521
+M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,513.0,0.0,0.0,DAMAGED_UNITS,45.365844,15.657521
+M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,214.0,0.0,0.0,DAMAGED_UNITS,45.365844,15.657521
+M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,364.0,0.0,0.0,DAMAGED_UNITS,45.365844,15.657521
+M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,909.0,0.0,0.0,DAMAGED_UNITS,45.365844,15.657521
+M5.1_Zagreb,City of Zagreb,City of Zagreb,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,22811.0,0.0,0.0,DAMAGED_UNITS,45.80395,15.952725
+M5.1_Zagreb,Zagreb County,Zagreb County,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,445.0,0.0,0.0,DAMAGED_UNITS,45.740272,16.072248
+M5.1_Zagreb,Krapina-Zagorje County,Krapina-Zagorje County,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,744.0,0.0,0.0,DAMAGED_UNITS,46.224714,15.679292

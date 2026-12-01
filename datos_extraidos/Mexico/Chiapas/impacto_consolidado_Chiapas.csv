@@ -1,0 +1,61 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M8.2_Chiapas,Chiapas,Chiapas,,EID,0.0,0.0,0.0,58168.0,0.0,22340.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,EID,0.0,0.0,0.0,2736.0,0.0,335.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,EID,0.0,0.0,0.0,41513.0,0.0,33081.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,EID,0.0,0.0,0.0,80851.0,0.0,692.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Veracruz de Ignacio de la Llave,Veracruz de Ignacio de la Llave,,EID,0.0,0.0,0.0,25661.0,0.0,20.0,DAMAGED_UNITS_COLLAPSED_UNITS,19.333333,-96.666667
+M8.2_Chiapas,México,México,,EID,0.0,0.0,0.0,248.0,0.0,6.0,DAMAGED_UNITS_COLLAPSED_UNITS,19.320772,-99.151468
+M8.2_Chiapas,Tabasco,Tabasco,,EID,0.0,0.0,0.0,163.0,0.0,0.0,DAMAGED_UNITS,17.999929,-92.668166
+M8.2_Chiapas,Hidalgo,Hidalgo,,EID,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,20.5,-99.0
+M8.2_Chiapas,Guanajuato,Guanajuato,,EID,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,20.9877,-101.0
+M8.2_Chiapas,Chiapas,Chiapas,,Wikipedia,0.0,0.0,0.0,41000.0,0.0,0.0,DAMAGED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Verisk,0.0,0.0,0.0,37000.0,0.0,18000.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Verisk,0.0,0.0,0.0,12000.0,0.0,971.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Noticieros_2019,0.0,0.0,0.0,60000.0,0.0,0.0,DAMAGED_UNITS,17.0,-96.5
+M8.2_Chiapas,Chiapas,Chiapas,,Mexico_News_2020,0.0,0.0,0.0,46000.0,0.0,0.0,DAMAGED_UNITS,16.5,-92.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Lingling_Ye_et_al_2017_a,0.0,0.0,0.0,17000.0,0.0,0.0,DAMAGED_UNITS,17.0,-96.5
+M8.2_Chiapas,Chiapas,Chiapas,,ELORBE_2017,0.0,0.0,0.0,41569.0,0.0,16796.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,EL_Universal_2017,0.0,0.0,0.0,37023.0,0.0,17963.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Adrian_Pozos_Estrada_et_al_2019,0.0,0.0,0.0,38095.0,0.0,26949.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Chiapas,Chiapas,,Adrian_Pozos_Estrada_et_al_2019,0.0,0.0,0.0,46773.0,0.0,14073.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Adrian_Pozos_Estrada_et_al_2019,0.0,0.0,0.0,0.0,0.0,22.0,COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Adrian_Pozos_Estrada_et_al_2019,0.0,0.0,0.0,46.0,0.0,8.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Boletin_ERNterate_DanosSismo_070917,0.0,0.0,0.0,460.0,0.0,0.0,DAMAGED_UNITS,17.0,-96.5
+M8.2_Chiapas,Tabasco,Tabasco,,Boletin_ERNterate_DanosSismo_070917,0.0,0.0,0.0,163.0,0.0,0.0,DAMAGED_UNITS,17.999929,-92.668166
+M8.2_Chiapas,Oaxaca,Oaxaca,,Boletin_ERNterate_DanosSismo_070917,0.0,0.0,0.0,0.0,0.0,9200.0,COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Chiapas,Chiapas,,Caritasancristobal_2017,0.0,0.0,0.0,58168.0,0.0,22340.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Caritasancristobal_2017,0.0,0.0,0.0,1534.0,0.0,86.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Caritasancristobal_2017,0.0,0.0,0.0,71.0,0.0,0.0,DAMAGED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Caritasancristobal_2017,0.0,0.0,0.0,411.0,0.0,0.0,DAMAGED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Caritasancristobal_2017,0.0,0.0,0.0,194.0,0.0,0.0,DAMAGED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Caritasancristobal_2017,0.0,0.0,0.0,658.0,0.0,0.0,DAMAGED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Chiapas_Support_Committee_2018,0.0,0.0,0.0,32700.0,0.0,14073.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,Chiapas_Support_Committee_2017,0.0,0.0,0.0,41569.0,0.0,16796.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Chiapas,Chiapas,,ChiapasParalelo_2017,0.0,0.0,0.0,41569.0,0.0,16796.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Oaxaca,Oaxaca,,Edan_sismo_1230h_12sep2017,0.0,0.0,0.0,4715.0,0.0,6380.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.0,-96.5
+M8.2_Chiapas,Chiapas,Chiapas,,Edan_sismo_1230h_12sep2017,0.0,0.0,0.0,34621.0,0.0,6012.0,DAMAGED_UNITS_COLLAPSED_UNITS,16.5,-92.5
+M8.2_Chiapas,Villaflores,Chiapas,,Wikipedia,0.0,0.0,0.0,5466.0,0.0,0.0,DAMAGED_UNITS,16.375502,-93.358933
+M8.2_Chiapas,Jiquipilas,Chiapas,,Wikipedia,0.0,0.0,0.0,5115.0,0.0,0.0,DAMAGED_UNITS,16.574976,-93.605654
+M8.2_Chiapas,Tonalá,Chiapas,,Wikipedia,0.0,0.0,0.0,4439.0,0.0,0.0,DAMAGED_UNITS,15.982436,-93.697038
+M8.2_Chiapas,La Concordia,Chiapas,,Wikipedia,0.0,0.0,0.0,4436.0,0.0,0.0,DAMAGED_UNITS,16.117823,-92.690791
+M8.2_Chiapas,Arriaga,Chiapas,,Wikipedia,0.0,0.0,0.0,4382.0,0.0,0.0,DAMAGED_UNITS,16.254951,-93.894988
+M8.2_Chiapas,Cintalapa,Chiapas,,Wikipedia,0.0,0.0,0.0,3747.0,0.0,0.0,DAMAGED_UNITS,16.752245,-93.832802
+M8.2_Chiapas,Villa Corzo,Chiapas,,Wikipedia,0.0,0.0,0.0,3722.0,0.0,0.0,DAMAGED_UNITS,16.063189,-93.265002
+M8.2_Chiapas,Pijijiapan,Chiapas,,Wikipedia,0.0,0.0,0.0,3232.0,0.0,0.0,DAMAGED_UNITS,15.653674,-93.136625
+M8.2_Chiapas,Tuxtla Gutiérrez,Chiapas,,Wikipedia,0.0,0.0,0.0,3132.0,0.0,0.0,DAMAGED_UNITS,16.753801,-93.115959
+M8.2_Chiapas,Ángel Albino Corzo,Chiapas,,Wikipedia,0.0,0.0,0.0,2251.0,0.0,0.0,DAMAGED_UNITS,15.758764,-92.689549
+M8.2_Chiapas,Mapastepec,Chiapas,,Wikipedia,0.0,0.0,0.0,1297.0,0.0,0.0,DAMAGED_UNITS,15.446882,-92.915376
+M8.2_Chiapas,Huehuetán,Chiapas,,Wikipedia,0.0,0.0,0.0,1155.0,0.0,0.0,DAMAGED_UNITS,15.021716,-92.42867
+M8.2_Chiapas,Chiapa de Corzo,Chiapas,,Wikipedia,0.0,0.0,0.0,1008.0,0.0,0.0,DAMAGED_UNITS,16.601322,-92.996816
+M8.2_Chiapas,Acapetahua,Chiapas,,Wikipedia,0.0,0.0,0.0,950.0,0.0,0.0,DAMAGED_UNITS,15.22241,-92.766507
+M8.2_Chiapas,Ocozocoautla de Espinosa,Chiapas,,Wikipedia,0.0,0.0,0.0,862.0,0.0,0.0,DAMAGED_UNITS,16.793143,-93.456964
+M8.2_Chiapas,Chicomuselo,Chiapas,,Wikipedia,0.0,0.0,0.0,843.0,0.0,0.0,DAMAGED_UNITS,15.793552,-92.419266
+M8.2_Chiapas,Montecristo de Guerrero,Chiapas,,Wikipedia,0.0,0.0,0.0,786.0,0.0,0.0,DAMAGED_UNITS,15.677837,-92.661631
+M8.2_Chiapas,Acacoyagua,Chiapas,,Wikipedia,0.0,0.0,0.0,744.0,0.0,0.0,DAMAGED_UNITS,15.406058,-92.697294
+M8.2_Chiapas,Venustiano Carranza,Chiapas,,Wikipedia,0.0,0.0,0.0,703.0,0.0,0.0,DAMAGED_UNITS,16.308984,-92.637935
+M8.2_Chiapas,Pijijiapan,Chiapas,,Chiapas_Support_Committee_2017,0.0,0.0,0.0,2100.0,0.0,0.0,DAMAGED_UNITS,15.653674,-93.136625
+M8.2_Chiapas,Arriaga,Chiapas,,Chiapas_Support_Committee_2017,0.0,0.0,0.0,4300.0,0.0,0.0,DAMAGED_UNITS,16.254951,-93.894988
+M8.2_Chiapas,Tonalá,Chiapas,,Chiapas_Support_Committee_2017,0.0,0.0,0.0,4700.0,0.0,0.0,DAMAGED_UNITS,15.982436,-93.697038
+M8.2_Chiapas,Pijijiapan,Chiapas,,ChiapasParalelo_2017,0.0,0.0,0.0,2100.0,0.0,0.0,DAMAGED_UNITS,15.653674,-93.136625
+M8.2_Chiapas,Arriaga,Chiapas,,ChiapasParalelo_2017,0.0,0.0,0.0,4300.0,0.0,0.0,DAMAGED_UNITS,16.254951,-93.894988
+M8.2_Chiapas,Tonalá,Chiapas,,ChiapasParalelo_2017,0.0,0.0,0.0,4700.0,0.0,0.0,DAMAGED_UNITS,15.982436,-93.697038

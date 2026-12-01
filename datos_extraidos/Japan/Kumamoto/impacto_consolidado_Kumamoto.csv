@@ -1,0 +1,12 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M7.0_Kumamoto,Yamaguchi,Yamaguchi,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,34.237961,131.587385
+M7.0_Kumamoto,Fukuoka,Fukuoka,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,255.0,0.0,0.0,DAMAGED_UNITS,33.625124,130.618002
+M7.0_Kumamoto,Saga,Saga,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,33.218541,130.129658
+M7.0_Kumamoto,Nagasaki,Nagasaki,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,33.115468,129.787434
+M7.0_Kumamoto,Kumamoto,Kumamoto,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,181372.0,0.0,8688.0,DAMAGED_UNITS_COLLAPSED_UNITS,32.645047,130.634134
+M7.0_Kumamoto,Oita,Oita,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,8284.0,0.0,9.0,DAMAGED_UNITS_COLLAPSED_UNITS,33.239386,131.609652
+M7.0_Kumamoto,Miyazaki,Miyazaki,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,32.097681,131.294542
+M7.0_Kumamoto,Kumamoto,Kumamoto,Public buildings,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,439.0,0.0,0.0,DAMAGED_UNITS,32.645047,130.634134
+M7.0_Kumamoto,Saga,Saga,Other non-residential buildings,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,33.218541,130.129658
+M7.0_Kumamoto,Kumamoto,Kumamoto,Other non-residential buildings,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,10943.0,0.0,0.0,DAMAGED_UNITS,32.645047,130.634134
+M7.0_Kumamoto,Oita,Oita,Other non-residential buildings,Japan_Cabinet_Office_Emergency_Disaster_Management_2017,0.0,0.0,0.0,61.0,0.0,0.0,DAMAGED_UNITS,33.239386,131.609652

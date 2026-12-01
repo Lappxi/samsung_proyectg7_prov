@@ -1,0 +1,97 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",CR/LFINF,Building_Research_Institute_1996 - Buildings Contractor Society,433.0,0.0,1317.0,161.0,63.0,33.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",Precast CR,Building_Research_Institute_1996 - Buildings Contractor Society,3.0,0.0,15.0,2.0,1.0,0.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",SRC (Steel and RC),Building_Research_Institute_1996 - Buildings Contractor Society,62.0,0.0,250.0,72.0,26.0,19.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",S (Steel),Building_Research_Institute_1996 - Buildings Contractor Society,201.0,0.0,401.0,93.0,48.0,9.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",Wood,Building_Research_Institute_1996 - Buildings Contractor Society,28.0,0.0,26.0,7.0,6.0,3.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",Combined,Building_Research_Institute_1996 - Buildings Contractor Society,60.0,0.0,82.0,29.0,9.0,3.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,"Hyogo, Osaka, Kyoto","Hyogo, Osaka, Kyoto",Unknown,Building_Research_Institute_1996 - Buildings Contractor Society,48.0,0.0,71.0,13.0,8.0,0.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.873422,135.376755
+M6.9_Kobe,Hyogo,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,64.0,11828.0,0.0,340.0,0.0,355.0,X_SAFE_DAMAGED_FATAL,34.914934,134.860666
+M6.9_Kobe,Hyogo,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,21.0,4234.0,0.0,979.0,0.0,643.0,X_SAFE_DAMAGED_FATAL,34.914934,134.860666
+M6.9_Kobe,Hyogo,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,32.0,5195.0,0.0,7033.0,0.0,5222.0,X_SAFE_DAMAGED_FATAL,34.914934,134.860666
+M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,CR/LFINF,Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,18.0,0.0,71.0,60.0,153.0,214.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
+M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,SRC (Steel and RC),Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,0.0,0.0,6.0,9.0,17.0,10.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
+M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,S (Steel),Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,7.0,0.0,86.0,49.0,131.0,43.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
+M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,Wood,Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,21.0,0.0,16.0,11.0,65.0,49.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
+M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,Combined,Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,1.0,0.0,13.0,10.0,21.0,21.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
+M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,Unknown,Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,118.0,0.0,3.0,4.0,2.0,2.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
+M6.9_Kobe,Akashi City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,303.0,0.0,10.0,0.0,2.0,X_SAFE_DAMAGED_FATAL,34.651818,134.995287
+M6.9_Kobe,"Tarumi-ku, Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,38.0,6327.0,0.0,224.0,0.0,274.0,X_SAFE_DAMAGED_FATAL,34.679642,135.172422
+M6.9_Kobe,Ashiya City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,14.0,612.0,0.0,31.0,0.0,24.0,X_SAFE_DAMAGED_FATAL,34.727021,135.304095
+M6.9_Kobe,Nishinomiya City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,6.0,2799.0,0.0,46.0,0.0,43.0,X_SAFE_DAMAGED_FATAL,34.732054,135.324474
+M6.9_Kobe,Takarazuka City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,506.0,0.0,7.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.799483,135.360153
+M6.9_Kobe,Itami City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,661.0,0.0,13.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.782478,135.417251
+M6.9_Kobe,Amagasaki City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,91.0,0.0,5.0,0.0,8.0,X_SAFE_DAMAGED_FATAL,34.724963,135.435569
+M6.9_Kobe,Kawanishi City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,274.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.830183,135.417219
+M6.9_Kobe,Awaji City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,21.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.439694,134.914971
+M6.9_Kobe,Hokudan,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,20.0,0.0,2.0,0.0,2.0,X_SAFE_DAMAGED_FATAL,34.519668,134.888012
+M6.9_Kobe,Higashiura,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,25.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.548478,134.986762
+M6.9_Kobe,Ichinomiya,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,24.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.440456,134.872301
+M6.9_Kobe,Tsuna,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,37.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
+M6.9_Kobe,Sumoto City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,95.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.342951,134.895422
+M6.9_Kobe,Seidan,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,33.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.310545,134.748855
+M6.9_Kobe,Akashi City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,88.0,0.0,57.0,0.0,6.0,X_SAFE_DAMAGED_FATAL,34.651818,134.995287
+M6.9_Kobe,"Tarumi-ku, Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,14.0,1547.0,0.0,497.0,0.0,394.0,X_SAFE_DAMAGED_FATAL,34.679642,135.172422
+M6.9_Kobe,Ashiya City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,5.0,101.0,0.0,32.0,0.0,33.0,X_SAFE_DAMAGED_FATAL,34.727021,135.304095
+M6.9_Kobe,Nishinomiya City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,1000.0,0.0,200.0,0.0,114.0,X_SAFE_DAMAGED_FATAL,34.732054,135.324474
+M6.9_Kobe,Takarazuka City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,489.0,0.0,39.0,0.0,68.0,X_SAFE_DAMAGED_FATAL,34.799483,135.360153
+M6.9_Kobe,Itami City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,525.0,0.0,26.0,0.0,3.0,X_SAFE_DAMAGED_FATAL,34.782478,135.417251
+M6.9_Kobe,Amagasaki City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,74.0,0.0,94.0,0.0,20.0,X_SAFE_DAMAGED_FATAL,34.724963,135.435569
+M6.9_Kobe,Kawanishi City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,265.0,0.0,27.0,0.0,3.0,X_SAFE_DAMAGED_FATAL,34.830183,135.417219
+M6.9_Kobe,Awaji City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,4.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.439694,134.914971
+M6.9_Kobe,Hokudan,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,9.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.519668,134.888012
+M6.9_Kobe,Higashiura,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,3.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.548478,134.986762
+M6.9_Kobe,Ichinomiya,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1.0,0.0,0.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.440456,134.872301
+M6.9_Kobe,Tsuna,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,24.0,0.0,4.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
+M6.9_Kobe,Sumoto City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,95.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.342951,134.895422
+M6.9_Kobe,Seidan,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,9.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.310545,134.748855
+M6.9_Kobe,Akashi City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,147.0,0.0,572.0,0.0,84.0,X_SAFE_DAMAGED_FATAL,34.651818,134.995287
+M6.9_Kobe,"Tarumi-ku, Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,10.0,1973.0,0.0,2624.0,0.0,3312.0,X_SAFE_DAMAGED_FATAL,34.679642,135.172422
+M6.9_Kobe,Ashiya City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,16.0,53.0,0.0,47.0,0.0,132.0,X_SAFE_DAMAGED_FATAL,34.727021,135.304095
+M6.9_Kobe,Nishinomiya City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,6.0,589.0,0.0,596.0,0.0,840.0,X_SAFE_DAMAGED_FATAL,34.732054,135.324474
+M6.9_Kobe,Takarazuka City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,437.0,0.0,342.0,0.0,148.0,X_SAFE_DAMAGED_FATAL,34.799483,135.360153
+M6.9_Kobe,Itami City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,352.0,0.0,221.0,0.0,50.0,X_SAFE_DAMAGED_FATAL,34.782478,135.417251
+M6.9_Kobe,Amagasaki City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,272.0,0.0,1923.0,0.0,519.0,X_SAFE_DAMAGED_FATAL,34.724963,135.435569
+M6.9_Kobe,Kawanishi City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1192.0,0.0,639.0,0.0,95.0,X_SAFE_DAMAGED_FATAL,34.830183,135.417219
+M6.9_Kobe,Awaji City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,4.0,0.0,0.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.439694,134.914971
+M6.9_Kobe,Hokudan,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,0.0,0.0,4.0,0.0,9.0,X_SAFE_DAMAGED_FATAL,34.519668,134.888012
+M6.9_Kobe,Higashiura,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,2.0,0.0,6.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.548478,134.986762
+M6.9_Kobe,Ichinomiya,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1.0,0.0,0.0,0.0,3.0,X_SAFE_DAMAGED_FATAL,34.440456,134.872301
+M6.9_Kobe,Tsuna,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,52.0,0.0,31.0,0.0,25.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
+M6.9_Kobe,Sumoto City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,119.0,0.0,27.0,0.0,2.0,X_SAFE_DAMAGED_FATAL,34.342951,134.895422
+M6.9_Kobe,Seidan,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,2.0,0.0,1.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.310545,134.748855
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Modern Timber Frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,18.0,1.0,3.0,0.0,1.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Shinkabe/Okabe Traditional Timber Frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,2.0,4.0,9.0,8.0,35.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Structural Masonry,EEFIT report + Cambridge Earthquake Impact Database,0.0,0.0,0.0,0.0,0.0,1.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-5 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (pre-1981),EEFIT report + Cambridge Earthquake Impact Database,0.0,21.0,1.0,1.0,0.0,0.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,6-14 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (1981-1994),EEFIT report + Cambridge Earthquake Impact Database,0.0,16.0,2.0,4.0,2.0,0.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,3-7 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (1981-1994),EEFIT report + Cambridge Earthquake Impact Database,0.0,32.0,3.0,2.0,2.0,4.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-6 storey Steel Moment Resisting Frame (pre &,EEFIT report + Cambridge Earthquake Impact Database,0.0,6.0,2.0,3.0,2.0,2.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-3 storey Light Metal Frame (pre &,EEFIT report + Cambridge Earthquake Impact Database,0.0,8.0,6.0,6.0,3.0,2.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,Tarumi-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,6.0,789.0,0.0,13.0,0.0,12.0,X_SAFE_DAMAGED_FATAL,34.630552,135.056782
+M6.9_Kobe,Suma-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,336.0,0.0,17.0,0.0,24.0,X_SAFE_DAMAGED_FATAL,34.658631,135.133538
+M6.9_Kobe,Nagata-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,386.0,0.0,21.0,0.0,28.0,X_SAFE_DAMAGED_FATAL,34.66568,135.150866
+M6.9_Kobe,Hyogo-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,694.0,0.0,36.0,0.0,57.0,X_SAFE_DAMAGED_FATAL,34.680252,135.165752
+M6.9_Kobe,Chuo-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1241.0,0.0,29.0,0.0,38.0,X_SAFE_DAMAGED_FATAL,34.689712,135.194804
+M6.9_Kobe,Nada-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,20.0,1270.0,0.0,45.0,0.0,59.0,X_SAFE_DAMAGED_FATAL,34.712425,135.239598
+M6.9_Kobe,Higashinada-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,9.0,1611.0,0.0,63.0,0.0,56.0,X_SAFE_DAMAGED_FATAL,34.720242,135.265618
+M6.9_Kobe,Tarumi-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,252.0,0.0,27.0,0.0,6.0,X_SAFE_DAMAGED_FATAL,34.630552,135.056782
+M6.9_Kobe,Suma-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,132.0,0.0,36.0,0.0,29.0,X_SAFE_DAMAGED_FATAL,34.658631,135.133538
+M6.9_Kobe,Nagata-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,148.0,0.0,69.0,0.0,60.0,X_SAFE_DAMAGED_FATAL,34.66568,135.150866
+M6.9_Kobe,Hyogo-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,3.0,212.0,0.0,73.0,0.0,73.0,X_SAFE_DAMAGED_FATAL,34.680252,135.165752
+M6.9_Kobe,Chuo-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,241.0,0.0,114.0,0.0,79.0,X_SAFE_DAMAGED_FATAL,34.689712,135.194804
+M6.9_Kobe,Nada-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,276.0,0.0,97.0,0.0,72.0,X_SAFE_DAMAGED_FATAL,34.712425,135.239598
+M6.9_Kobe,Higashinada-ku,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,9.0,286.0,0.0,81.0,0.0,75.0,X_SAFE_DAMAGED_FATAL,34.720242,135.265618
+M6.9_Kobe,Tarumi-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,510.0,0.0,344.0,0.0,45.0,X_SAFE_DAMAGED_FATAL,34.630552,135.056782
+M6.9_Kobe,Suma-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,196.0,0.0,354.0,0.0,472.0,X_SAFE_DAMAGED_FATAL,34.658631,135.133538
+M6.9_Kobe,Nagata-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,435.0,0.0,636.0,0.0,686.0,X_SAFE_DAMAGED_FATAL,34.66568,135.150866
+M6.9_Kobe,Hyogo-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,273.0,0.0,354.0,0.0,487.0,X_SAFE_DAMAGED_FATAL,34.680252,135.165752
+M6.9_Kobe,Chuo-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,245.0,0.0,411.0,0.0,495.0,X_SAFE_DAMAGED_FATAL,34.689712,135.194804
+M6.9_Kobe,Nada-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,4.0,217.0,0.0,378.0,0.0,600.0,X_SAFE_DAMAGED_FATAL,34.712425,135.239598
+M6.9_Kobe,Higashinada-ku,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,97.0,0.0,146.0,0.0,525.0,X_SAFE_DAMAGED_FATAL,34.720242,135.265618
+M6.9_Kobe,Higashinada-ku,Hyogo,Steel,DPRI-Akamatsu-Morikawa + Cambridge Earthquake Impact Database,0.0,84.0,39.0,22.0,0.0,18.0,?_D0 + D1_D2_D3_D4 + D5,34.720242,135.265618
+M6.9_Kobe,Higashinada-ku,Hyogo,CR/LFINF,DPRI-Akamatsu-Morikawa + Cambridge Earthquake Impact Database,0.0,80.0,13.0,9.0,0.0,4.0,?_D0 + D1_D2_D3_D4 + D5,34.720242,135.265618
+M6.9_Kobe,Higashinada-ku,Hyogo,Wooden,DPRI-Akamatsu-Morikawa + Cambridge Earthquake Impact Database,0.0,159.0,151.0,162.0,0.0,478.0,?_D0 + D1_D2_D3_D4 + D5,34.720242,135.265618
+M6.9_Kobe,Higashinada-ku,Hyogo,Others,DPRI-Akamatsu-Morikawa + Cambridge Earthquake Impact Database,0.0,4.0,0.0,1.0,0.0,0.0,?_D0 + D1_D2_D3_D4 + D5,34.720242,135.265618
+M6.9_Kobe,Chuo-ku,Hyogo,CR/LFINF,DPRI-Fujiwara-Suzuki + Cambridge Earthquake Impact Database,0.0,412.0,295.0,188.0,93.0,55.0,SLIGHT_MINOR.1_MODERATE_SEVERE.1_COLLAPSE.1,34.689712,135.194804
+M6.9_Kobe,Chuo-ku,Hyogo,Steel,DPRI-Fujiwara-Suzuki + Cambridge Earthquake Impact Database,0.0,922.0,337.0,173.0,126.0,80.0,SLIGHT_MINOR.1_MODERATE_SEVERE.1_COLLAPSE.1,34.689712,135.194804

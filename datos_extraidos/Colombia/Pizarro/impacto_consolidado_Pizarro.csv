@@ -1,0 +1,32 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M7.2_Pizarro,Chocó,Chocó,,Reliefweb,0.0,0.0,0.0,835.0,0.0,200.0,DAMAGED_UNITS_COLLAPSED_UNITS,6.000008,-77.000009
+M7.2_Pizarro,Valle del Cauca,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,743.0,0.0,40.0,DAMAGED_UNITS_COLLAPSED_UNITS,3.698405,-76.5502
+M7.2_Pizarro,El Litoral del San Juan,Chocó,,Reliefweb,0.0,0.0,0.0,124.0,0.0,27.0,DAMAGED_UNITS_COLLAPSED_UNITS,4.269002,-76.986632
+M7.2_Pizarro,El Litoral del San Juan,Chocó,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,4.269002,-76.986632
+M7.2_Pizarro,El Litoral del San Juan,Chocó,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,4.269002,-76.986632
+M7.2_Pizarro,Bajo Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,437.0,0.0,101.0,DAMAGED_UNITS_COLLAPSED_UNITS,5.001818,-77.158045
+M7.2_Pizarro,Bajo Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,5.001818,-77.158045
+M7.2_Pizarro,Bajo Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,5.001818,-77.158045
+M7.2_Pizarro,Bajo Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,5.001818,-77.158045
+M7.2_Pizarro,Bajo Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,5.001818,-77.158045
+M7.2_Pizarro,Medio Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,249.0,0.0,72.0,DAMAGED_UNITS_COLLAPSED_UNITS,5.149298,-76.98588
+M7.2_Pizarro,Medio Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,5.149298,-76.98588
+M7.2_Pizarro,Medio Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,5.149298,-76.98588
+M7.2_Pizarro,Medio Baudó,Chocó,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,5.149298,-76.98588
+M7.2_Pizarro,Cali,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,610.0,0.0,0.0,DAMAGED_UNITS,3.410844,-76.581213
+M7.2_Pizarro,Cali,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,3.410844,-76.581213
+M7.2_Pizarro,Cali,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,3.410844,-76.581213
+M7.2_Pizarro,Buenaventura,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,91.0,0.0,37.0,DAMAGED_UNITS_COLLAPSED_UNITS,3.888193,-77.073832
+M7.2_Pizarro,Buenaventura,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,3.888193,-77.073832
+M7.2_Pizarro,El Cerrito,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,3.682918,-76.307149
+M7.2_Pizarro,Restrepo,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,3.822009,-76.522254
+M7.2_Pizarro,Restrepo,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,3.822009,-76.522254
+M7.2_Pizarro,Restrepo,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,3.822009,-76.522254
+M7.2_Pizarro,Zarzal,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,4.393943,-76.070647
+M7.2_Pizarro,Zarzal,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,4.393943,-76.070647
+M7.2_Pizarro,Zarzal,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,3.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,4.393943,-76.070647
+M7.2_Pizarro,Bugalagrande,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,4.213888,-76.157113
+M7.2_Pizarro,Bugalagrande,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,4.213888,-76.157113
+M7.2_Pizarro,Bugalagrande,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,4.213888,-76.157113
+M7.2_Pizarro,Calima,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,10.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,3.931819,-76.484241
+M7.2_Pizarro,Vijes,Valle del Cauca,,Reliefweb,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,3.7004,-76.442888

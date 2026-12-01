@@ -1,0 +1,38 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M6.9_Sikkim,Haa,Haa,,Royal_Government_Buthan_2011,0.0,0.0,1225.0,0.0,0.0,170.0,AFFECTED_UNITS_COLLAPSED_UNITS,14.74039,74.259398
+M6.9_Sikkim,Paro,Paro,,Royal_Government_Buthan_2011,0.0,0.0,2034.0,0.0,0.0,90.0,AFFECTED_UNITS_COLLAPSED_UNITS,31.324057,77.335639
+M6.9_Sikkim,Wangduephodrang,Wangduephodrang,,Royal_Government_Buthan_2011,0.0,0.0,54.0,0.0,0.0,2.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Samtse,Samtse,,Royal_Government_Buthan_2011,0.0,0.0,887.0,0.0,0.0,34.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Chhukha,Chhukha,,Royal_Government_Buthan_2011,0.0,0.0,889.0,0.0,0.0,9.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Gasa,Gasa,,Royal_Government_Buthan_2011,0.0,0.0,228.0,0.0,0.0,19.0,AFFECTED_UNITS_COLLAPSED_UNITS,12.946875,77.746969
+M6.9_Sikkim,Trongsa,Trongsa,,Royal_Government_Buthan_2011,0.0,0.0,61.0,0.0,0.0,9.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Bumthang,Bumthang,,Royal_Government_Buthan_2011,0.0,0.0,62.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Sarpang,Sarpang,,Royal_Government_Buthan_2011,0.0,0.0,56.0,0.0,0.0,5.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Samdrupjongkhar,Samdrupjongkhar,,Royal_Government_Buthan_2011,0.0,0.0,18.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Trashiyangtse,Trashiyangtse,,Royal_Government_Buthan_2011,0.0,0.0,383.0,0.0,0.0,7.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Lhuentse,Lhuentse,,Royal_Government_Buthan_2011,0.0,0.0,60.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Mongar,Mongar,,Royal_Government_Buthan_2011,0.0,0.0,460.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,28.103445,79.119253
+M6.9_Sikkim,Thimphu,Thimphu,,Royal_Government_Buthan_2011,0.0,0.0,185.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,27.503438,89.638831
+M6.9_Sikkim,Punakha,Punakha,,Royal_Government_Buthan_2011,0.0,0.0,708.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Tsirang,Tsirang,,Royal_Government_Buthan_2011,0.0,0.0,248.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Dagana,Dagana,,Royal_Government_Buthan_2011,0.0,0.0,117.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,31.530105,75.883095
+M6.9_Sikkim,Trashigang,Trashigang,,Royal_Government_Buthan_2011,0.0,0.0,215.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Pemagatshel,Pemagatshel,,Royal_Government_Buthan_2011,0.0,0.0,32.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Zhemgang,Zhemgang,,Royal_Government_Buthan_2011,0.0,0.0,43.0,0.0,0.0,0.0,AFFECTED_UNITS_COLLAPSED_UNITS,,
+M6.9_Sikkim,Sikkim,Sikkim,Residential,Government_of_Sikkim_2012,0.0,0.0,0.0,34159.0,0.0,0.0,DAMAGED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Governative buildings,Government_of_Sikkim_2012,0.0,0.0,0.0,1255.0,0.0,0.0,DAMAGED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Schools,Government_of_Sikkim_2012,0.0,0.0,0.0,759.0,0.0,0.0,DAMAGED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Hospitals,Government_of_Sikkim_2012,0.0,0.0,0.0,377.0,0.0,0.0,DAMAGED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Historic buildings,Government_of_Sikkim_2012,0.0,0.0,0.0,259.0,0.0,0.0,DAMAGED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Residential,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,14499.0,COLLAPSED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Schools,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,286.0,COLLAPSED_UNITS,27.601541,88.454597
+M6.9_Sikkim,Sikkim,Sikkim,Hospitals,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,30.0,COLLAPSED_UNITS,27.601541,88.454597
+M6.9_Sikkim,North District,Sikkim,Residential,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,6000.0,COLLAPSED_UNITS,27.666667,88.5
+M6.9_Sikkim,South District,Sikkim,Residential,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,820.0,COLLAPSED_UNITS,27.333333,88.416667
+M6.9_Sikkim,East District,Sikkim,Residential,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,6000.0,COLLAPSED_UNITS,27.333835,88.614658
+M6.9_Sikkim,West District,Sikkim,Residential,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,1679.0,COLLAPSED_UNITS,27.982085,88.684816
+M6.9_Sikkim,South District,Sikkim,Schools,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,21.0,COLLAPSED_UNITS,27.333333,88.416667
+M6.9_Sikkim,East District,Sikkim,Schools,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,201.0,COLLAPSED_UNITS,27.333835,88.614658
+M6.9_Sikkim,West District,Sikkim,Schools,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,64.0,COLLAPSED_UNITS,27.982085,88.684816
+M6.9_Sikkim,North District,Sikkim,Hospitals,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,7.0,COLLAPSED_UNITS,27.666667,88.5
+M6.9_Sikkim,East District,Sikkim,Hospitals,National_Institute_of_Disaster_Management_2011,0.0,0.0,0.0,0.0,0.0,23.0,COLLAPSED_UNITS,27.333835,88.614658

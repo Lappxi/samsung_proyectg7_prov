@@ -1,0 +1,5 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M5.5_Osaka,Kyoto,Kyoto,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2018,0.0,0.0,0.0,617.0,0.0,0.0,DAMAGED_UNITS,35.011575,135.768144
+M5.5_Osaka,Osaka,Osaka,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2018,0.0,0.0,0.0,7464.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,34.693757,135.501454
+M5.5_Osaka,Hyogo,Hyogo,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2018,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,34.914934,134.860666
+M5.5_Osaka,Nara,Nara,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2018,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,34.684544,135.804836

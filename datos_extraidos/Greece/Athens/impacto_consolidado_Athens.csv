@@ -1,0 +1,13 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M5.9_Athens,Acharnes,,Residential,CEQID/ESYE damage census 1,0.0,11964.0,0.0,7200.0,0.0,1340.0,Green_Yellow_Red,38.136996,23.766364
+M5.9_Athens,Ano Liosia,,Residential,CEQID/ESYE damage census 1,0.0,2605.0,0.0,3132.0,0.0,1107.0,Green_Yellow_Red,38.085057,23.705921
+M5.9_Athens,Aspropyrgos,,Residential,CEQID/ESYE damage census 1,0.0,4595.0,0.0,881.0,0.0,175.0,Green_Yellow_Red,38.081056,23.604274
+M5.9_Athens,Drapetsona,,Residential,CEQID/ESYE damage census 1,0.0,4351.0,0.0,611.0,0.0,154.0,Green_Yellow_Red,37.949093,23.62826
+M5.9_Athens,Eleusina,,Residential,CEQID/ESYE damage census 1,0.0,6790.0,0.0,1065.0,0.0,105.0,Green_Yellow_Red,38.047314,23.551331
+M5.9_Athens,Fyli,,Residential,CEQID/ESYE damage census 1,0.0,400.0,0.0,374.0,0.0,135.0,Green_Yellow_Red,38.103622,23.669378
+M5.9_Athens,Kamateron,,Residential,CEQID/ESYE damage census 1,0.0,4956.0,0.0,1410.0,0.0,140.0,Green_Yellow_Red,37.975565,23.734832
+M5.9_Athens,Kifisia,,Residential,CEQID/ESYE damage census 1,0.0,14084.0,0.0,1283.0,0.0,168.0,Green_Yellow_Red,38.073608,23.808224
+M5.9_Athens,Metamorfossi,,Residential,CEQID/ESYE damage census 1,0.0,6095.0,0.0,1481.0,0.0,115.0,Green_Yellow_Red,37.975565,23.734832
+M5.9_Athens,Nea Philadelphia,,Residential,CEQID/ESYE damage census 1,0.0,5990.0,0.0,3766.0,0.0,399.0,Green_Yellow_Red,40.796414,22.848799
+M5.9_Athens,Thrakomakedones,,Residential,CEQID/ESYE damage census 1,0.0,199.0,0.0,923.0,0.0,82.0,Green_Yellow_Red,38.129447,23.757369
+M5.9_Athens,Zefyri,,Residential,CEQID/ESYE damage census 1,0.0,1459.0,0.0,858.0,0.0,61.0,Green_Yellow_Red,38.070921,23.717838

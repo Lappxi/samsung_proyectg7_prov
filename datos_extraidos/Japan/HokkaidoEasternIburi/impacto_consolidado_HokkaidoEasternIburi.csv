@@ -1,0 +1,3 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M6.6_HokkaidoEasternIburi,Hokkaido,Hokkaido,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2018,0.0,0.0,0.0,14170.0,0.0,462.0,DAMAGED_UNITS_COLLAPSED_UNITS,43.433954,142.952122
+M6.6_HokkaidoEasternIburi,Hokkaido,Hokkaido,Non-residential,Japan_Cabinet_Office_Emergency_Disaster_Management_2018,0.0,0.0,0.0,2456.0,0.0,0.0,DAMAGED_UNITS,43.433954,142.952122

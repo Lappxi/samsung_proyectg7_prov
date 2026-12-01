@@ -1,0 +1,26 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M7.1_Van,Affected area,,All,CEQID/CEDIM,0.0,11469.0,0.0,0.0,0.0,2309.0,Undamaged_Collapsed,38.32496,43.658982
+M7.1_Van,Affected area,,Dwellings,CEQID/TMMOB,0.0,18890.0,25920.0,9308.0,0.0,0.0,None_Light_Medium,38.32496,43.658982
+M7.1_Van,Affected area,,Commercial,CEQID/TMMOB,0.0,2842.0,4993.0,2287.0,0.0,0.0,None_Light_Medium,38.32496,43.658982
+M7.1_Van,Affected area,,Barns,CEQID/TMMOB,0.0,292.0,594.0,102.0,0.0,0.0,None_Light_Medium,38.32496,43.658982
+M7.1_Van,Edremit,,All,CEQID/Van Yüzüncü Yıl University; Istanbul Technical University,0.0,1592.0,0.0,0.0,0.0,0.0,No Damage,39.593835,27.015684
+M7.1_Van,Ercis  (city center),,All,CEQID/Van Yüzüncü Yıl University; Istanbul Technical University,0.0,4958.0,0.0,0.0,0.0,0.0,No Damage,39.028989,43.359106
+M7.1_Van,Ercis (villages),,All,CEQID/Van Yüzüncü Yıl University; Istanbul Technical University,0.0,1617.0,0.0,0.0,0.0,0.0,No Damage,38.709929,29.752092
+M7.1_Van,Van (city center),,All,CEQID/Van Yüzüncü Yıl University; Istanbul Technical University,0.0,18990.0,0.0,0.0,0.0,0.0,No Damage,38.32496,43.658982
+M7.1_Van,Van (villages),,All,CEQID/Van Yüzüncü Yıl University; Istanbul Technical University,0.0,1296.0,0.0,0.0,0.0,0.0,No Damage,38.32496,43.658982
+M7.1_Van,Ercis,,1RC,CEQID/METU,0.0,4.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Ercis,,2RC,CEQID/METU,0.0,13.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Ercis,,3RC,CEQID/METU,0.0,10.0,0.0,0.0,0.0,4.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Ercis,,4RC,CEQID/METU,0.0,4.0,0.0,0.0,0.0,17.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Ercis,,5RC,CEQID/METU,0.0,3.0,0.0,0.0,0.0,26.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Ercis,,6RC,CEQID/METU,0.0,7.0,0.0,0.0,0.0,6.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Ercis,,7RC,CEQID/METU,0.0,0.0,0.0,0.0,0.0,3.0,Undamaged_Collapsed,39.028989,43.359106
+M7.1_Van,Van central,,1RC,CEQID/METU,0.0,1.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,2RC,CEQID/METU,0.0,3.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,3RC,CEQID/METU,0.0,2.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,4RC,CEQID/METU,0.0,4.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,5RC,CEQID/METU,0.0,14.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,6RC,CEQID/METU,0.0,5.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,7RC,CEQID/METU,0.0,7.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,8RC,CEQID/METU,0.0,5.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309
+M7.1_Van,Van central,,9RC,CEQID/METU,0.0,3.0,0.0,0.0,0.0,0.0,Undamaged_Collapsed,40.962742,29.103309

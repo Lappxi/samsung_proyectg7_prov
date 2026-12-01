@@ -1,0 +1,62 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M9.1_Tohoku,Aomori,Aomori,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,308.0,TOTAL_COLLAPSE,40.886943,140.590121
+M9.1_Tohoku,Iwate,Iwate,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,19508.0,TOTAL_COLLAPSE,39.571376,141.425357
+M9.1_Tohoku,Miyagi,Miyagi,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,83005.0,TOTAL_COLLAPSE,38.388016,140.976102
+M9.1_Tohoku,Fukushima,Fukushima,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,15435.0,TOTAL_COLLAPSE,37.760777,140.474581
+M9.1_Tohoku,Tokyo,Tokyo,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,15.0,TOTAL_COLLAPSE,35.67686,139.763895
+M9.1_Tohoku,Ibaraki,Ibaraki,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,2637.0,TOTAL_COLLAPSE,36.286954,140.470338
+M9.1_Tohoku,Tochigi,Tochigi,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,261.0,TOTAL_COLLAPSE,36.678217,139.809655
+M9.1_Tohoku,Saitama,Saitama,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,24.0,TOTAL_COLLAPSE,35.975417,139.416011
+M9.1_Tohoku,Chiba,Chiba,,National_Police_Agency_of_Japan_2021,0.0,0.0,0.0,0.0,0.0,807.0,TOTAL_COLLAPSE,35.549399,140.26473
+M9.1_Tohoku,Fukushima,Fukushima,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.760777,140.474581
+M9.1_Tohoku,Fukushima,Fukushima,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.760777,140.474581
+M9.1_Tohoku,Fukushima,Fukushima,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",29.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.760777,140.474581
+M9.1_Tohoku,Fukushima,Fukushima,Unknown,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",283.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.760777,140.474581
+M9.1_Tohoku,Fukushima,Fukushima,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",163.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.760777,140.474581
+M9.1_Tohoku,Ibaraki,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",80.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.286954,140.470338
+M9.1_Tohoku,Ibaraki,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",68.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.286954,140.470338
+M9.1_Tohoku,Ibaraki,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",81.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.286954,140.470338
+M9.1_Tohoku,Ibaraki,Ibaraki,Unknown,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",119.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.286954,140.470338
+M9.1_Tohoku,Ibaraki,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",56.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.286954,140.470338
+M9.1_Tohoku,Iwate,Iwate,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.571376,141.425357
+M9.1_Tohoku,Iwate,Iwate,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.571376,141.425357
+M9.1_Tohoku,Iwate,Iwate,Unknown,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",34.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.571376,141.425357
+M9.1_Tohoku,Iwate,Iwate,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",7.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.571376,141.425357
+M9.1_Tohoku,Kamaishi City,Iwate,CR/LFINF,EEFIT report + Cambridge Earthquake Impact Database,0.0,3.0,0.0,0.0,0.0,0.0,NO_DAMAGE_COLLAPSE,39.275746,141.885815
+M9.1_Tohoku,Kamaishi City,Iwate,Steel frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,6.0,0.0,0.0,0.0,0.0,NO_DAMAGE_COLLAPSE,39.275746,141.885815
+M9.1_Tohoku,Kamaishi City,Iwate,Timber frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,2.0,0.0,0.0,0.0,27.0,NO_DAMAGE_COLLAPSE,39.275746,141.885815
+M9.1_Tohoku,Kesennuma City,Miyagi,CR/LFINF,EEFIT report + Cambridge Earthquake Impact Database,0.0,1.0,0.0,0.0,0.0,0.0,NO_DAMAGE_COLLAPSE,38.887554,141.566191
+M9.1_Tohoku,Kesennuma City,Miyagi,Steel frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,5.0,0.0,0.0,0.0,3.0,NO_DAMAGE_COLLAPSE,38.887554,141.566191
+M9.1_Tohoku,Kesennuma City,Miyagi,Timber frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,3.0,0.0,0.0,0.0,406.0,NO_DAMAGE_COLLAPSE,38.887554,141.566191
+M9.1_Tohoku,Hitachi City,Ibaraki,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",78.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.556896,140.62645
+M9.1_Tohoku,Hitachinaka City,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",40.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.394968,140.535599
+M9.1_Tohoku,Hitachinaka City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",19.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.394968,140.535599
+M9.1_Tohoku,Hitachinaka City,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",12.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.394968,140.535599
+M9.1_Tohoku,Iwaki City,Fukushima,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.01279,140.848444
+M9.1_Tohoku,Iwaki City,Fukushima,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",28.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.01279,140.848444
+M9.1_Tohoku,Iwaki City,Fukushima,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.01279,140.848444
+M9.1_Tohoku,Iwaki City,Fukushima,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.01279,140.848444
+M9.1_Tohoku,Kamisu City,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",4.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,35.897618,140.636594
+M9.1_Tohoku,Kamisu City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",76.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,35.897618,140.636594
+M9.1_Tohoku,Kamisu City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",4.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,35.897618,140.636594
+M9.1_Tohoku,Kashima City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,35.962924,140.620956
+M9.1_Tohoku,Kitaibaraki City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",3.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.840214,140.785955
+M9.1_Tohoku,Kitaibaraki City,Ibaraki,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",41.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.840214,140.785955
+M9.1_Tohoku,Mito City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",11.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.322095,140.520881
+M9.1_Tohoku,Oarai-machi,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",31.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.313338,140.574722
+M9.1_Tohoku,Oarai-machi,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.313338,140.574722
+M9.1_Tohoku,Oarai-machi,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",9.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.313338,140.574722
+M9.1_Tohoku,Oarai-machi,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",30.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.313338,140.574722
+M9.1_Tohoku,Rikuzentakata City,Iwate,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.020405,141.633122
+M9.1_Tohoku,Rikuzentakata City,Iwate,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",7.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.020405,141.633122
+M9.1_Tohoku,Rikuzentakata City,Iwate,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.020405,141.633122
+M9.1_Tohoku,Rikuzentakata City,Iwate,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",34.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,39.020405,141.633122
+M9.1_Tohoku,Shinchi-machi,Fukushima,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",20.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.876308,140.919768
+M9.1_Tohoku,Shinchi-machi,Fukushima,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",253.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.876308,140.919768
+M9.1_Tohoku,Soma City,Fukushima,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",1.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.796658,140.919503
+M9.1_Tohoku,Soma City,Fukushima,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",142.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.796658,140.919503
+M9.1_Tohoku,Soma City,Fukushima,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",23.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.796658,140.919503
+M9.1_Tohoku,Tokai-mura,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.472661,140.566211
+M9.1_Tohoku,Tokai-mura,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.472661,140.566211
+M9.1_Tohoku,Tokai-mura,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",26.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,36.472661,140.566211
+M9.1_Tohoku,Tomioka-machi,Fukushima,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",7.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN,37.34518,141.008909

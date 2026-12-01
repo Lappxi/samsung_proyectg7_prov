@@ -1,0 +1,79 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M5.61_Augusta,Augusta		,,M1,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Augusta		,,M2,Colombi et al.,0.0,23.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Augusta		,,M3,Colombi et al.,0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Augusta		,,M4,Colombi et al.,0.0,25.0,3.0,2.0,1.0,0.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Augusta		,,M5,Colombi et al.,0.0,213.0,25.0,5.0,0.0,1.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Augusta		,,RC,Colombi et al.,0.0,264.0,10.0,3.0,2.0,0.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Augusta		,,MX,Colombi et al.,0.0,47.0,5.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.236936,15.219658
+M5.61_Augusta,Carlentini		,,M2,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.275881,15.014978
+M5.61_Augusta,Carlentini		,,M4,Colombi et al.,0.0,106.0,22.0,11.0,2.0,1.0,D0_D1_D2_D3_D4_D5,37.275881,15.014978
+M5.61_Augusta,Carlentini		,,M5,Colombi et al.,0.0,816.0,204.0,120.0,50.0,7.0,D0_D1_D2_D3_D4_D5,37.275881,15.014978
+M5.61_Augusta,Carlentini		,,RC,Colombi et al.,0.0,225.0,5.0,1.0,1.0,0.0,D0_D1_D2_D3_D4_D5,37.275881,15.014978
+M5.61_Augusta,Carlentini		,,ST,Colombi et al.,0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.275881,15.014978
+M5.61_Augusta,Carlentini		,,MX,Colombi et al.,0.0,174.0,24.0,13.0,8.0,0.0,D0_D1_D2_D3_D4_D5,37.275881,15.014978
+M5.61_Augusta,Francofonte		,,M3,Colombi et al.,0.0,2.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.230717,14.880277
+M5.61_Augusta,Francofonte		,,M4,Colombi et al.,0.0,18.0,6.0,8.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.230717,14.880277
+M5.61_Augusta,Francofonte		,,M5,Colombi et al.,0.0,176.0,26.0,6.0,6.0,0.0,D0_D1_D2_D3_D4_D5,37.230717,14.880277
+M5.61_Augusta,Francofonte		,,RC,Colombi et al.,0.0,46.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.230717,14.880277
+M5.61_Augusta,Francofonte		,,MX,Colombi et al.,0.0,20.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.230717,14.880277
+M5.61_Augusta,Lentini		,,M4,Colombi et al.,0.0,24.0,8.0,4.0,2.0,0.0,D0_D1_D2_D3_D4_D5,37.284685,14.998778
+M5.61_Augusta,Lentini		,,M5,Colombi et al.,0.0,249.0,82.0,18.0,3.0,0.0,D0_D1_D2_D3_D4_D5,37.284685,14.998778
+M5.61_Augusta,Lentini		,,RC,Colombi et al.,0.0,112.0,7.0,3.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.284685,14.998778
+M5.61_Augusta,Lentini		,,MX,Colombi et al.,0.0,85.0,3.0,4.0,1.0,0.0,D0_D1_D2_D3_D4_D5,37.284685,14.998778
+M5.61_Augusta,Melilli		,,M2,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.178288,15.126621
+M5.61_Augusta,Melilli		,,M3,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.178288,15.126621
+M5.61_Augusta,Melilli		,,M4,Colombi et al.,0.0,236.0,64.0,68.0,9.0,0.0,D0_D1_D2_D3_D4_D5,37.178288,15.126621
+M5.61_Augusta,Melilli		,,M5,Colombi et al.,0.0,61.0,13.0,5.0,2.0,1.0,D0_D1_D2_D3_D4_D5,37.178288,15.126621
+M5.61_Augusta,Melilli		,,RC,Colombi et al.,0.0,45.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.178288,15.126621
+M5.61_Augusta,Melilli		,,MX,Colombi et al.,0.0,56.0,3.0,3.0,1.0,0.0,D0_D1_D2_D3_D4_D5,37.178288,15.126621
+M5.61_Augusta,Noto		,,M4,Colombi et al.,0.0,187.0,11.0,7.0,0.0,0.0,D0_D1_D2_D3_D4_D5,36.890886,15.070645
+M5.61_Augusta,Noto		,,M5,Colombi et al.,0.0,76.0,3.0,0.0,2.0,3.0,D0_D1_D2_D3_D4_D5,36.890886,15.070645
+M5.61_Augusta,Noto		,,RC,Colombi et al.,0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,36.890886,15.070645
+M5.61_Augusta,Siracusa		,,M2,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.031575,15.212428
+M5.61_Augusta,Siracusa		,,M4,Colombi et al.,0.0,109.0,38.0,6.0,5.0,3.0,D0_D1_D2_D3_D4_D5,37.031575,15.212428
+M5.61_Augusta,Siracusa		,,M5,Colombi et al.,0.0,202.0,47.0,21.0,2.0,1.0,D0_D1_D2_D3_D4_D5,37.031575,15.212428
+M5.61_Augusta,Siracusa		,,RC,Colombi et al.,0.0,39.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.031575,15.212428
+M5.61_Augusta,Siracusa		,,MX,Colombi et al.,0.0,34.0,8.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.031575,15.212428
+M5.61_Augusta,Sortino		,,M1,Colombi et al.,0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Sortino		,,M2,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Sortino		,,M3,Colombi et al.,0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Sortino		,,M4,Colombi et al.,0.0,4.0,1.0,2.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Sortino		,,M5,Colombi et al.,0.0,140.0,32.0,30.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Sortino		,,RC,Colombi et al.,0.0,27.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Sortino		,,MX,Colombi et al.,0.0,11.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,37.156854,15.027716
+M5.61_Augusta,Augusta,,,Cattenaci (1992),0.0,0.0,0.0,1511.0,0.0,0.0,DAMAGED_UNITS,37.236936,15.219658
+M5.61_Augusta,Avola,,,Cattenaci (1992),0.0,0.0,0.0,151.0,0.0,0.0,DAMAGED_UNITS,36.909516,15.135001
+M5.61_Augusta,Buccheri,,,Cattenaci (1992),0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,37.126491,14.850385
+M5.61_Augusta,Buscemi,,,Cattenaci (1992),0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,37.085482,14.884191
+M5.61_Augusta,Canicattini Bagni,,,Cattenaci (1992),0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,37.034871,15.062653
+M5.61_Augusta,Carlentini,,,Cattenaci (1992),0.0,0.0,0.0,1595.0,0.0,0.0,DAMAGED_UNITS,37.275881,15.014978
+M5.61_Augusta,Cassaro,,,Cattenaci (1992),0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,37.106937,14.94761
+M5.61_Augusta,Ferla,,,Cattenaci (1992),0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,37.118582,14.941138
+M5.61_Augusta,Floridia,,,Cattenaci (1992),0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,37.08204,15.152256
+M5.61_Augusta,Francofonte,,,Cattenaci (1992),0.0,0.0,0.0,143.0,0.0,0.0,DAMAGED_UNITS,37.230717,14.880277
+M5.61_Augusta,Lentini,,,Cattenaci (1992),0.0,0.0,0.0,579.0,0.0,0.0,DAMAGED_UNITS,37.284685,14.998778
+M5.61_Augusta,Melilli,,,Cattenaci (1992),0.0,0.0,0.0,509.0,0.0,0.0,DAMAGED_UNITS,37.178288,15.126621
+M5.61_Augusta,Noto,,,Cattenaci (1992),0.0,0.0,0.0,180.0,0.0,0.0,DAMAGED_UNITS,36.890886,15.070645
+M5.61_Augusta,Pachino,,,Cattenaci (1992),0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,36.715162,15.091389
+M5.61_Augusta,Priolo Gargallo,,,Cattenaci (1992),0.0,0.0,0.0,26.0,0.0,0.0,DAMAGED_UNITS,37.15793,15.186028
+M5.61_Augusta,Rosolini,,,Cattenaci (1992),0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,36.820314,14.953598
+M5.61_Augusta,Siracusa,,,Cattenaci (1992),0.0,0.0,0.0,309.0,0.0,0.0,DAMAGED_UNITS,37.031575,15.212428
+M5.61_Augusta,Solarino,,,Cattenaci (1992),0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,37.100917,15.119278
+M5.61_Augusta,Sortino,,,Cattenaci (1992),0.0,0.0,0.0,59.0,0.0,0.0,DAMAGED_UNITS,37.156854,15.027716
+M5.61_Augusta,Aci Catena,,,Cattenaci (1992),0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,37.60257,15.14196
+M5.61_Augusta,Caltagirone,,,Cattenaci (1992),0.0,0.0,0.0,19.0,0.0,0.0,DAMAGED_UNITS,37.237201,14.513202
+M5.61_Augusta,Catania,,,Cattenaci (1992),0.0,0.0,0.0,473.0,0.0,0.0,DAMAGED_UNITS,37.502361,15.087372
+M5.61_Augusta,Grammichele,,,Cattenaci (1992),0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,37.214686,14.636513
+M5.61_Augusta,Licodia Eubea,,,Cattenaci (1992),0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,37.155696,14.702724
+M5.61_Augusta,Maletto,,,Cattenaci (1992),0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,37.831155,14.866392
+M5.61_Augusta,Militello,,,Cattenaci (1992),0.0,0.0,0.0,129.0,0.0,0.0,DAMAGED_UNITS,37.277173,14.783197
+M5.61_Augusta,Mineo,,,Cattenaci (1992),0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,37.264875,14.690849
+M5.61_Augusta,Motta S. Anastasia,,,Cattenaci (1992),0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,37.457793,14.944415
+M5.61_Augusta,Palagonia,,,Cattenaci (1992),0.0,0.0,0.0,58.0,0.0,0.0,DAMAGED_UNITS,37.328225,14.746206
+M5.61_Augusta,Ramacca,,,Cattenaci (1992),0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,37.388048,14.692681
+M5.61_Augusta,Scordia,,,Cattenaci (1992),0.0,0.0,0.0,134.0,0.0,0.0,DAMAGED_UNITS,37.296429,14.846239
+M5.61_Augusta,S.Giovanni La Punta,,,Cattenaci (1992),0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,37.577407,15.094215
+M5.61_Augusta,Santa Venerina,,,Cattenaci (1992),0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,37.688971,15.14266
+M5.61_Augusta,Tremestieri Etneo,,,Cattenaci (1992),0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,37.576488,15.07322
+M5.61_Augusta,Vizzini,,,Cattenaci (1992),0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,37.161016,14.748468

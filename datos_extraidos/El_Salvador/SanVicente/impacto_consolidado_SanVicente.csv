@@ -1,0 +1,165 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M6.6_SanVicente,Cabañas,Cabañas,,ProteccionCivil,0.0,0.0,0.0,416.0,0.0,420.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.883292,-88.73831
+M6.6_SanVicente,Cabañas,Cabañas,,ProteccionCivil,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M6.6_SanVicente,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,9187.0,0.0,15467.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85869,-89.063259
+M6.6_SanVicente,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,71.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M6.6_SanVicente,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,35.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M6.6_SanVicente,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,69.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M6.6_SanVicente,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M6.6_SanVicente,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
+M6.6_SanVicente,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,2996.0,0.0,20399.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.466977,-88.985062
+M6.6_SanVicente,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,20.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M6.6_SanVicente,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,26.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M6.6_SanVicente,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M6.6_SanVicente,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M6.6_SanVicente,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,16.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M6.6_SanVicente,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M6.6_SanVicente,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M6.6_SanVicente,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,29.0,0.0,19.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
+M6.6_SanVicente,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M6.6_SanVicente,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M6.6_SanVicente,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M6.6_SanVicente,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,4108.0,0.0,8425.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,36.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,0.0,0.0,20.0,COLLAPSED_UNITS,13.43247,-88.539836
+M6.6_SanVicente,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M6.6_SanVicente,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M6.6_SanVicente,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.843012,-88.848917
+M6.6_SanVicente,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.85238,-88.904781
+M6.6_SanVicente,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,149.0,0.0,149.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85238,-88.904781
+M6.6_SanVicente,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.889157,-88.901909
+M6.6_SanVicente,Victoria,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,22.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.950889,-88.638175
+M6.6_SanVicente,Sensuntepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,149.0,0.0,149.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.876184,-88.628492
+M6.6_SanVicente,Sensuntepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.876184,-88.628492
+M6.6_SanVicente,Santiago de María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.482228,-88.465265
+M6.6_SanVicente,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M6.6_SanVicente,El Triunfo,Usulután,,ProteccionCivil ,0.0,0.0,0.0,0.0,0.0,20.0,COLLAPSED_UNITS,13.559266,-88.428964
+M6.6_SanVicente,Jocoro,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.612096,-88.02481
+M6.6_SanVicente,Gualococti,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.819171,-88.210637
+M6.6_SanVicente,El Divisadero,Morazán,,ProteccionCivil ,0.0,0.0,0.0,0.0,0.0,1.0,COLLAPSED_UNITS,13.601599,-88.053444
+M6.6_SanVicente,El Rosario,Morazán,,ProteccionCivil ,0.0,0.0,0.0,0.0,0.0,7.0,COLLAPSED_UNITS,13.86587,-88.210534
+M6.6_SanVicente,San Carlos,Morazán,,ProteccionCivil ,0.0,0.0,0.0,0.0,0.0,6.0,COLLAPSED_UNITS,13.647252,-88.096456
+M6.6_SanVicente,Joateca,Morazán,,ProteccionCivil ,0.0,0.0,0.0,0.0,0.0,2.0,COLLAPSED_UNITS,13.894032,-88.043727
+M6.6_SanVicente,Joateca,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.894032,-88.043727
+M6.6_SanVicente,San Rafael Oriente,San Miguel,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.378444,-88.354026
+M6.6_SanVicente,Nueva Guadalupe,San Miguel,,,0.0,0.0,0.0,0.0,0.0,17.0,COLLAPSED_UNITS,13.532405,-88.350575
+M6.6_SanVicente,San Antonio Mosco,San Miguel,,,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M6.6_SanVicente,San Antonio Mosco,San Miguel,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M6.6_SanVicente,Sesori,San Miguel,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.720742,-88.360802
+M6.6_SanVicente,Chapeltique,San Miguel,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.636629,-88.264007
+M6.6_SanVicente,Quelepa,San Miguel,,,0.0,0.0,0.0,17.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.51976,-88.233934
+M6.6_SanVicente,Quelepa,San Miguel,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.51976,-88.233934
+M6.6_SanVicente,Cojutepeque,Cuscatlán,,,0.0,0.0,0.0,1069.0,0.0,3513.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.72174,-88.934541
+M6.6_SanVicente,Cojutepeque,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.72174,-88.934541
+M6.6_SanVicente,Cojutepeque,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.72174,-88.934541
+M6.6_SanVicente,Cojutepeque,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.72174,-88.934541
+M6.6_SanVicente,Candelaria,Cuscatlán,,,0.0,0.0,0.0,792.0,0.0,2284.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.689024,-88.975508
+M6.6_SanVicente,Candelaria,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.689024,-88.975508
+M6.6_SanVicente,Candelaria,Cuscatlán,,,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.689024,-88.975508
+M6.6_SanVicente,Candelaria,Cuscatlán,,,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.689024,-88.975508
+M6.6_SanVicente,Santa Cruz Michapa,Cuscatlán,,,0.0,0.0,0.0,553.0,0.0,1266.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.738005,-88.977953
+M6.6_SanVicente,Santa Cruz Michapa,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.738005,-88.977953
+M6.6_SanVicente,Santa Cruz Michapa,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.738005,-88.977953
+M6.6_SanVicente,Santa Cruz Michapa,Cuscatlán,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.738005,-88.977953
+M6.6_SanVicente,El Carmen,Cuscatlán,,,0.0,0.0,0.0,1138.0,0.0,942.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.72267,-88.904339
+M6.6_SanVicente,El Carmen,Cuscatlán,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.72267,-88.904339
+M6.6_SanVicente,El Carmen,Cuscatlán,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.72267,-88.904339
+M6.6_SanVicente,El Carmen,Cuscatlán,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.72267,-88.904339
+M6.6_SanVicente,San Rafael Cedros,Cuscatlán,,,0.0,0.0,0.0,1098.0,0.0,478.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.731075,-88.887385
+M6.6_SanVicente,San Rafael Cedros,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.731075,-88.887385
+M6.6_SanVicente,San Rafael Cedros,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.731075,-88.887385
+M6.6_SanVicente,San Rafael Cedros,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.731075,-88.887385
+M6.6_SanVicente,San Ramón,Cuscatlán,,,0.0,0.0,0.0,0.0,0.0,1800.0,COLLAPSED_UNITS,13.682689,-88.926417
+M6.6_SanVicente,San Ramón,Cuscatlán,,,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.682689,-88.926417
+M6.6_SanVicente,San Ramón,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.682689,-88.926417
+M6.6_SanVicente,Santa Cruz Analquito,Cuscatlán,,,0.0,0.0,0.0,39.0,0.0,635.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.65834,-88.955992
+M6.6_SanVicente,Santa Cruz Analquito,Cuscatlán,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.65834,-88.955992
+M6.6_SanVicente,Santa Cruz Analquito,Cuscatlán,,,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.65834,-88.955992
+M6.6_SanVicente,Santa Cruz Analquito,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.65834,-88.955992
+M6.6_SanVicente,San Pedro Perulapán,Cuscatlán,,,0.0,0.0,0.0,1701.0,0.0,1851.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.766928,-89.037627
+M6.6_SanVicente,San Pedro Perulapán,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.766928,-89.037627
+M6.6_SanVicente,San Pedro Perulapán,Cuscatlán,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.766928,-89.037627
+M6.6_SanVicente,San Pedro Perulapán,Cuscatlán,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.766928,-89.037627
+M6.6_SanVicente,San Cristóbal,Cuscatlán,,,0.0,0.0,0.0,237.0,0.0,2000.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.699926,-88.899874
+M6.6_SanVicente,San Cristóbal,Cuscatlán,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.699926,-88.899874
+M6.6_SanVicente,San Cristóbal,Cuscatlán,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.699926,-88.899874
+M6.6_SanVicente,San Cristóbal,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.699926,-88.899874
+M6.6_SanVicente,San José Guayabal,Cuscatlán,,,0.0,0.0,0.0,411.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.8397,-89.096119
+M6.6_SanVicente,San José Guayabal,Cuscatlán,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.8397,-89.096119
+M6.6_SanVicente,San José Guayabal,Cuscatlán,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.8397,-89.096119
+M6.6_SanVicente,Monte San Juan,Cuscatlán,,,0.0,0.0,0.0,1046.0,0.0,239.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.757901,-88.949287
+M6.6_SanVicente,Monte San Juan,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.757901,-88.949287
+M6.6_SanVicente,Monte San Juan,Cuscatlán,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.757901,-88.949287
+M6.6_SanVicente,Monte San Juan,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.757901,-88.949287
+M6.6_SanVicente,San Bartolomé Perulapia,Cuscatlán,,,0.0,0.0,0.0,94.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.76396,-89.048995
+M6.6_SanVicente,San Bartolomé Perulapia,Cuscatlán,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.76396,-89.048995
+M6.6_SanVicente,San Bartolomé Perulapia,Cuscatlán,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.76396,-89.048995
+M6.6_SanVicente,San Bartolomé Perulapia,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.76396,-89.048995
+M6.6_SanVicente,Oratorio de Concepción,Cuscatlán,,,0.0,0.0,0.0,72.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.81547,-89.057392
+M6.6_SanVicente,Oratorio de Concepción,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.81547,-89.057392
+M6.6_SanVicente,Oratorio de Concepción,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.81547,-89.057392
+M6.6_SanVicente,Rosario de Cuscatlán,Cuscatlán,,,0.0,0.0,0.0,341.0,0.0,341.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.767718,-88.908917
+M6.6_SanVicente,Rosario de Cuscatlán,Cuscatlán,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.767718,-88.908917
+M6.6_SanVicente,Rosario de Cuscatlán,Cuscatlán,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.767718,-88.908917
+M6.6_SanVicente,Rosario de Cuscatlán,Cuscatlán,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.767718,-88.908917
+M6.6_SanVicente,Suchitoto,Cuscatlán,,,0.0,0.0,0.0,60.0,0.0,18.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.936723,-89.025934
+M6.6_SanVicente,Suchitoto,Cuscatlán,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.936723,-89.025934
+M6.6_SanVicente,Suchitoto,Cuscatlán,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.936723,-89.025934
+M6.6_SanVicente,Suchitoto,Cuscatlán,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.936723,-89.025934
+M6.6_SanVicente,Tenancingo,Cuscatlán,,,0.0,0.0,0.0,536.0,0.0,92.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.835529,-88.984919
+M6.6_SanVicente,Paraíso de Osorio,La Paz,,,0.0,0.0,0.0,0.0,0.0,850.0,COLLAPSED_UNITS,13.637746,-88.962126
+M6.6_SanVicente,Paraíso de Osorio,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.637746,-88.962126
+M6.6_SanVicente,San Pedro Nonualco,La Paz,,,0.0,0.0,0.0,6.0,0.0,2565.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.602228,-88.925838
+M6.6_SanVicente,San Pedro Nonualco,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.602228,-88.925838
+M6.6_SanVicente,San Pedro Nonualco,La Paz,,,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.602228,-88.925838
+M6.6_SanVicente,Zacatecoluca,La Paz,,,0.0,0.0,0.0,385.0,0.0,1361.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.507316,-88.870206
+M6.6_SanVicente,Zacatecoluca,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.507316,-88.870206
+M6.6_SanVicente,Zacatecoluca,La Paz,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.507316,-88.870206
+M6.6_SanVicente,Jerusalén,La Paz,,,0.0,0.0,0.0,0.0,0.0,600.0,COLLAPSED_UNITS,13.653472,-88.900537
+M6.6_SanVicente,Jerusalén,La Paz,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.653472,-88.900537
+M6.6_SanVicente,Santiago Nonualco,La Paz,,,0.0,0.0,0.0,2063.0,0.0,4107.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.512316,-88.940175
+M6.6_SanVicente,Santiago Nonualco,La Paz,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.512316,-88.940175
+M6.6_SanVicente,San Juán Tepezontes,La Paz,,,0.0,0.0,0.0,230.0,0.0,900.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.612948,-89.006517
+M6.6_SanVicente,San Juán Tepezontes,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.612948,-89.006517
+M6.6_SanVicente,San Juán Tepezontes,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.612948,-89.006517
+M6.6_SanVicente,Rosario de la Paz,La Paz,,,0.0,0.0,0.0,312.0,0.0,1677.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.498373,-89.028392
+M6.6_SanVicente,San Juan Nonualco,La Paz,,,0.0,0.0,0.0,0.0,0.0,3711.0,COLLAPSED_UNITS,13.505187,-88.897894
+M6.6_SanVicente,San Juan Nonualco,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.505187,-88.897894
+M6.6_SanVicente,Mercedes la Ceiba,La Paz,,,0.0,0.0,0.0,0.0,0.0,83.0,COLLAPSED_UNITS,13.647787,-88.912981
+M6.6_SanVicente,Mercedes la Ceiba,La Paz,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.647787,-88.912981
+M6.6_SanVicente,Mercedes la Ceiba,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.647787,-88.912981
+M6.6_SanVicente,San Francisco Chinameca,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.605799,-89.094659
+M6.6_SanVicente,San Miguel Tepezontes,La Paz,,,0.0,0.0,0.0,0.0,0.0,2000.0,COLLAPSED_UNITS,13.622068,-89.020746
+M6.6_SanVicente,San Miguel Tepezontes,La Paz,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.622068,-89.020746
+M6.6_SanVicente,San Miguel Tepezontes,La Paz,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.622068,-89.020746
+M6.6_SanVicente,San Emigdio,La Paz,,,0.0,0.0,0.0,0.0,0.0,450.0,COLLAPSED_UNITS,13.646308,-88.984108
+M6.6_SanVicente,San Emigdio,La Paz,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.646308,-88.984108
+M6.6_SanVicente,San Antonio Masahuat,La Paz,,,0.0,0.0,0.0,0.0,0.0,695.0,COLLAPSED_UNITS,13.568554,-89.038021
+M6.6_SanVicente,Santa María Ostuma,La Paz,,,0.0,0.0,0.0,0.0,0.0,1400.0,COLLAPSED_UNITS,13.619446,-88.930487
+M6.6_SanVicente,Santa María Ostuma,La Paz,,,0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,13.619446,-88.930487
+M6.6_SanVicente,Santa María Ostuma,La Paz,,,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.619446,-88.930487
+M6.6_SanVicente,San Vicente,San Vicente,,,0.0,0.0,0.0,1879.0,0.0,3727.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,San Vicente,San Vicente,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M6.6_SanVicente,Apastepeque,San Vicente,,,0.0,0.0,0.0,0.0,0.0,10.0,COLLAPSED_UNITS,13.667922,-88.779621
+M6.6_SanVicente,Apastepeque,San Vicente,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.667922,-88.779621
+M6.6_SanVicente,Guadalupe,San Vicente,,,0.0,0.0,0.0,342.0,0.0,1074.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.618646,-88.879958
+M6.6_SanVicente,Guadalupe,San Vicente,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.618646,-88.879958
+M6.6_SanVicente,Verapaz,San Vicente,,,0.0,0.0,0.0,20.0,0.0,500.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.659863,-88.872312
+M6.6_SanVicente,Verapaz,San Vicente,,,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.659863,-88.872312
+M6.6_SanVicente,Tepetitán,San Vicente,,,0.0,0.0,0.0,108.0,0.0,721.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.647291,-88.834898
+M6.6_SanVicente,Tepetitán,San Vicente,,,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.647291,-88.834898
+M6.6_SanVicente,San Cayetano Istepeque,San Vicente,,,0.0,0.0,0.0,192.0,0.0,1097.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.649871,-88.80943
+M6.6_SanVicente,San Cayetano Istepeque,San Vicente,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.649871,-88.80943
+M6.6_SanVicente,San Lorenzo,San Vicente,,,0.0,0.0,0.0,0.0,0.0,190.0,COLLAPSED_UNITS,13.704252,-88.80484
+M6.6_SanVicente,San Lorenzo,San Vicente,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.704252,-88.80484
+M6.6_SanVicente,Santo Domingo,San Vicente,,,0.0,0.0,0.0,200.0,0.0,190.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.718585,-88.856321
+M6.6_SanVicente,Santo Domingo,San Vicente,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.718585,-88.856321
+M6.6_SanVicente,San Esteban Catarina,San Vicente,,,0.0,0.0,0.0,1191.0,0.0,616.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.685089,-88.787632
+M6.6_SanVicente,San Esteban Catarina,San Vicente,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.685089,-88.787632
+M6.6_SanVicente,San Sebastián,San Vicente,,,0.0,0.0,0.0,176.0,0.0,300.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.722978,-88.816541
+M6.6_SanVicente,San Sebastián,San Vicente,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.722978,-88.816541

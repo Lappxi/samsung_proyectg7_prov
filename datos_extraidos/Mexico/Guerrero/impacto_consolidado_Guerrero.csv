@@ -1,0 +1,45 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M7.1_Guerrero,Guerrero,Guerrero,,Wikipedia,0.0,0.0,0.0,8700.0,0.0,0.0,DAMAGED_UNITS,17.666667,-100.0
+M7.1_Guerrero,Guerrero,Guerrero,,Suracapulco,0.0,0.0,0.0,8020.0,0.0,0.0,DAMAGED_UNITS,17.666667,-100.0
+M7.1_Guerrero,Acatepec,Guerrero,,Wikipedia_Spanish,0.0,0.0,0.0,834.0,0.0,0.0,DAMAGED_UNITS,17.177422,-99.054983
+M7.1_Guerrero,Acapulco de Juárez,Guerrero,,Wikipedia_English,0.0,0.0,0.0,3289.0,0.0,0.0,DAMAGED_UNITS,16.86805,-99.894018
+M7.1_Guerrero,Acapulco de Juárez,Guerrero,,Suracapulco,0.0,0.0,0.0,4741.0,0.0,0.0,DAMAGED_UNITS,16.86805,-99.894018
+M7.1_Guerrero,Acapulco de Juárez,Guerrero,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,16.86805,-99.894018
+M7.1_Guerrero,Acapulco de Juárez,Guerrero,,,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,16.86805,-99.894018
+M7.1_Guerrero,Acapulco de Juárez,Guerrero,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,16.86805,-99.894018
+M7.1_Guerrero,Acatepec,Guerrero,,Suracapulco,0.0,0.0,0.0,824.0,0.0,0.0,DAMAGED_UNITS,17.177422,-99.054983
+M7.1_Guerrero,Acatepec,Guerrero,,,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,17.177422,-99.054983
+M7.1_Guerrero,Acatepec,Guerrero,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,17.177422,-99.054983
+M7.1_Guerrero,San Marcos,Guerrero,,Suracapulco,0.0,0.0,0.0,634.0,0.0,0.0,DAMAGED_UNITS,16.857344,-99.390342
+M7.1_Guerrero,Coyuca de Benítez,Guerrero,,Suracapulco,0.0,0.0,0.0,1154.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.178223,-100.025861
+M7.1_Guerrero,Juan R. Escudero,Guerrero,,Suracapulco,0.0,0.0,0.0,171.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,17.136844,-99.382934
+M7.1_Guerrero,José Joaquín de Herrera,Guerrero,,Suracapulco,0.0,0.0,0.0,61.0,0.0,0.0,DAMAGED_UNITS,17.44054,-98.993169
+M7.1_Guerrero,Tlacoapa,Guerrero,,Suracapulco,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,17.209383,-98.797615
+M7.1_Guerrero,Chilpancingo de los Bravo,Guerrero,,Suracapulco,0.0,0.0,0.0,110.0,0.0,0.0,DAMAGED_UNITS,17.554215,-99.504842
+M7.1_Guerrero,Chilpancingo de los Bravo,Guerrero,,,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,17.554215,-99.504842
+M7.1_Guerrero,Chilpancingo de los Bravo,Guerrero,,,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,17.554215,-99.504842
+M7.1_Guerrero,Chilpancingo de los Bravo,Guerrero,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,17.554215,-99.504842
+M7.1_Guerrero,Atoyac de Álvarez,Guerrero,,Suracapulco,0.0,0.0,0.0,74.0,0.0,0.0,DAMAGED_UNITS,17.310559,-100.34257
+M7.1_Guerrero,Copalillo,Guerrero,,Suracapulco,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,17.981183,-99.047524
+M7.1_Guerrero,Metlatónoc,Guerrero,,Suracapulco,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,17.12396,-98.558113
+M7.1_Guerrero,Pilcaya,Guerrero,,Suracapulco,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,18.715733,-99.623901
+M7.1_Guerrero,Pilcaya,Guerrero,,,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,18.715733,-99.623901
+M7.1_Guerrero,San Luis Acatlán,Guerrero,,Suracapulco,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,16.870085,-98.722207
+M7.1_Guerrero,Copanatoyac,Guerrero,,Suracapulco,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,17.438078,-98.702847
+M7.1_Guerrero,Iguala de la Independencia,Guerrero,,Suracapulco,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,18.346636,-99.537694
+M7.1_Guerrero,Taxco de Alarcón,Guerrero,,Suracapulco,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,18.556545,-99.605284
+M7.1_Guerrero,Taxco de Alarcón,Guerrero,,,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,18.556545,-99.605284
+M7.1_Guerrero,Mochitlán,Guerrero,,Suracapulco,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,17.343021,-99.389677
+M7.1_Guerrero,Mochitlán,Guerrero,,,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,17.343021,-99.389677
+M7.1_Guerrero,Chilapa de Álvarez,Guerrero,,Suracapulco,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,17.490553,-99.132212
+M7.1_Guerrero,Chilapa de Álvarez,Guerrero,,,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,17.490553,-99.132212
+M7.1_Guerrero,Chilapa de Álvarez,Guerrero,,,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,17.490553,-99.132212
+M7.1_Guerrero,Chilapa de Álvarez,Guerrero,,,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,17.490553,-99.132212
+M7.1_Guerrero,Mártir de Cuilapan,Guerrero,,Suracapulco,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,17.807865,-99.316664
+M7.1_Guerrero,Cochoapa el Grande,Guerrero,,Suracapulco,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,17.122939,-98.420176
+M7.1_Guerrero,Iliatenco,Guerrero,,Suracapulco,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,17.051536,-98.640777
+M7.1_Guerrero,Xalpatláhuac,Guerrero,,Suracapulco,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,17.428558,-98.482455
+M7.1_Guerrero,Ayutla de los Libres,Guerrero,,Suracapulco,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,16.972081,-99.097848
+M7.1_Guerrero,Arcelia,Guerrero,,Suracapulco,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,18.253699,-100.193907
+M7.1_Guerrero,Huitzuco de los Figueroa,Guerrero,,Suracapulco,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,18.19149,-99.282032
+M7.1_Guerrero,Tixtla de Guerrero,Guerrero,,Suracapulco,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,17.609185,-99.368438

@@ -1,0 +1,6 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M7.0_Canterbury,Christchurch,Canterbury_Region,Unreinforced masonry,Ingham_and_Griffith_2011,0.0,145.0,0.0,0.0,0.0,0.0,NO_DAMAGE,-43.530955,172.636434
+M7.0_Canterbury,Christchurch,Canterbury_Region,RC frames,Kam_et_al_2010,0.0,270.0,0.0,29.0,0.0,2.0,GREEN_YELLOW_RED,-43.530955,172.636434
+M7.0_Canterbury,Christchurch,Canterbury_Region,RC shear walls,Kam_et_al_2011,0.0,92.0,0.0,6.0,0.0,2.0,GREEN_YELLOW_RED,-43.530955,172.636434
+M7.0_Canterbury,Christchurch,Canterbury_Region,RC frames with masonry infills,Kam_et_al_2012,0.0,132.0,0.0,10.0,0.0,4.0,GREEN_YELLOW_RED,-43.530955,172.636434
+M7.0_Canterbury,Christchurch,Canterbury_Region,Tilt up concrete,Kam_et_al_2013,0.0,158.0,0.0,10.0,0.0,2.0,GREEN_YELLOW_RED,-43.530955,172.636434

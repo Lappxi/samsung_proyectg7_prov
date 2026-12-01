@@ -1,0 +1,6 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M6.4_Yamagata,Akita,Akita,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2019,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,39.68988,140.342608
+M6.4_Yamagata,Yamagata,Yamagata,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2019,0.0,0.0,0.0,944.0,0.0,0.0,DAMAGED_UNITS,38.47467,140.083237
+M6.4_Yamagata,Niigata,Niigata,Housing,Japan_Cabinet_Office_Emergency_Disaster_Management_2019,0.0,0.0,0.0,663.0,0.0,0.0,DAMAGED_UNITS,37.645228,138.766912
+M6.4_Yamagata,Yamagata,Yamagata,Other non-residential buildings (not public),Japan_Cabinet_Office_Emergency_Disaster_Management_2019,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,38.47467,140.083237
+M6.4_Yamagata,Niigata,Niigata,Other non-residential buildings (not public),Japan_Cabinet_Office_Emergency_Disaster_Management_2019,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,37.645228,138.766912

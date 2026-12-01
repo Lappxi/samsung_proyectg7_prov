@@ -1,0 +1,642 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil,0.0,0.0,0.0,18540.0,0.0,6553.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil,0.0,0.0,0.0,60.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Cabañas,Cabañas,,ProteccionCivil,0.0,0.0,0.0,1153.0,0.0,309.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Cabañas,Cabañas,,ProteccionCivil,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Cabañas,Cabañas,,ProteccionCivil,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Cabañas,Cabañas,,ProteccionCivil,0.0,0.0,0.0,31.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,4454.0,0.0,4282.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,308.0,0.0,16.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.176531,-89.093296
+M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
+M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,15245.0,0.0,15723.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,48.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,25076.0,0.0,17996.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,46.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,272.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Unión,La Unión,,ProteccionCivil,0.0,0.0,0.0,2136.0,0.0,268.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.532632,-87.902582
+M7.7_Subduction,La Unión,La Unión,,ProteccionCivil,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.532632,-87.902582
+M7.7_Subduction,La Unión,La Unión,,ProteccionCivil,0.0,0.0,0.0,98.0,0.0,0.0,DAMAGED_UNITS,13.532632,-87.902582
+M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,94.0,0.0,5.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.772618,-88.095197
+M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,35.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,10524.0,0.0,2902.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,12836.0,0.0,10372.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,19.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,20.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,76.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,17292.0,0.0,5218.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,40.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,13925.0,0.0,4823.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,49.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,17773.0,0.0,10501.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,69.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,30716.0,0.0,29293.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,90.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,335.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,10102.0,0.0,9091.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,21790.0,0.0,16038.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,32.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
+M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,9776.0,0.0,6220.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,36.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,725.0,0.0,944.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,31.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,4401.0,0.0,2068.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,26418.0,0.0,26691.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,236.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,3579.0,0.0,1031.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,9372.0,0.0,2902.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,13783.0,0.0,3788.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,20.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,La Unión,La Unión,,Yushimura_et_al_2001,0.0,0.0,0.0,1685.0,0.0,226.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.532632,-87.902582
+M7.7_Subduction,La Unión,La Unión,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.532632,-87.902582
+M7.7_Subduction,La Unión,La Unión,,Yushimura_et_al_2001,0.0,0.0,0.0,67.0,0.0,0.0,DAMAGED_UNITS,13.532632,-87.902582
+M7.7_Subduction,Ahuachapán,Ahuachapán,,Yushimura_et_al_2001,0.0,0.0,0.0,2957.0,0.0,693.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,Yushimura_et_al_2001,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,Yushimura_et_al_2001,0.0,0.0,0.0,27.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Cabañas,Cabañas,,Yushimura_et_al_2001,0.0,0.0,0.0,180.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Cabañas,Cabañas,,Yushimura_et_al_2001,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Cabañas,Cabañas,,Yushimura_et_al_2001,0.0,0.0,0.0,31.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Morazán,Morazán,,Yushimura_et_al_2001,0.0,0.0,0.0,30.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.772618,-88.095197
+M7.7_Subduction,Morazán,Morazán,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M7.7_Subduction,Chalatenango,Chalatenango,,Yushimura_et_al_2001,0.0,0.0,0.0,67.0,0.0,14.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.176531,-89.093296
+M7.7_Subduction,Chalatenango,Chalatenango,,Yushimura_et_al_2001,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,7589.0,0.0,836.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Ahuachapán,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,18.0,0.0,0.0,DAMAGED_UNITS,13.863499,-89.927386
+M7.7_Subduction,Tacuba,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,4580.0,0.0,2328.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.900284,-89.932053
+M7.7_Subduction,Tacuba,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.900284,-89.932053
+M7.7_Subduction,Tacuba,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,13.900284,-89.932053
+M7.7_Subduction,Concepción de Ataco,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1675.0,0.0,1707.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.87037,-89.850898
+M7.7_Subduction,Concepción de Ataco,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.87037,-89.850898
+M7.7_Subduction,Concepción de Ataco,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,13.87037,-89.850898
+M7.7_Subduction,Apaneca,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,151.0,0.0,54.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.858854,-89.803979
+M7.7_Subduction,Apaneca,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.858854,-89.803979
+M7.7_Subduction,Apaneca,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.858854,-89.803979
+M7.7_Subduction,Jujutla,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,417.0,0.0,135.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.78616,-89.860528
+M7.7_Subduction,Jujutla,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.78616,-89.860528
+M7.7_Subduction,Turin,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,604.0,0.0,433.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.964688,-89.766216
+M7.7_Subduction,Turin,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.964688,-89.766216
+M7.7_Subduction,Atiquizaya,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,833.0,0.0,483.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.974272,-89.755024
+M7.7_Subduction,Atiquizaya,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.974272,-89.755024
+M7.7_Subduction,Atiquizaya,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.974272,-89.755024
+M7.7_Subduction,San Pedro Puxtla,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,544.0,0.0,102.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.774527,-89.807572
+M7.7_Subduction,San Pedro Puxtla,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.774527,-89.807572
+M7.7_Subduction,Guaymango,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,634.0,0.0,158.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.749507,-89.84557
+M7.7_Subduction,Guaymango,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.749507,-89.84557
+M7.7_Subduction,San Francisco Menendez,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,330.0,0.0,79.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.801546,-90.026443
+M7.7_Subduction,San Francisco Menendez,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.801546,-90.026443
+M7.7_Subduction,San Lorenzo,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,126.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.026083,-89.784025
+M7.7_Subduction,El Refugio,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,787.0,0.0,235.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.975006,-89.705987
+M7.7_Subduction,El Refugio,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.975006,-89.705987
+M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,606.0,0.0,80.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.843012,-88.848917
+M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.843012,-88.848917
+M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.843012,-88.848917
+M7.7_Subduction,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,240.0,0.0,220.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85238,-88.904781
+M7.7_Subduction,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.85238,-88.904781
+M7.7_Subduction,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.85238,-88.904781
+M7.7_Subduction,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.889157,-88.901909
+M7.7_Subduction,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.889157,-88.901909
+M7.7_Subduction,Dolores,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,200.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.777834,-88.566133
+M7.7_Subduction,Dolores,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.777834,-88.566133
+M7.7_Subduction,Dolores,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.777834,-88.566133
+M7.7_Subduction,Victoria,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,63.0,0.0,5.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.950889,-88.638175
+M7.7_Subduction,Victoria,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.950889,-88.638175
+M7.7_Subduction,Cinquera,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.88862,-88.960139
+M7.7_Subduction,Sensuntepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,16.0,0.0,0.0,DAMAGED_UNITS,13.876184,-88.628492
+M7.7_Subduction,Sensuntepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.876184,-88.628492
+M7.7_Subduction,Sensuntepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.876184,-88.628492
+M7.7_Subduction,Guacotecti,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.863338,-88.657564
+M7.7_Subduction,San Isidro,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,25.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.834476,-88.718096
+M7.7_Subduction,San Isidro,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.834476,-88.718096
+M7.7_Subduction,San Isidro,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.834476,-88.718096
+M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,44.0,0.0,7.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.176531,-89.093296
+M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
+M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
+M7.7_Subduction,San Francisco Morazán,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.179304,-89.049731
+M7.7_Subduction,San Luis Del Carmen,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,50.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.959089,-88.972008
+M7.7_Subduction,Tejutla,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.170457,-89.100377
+M7.7_Subduction,San Francisco Lempa,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.972506,-89.002167
+M7.7_Subduction,San Francisco Lempa,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.972506,-89.002167
+M7.7_Subduction,Nueva Concepción,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,27.0,0.0,7.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.128946,-89.290842
+M7.7_Subduction,Nueva Concepción,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,14.128946,-89.290842
+M7.7_Subduction,San José Las Flores,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,138.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.050547,-88.837604
+M7.7_Subduction,San José Las Flores,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.050547,-88.837604
+M7.7_Subduction,El Paraíso,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,34.0,0.0,0.0,DAMAGED_UNITS,14.105966,-89.068865
+M7.7_Subduction,El Paraíso,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.105966,-89.068865
+M7.7_Subduction,El Paraíso,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.105966,-89.068865
+M7.7_Subduction,San Antonio Los Ranchos,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.00479,-88.895033
+M7.7_Subduction,La Palma,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.317324,-89.170478
+M7.7_Subduction,La Reina,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.194937,-89.148921
+M7.7_Subduction,San Ignacio,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.338744,-89.17849
+M7.7_Subduction,Citalá,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.374902,-89.213956
+M7.7_Subduction,Agua Caliente,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.18533,-89.227213
+M7.7_Subduction,Nueva Trinidad,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.073087,-88.786289
+M7.7_Subduction,Comalapa,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.139785,-88.956241
+M7.7_Subduction,San Rafael,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.13419,-89.029123
+M7.7_Subduction,Santa Rita,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.127176,-89.00442
+M7.7_Subduction,San Antonio de la Cruz,Chalatenango,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,14.014004,-88.79077
+M7.7_Subduction,Cojutepeque,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1315.0,0.0,486.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.72174,-88.934541
+M7.7_Subduction,Cojutepeque,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,18.0,0.0,0.0,DAMAGED_UNITS,13.72174,-88.934541
+M7.7_Subduction,Candelaria,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,442.0,0.0,909.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.689024,-88.975508
+M7.7_Subduction,Candelaria,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.689024,-88.975508
+M7.7_Subduction,Santa Cruz Michapa,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,453.0,0.0,375.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.738005,-88.977953
+M7.7_Subduction,Santa Cruz Michapa,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,13.738005,-88.977953
+M7.7_Subduction,El Carmen,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,423.0,0.0,518.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.72267,-88.904339
+M7.7_Subduction,El Carmen,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.72267,-88.904339
+M7.7_Subduction,El Carmen,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.72267,-88.904339
+M7.7_Subduction,San Rafael Cedros,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,136.0,0.0,95.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.731075,-88.887385
+M7.7_Subduction,San Rafael Cedros,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.731075,-88.887385
+M7.7_Subduction,San Ramón,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,223.0,0.0,507.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.682689,-88.926417
+M7.7_Subduction,San Ramón,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.682689,-88.926417
+M7.7_Subduction,San Ramón,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.682689,-88.926417
+M7.7_Subduction,Santa CruzAnalquito,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,0.0,0.0,317.0,COLLAPSED_UNITS,13.85869,-89.063259
+M7.7_Subduction,Santa CruzAnalquito,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
+M7.7_Subduction,San Pedro Perulapán,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,63.0,0.0,98.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.766928,-89.037627
+M7.7_Subduction,San Pedro Perulapán,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.766928,-89.037627
+M7.7_Subduction,San Cristóbal,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,183.0,0.0,528.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.699926,-88.899874
+M7.7_Subduction,San Cristóbal,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.699926,-88.899874
+M7.7_Subduction,San Cristóbal,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.699926,-88.899874
+M7.7_Subduction,San José Guayabal,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,710.0,0.0,9.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.8397,-89.096119
+M7.7_Subduction,San José Guayabal,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.8397,-89.096119
+M7.7_Subduction,Monte San Juan,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,301.0,0.0,321.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.757901,-88.949287
+M7.7_Subduction,Monte San Juan,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.757901,-88.949287
+M7.7_Subduction,Monte San Juan,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.757901,-88.949287
+M7.7_Subduction,San Bartolomé Perulapía,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,17.0,0.0,0.0,DAMAGED_UNITS,13.76396,-89.048995
+M7.7_Subduction,Oratorio de Concepción,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,25.0,0.0,23.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.81547,-89.057392
+M7.7_Subduction,El Rosario,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,42.0,0.0,27.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.767718,-88.908917
+M7.7_Subduction,Suchitoto,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,105.0,0.0,6.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.936723,-89.025934
+M7.7_Subduction,Suchitoto,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.936723,-89.025934
+M7.7_Subduction,Tenancingo,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,324.0,0.0,63.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.835529,-88.984919
+M7.7_Subduction,Tenancingo,Cuscatlán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.835529,-88.984919
+M7.7_Subduction,Conchagua,La Unión,,ProteccionCivil ,0.0,0.0,0.0,370.0,0.0,53.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.306802,-87.8629
+M7.7_Subduction,Conchagua,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.306802,-87.8629
+M7.7_Subduction,Conchagua,La Unión,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.306802,-87.8629
+M7.7_Subduction,El Carmen,La Unión,,ProteccionCivil ,0.0,0.0,0.0,580.0,0.0,79.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.356021,-87.997472
+M7.7_Subduction,El Carmen,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.356021,-87.997472
+M7.7_Subduction,El Carmen,La Unión,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.356021,-87.997472
+M7.7_Subduction,La Unión,La Unión,,ProteccionCivil ,0.0,0.0,0.0,440.0,0.0,35.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.532632,-87.902582
+M7.7_Subduction,La Unión,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.532632,-87.902582
+M7.7_Subduction,La Unión,La Unión,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,13.532632,-87.902582
+M7.7_Subduction,San Alejo,La Unión,,ProteccionCivil ,0.0,0.0,0.0,105.0,0.0,56.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.431521,-87.9611
+M7.7_Subduction,San Alejo,La Unión,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.431521,-87.9611
+M7.7_Subduction,El Sauce,La Unión,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.668661,-87.798697
+M7.7_Subduction,Intipucá,La Unión,,ProteccionCivil ,0.0,0.0,0.0,194.0,0.0,17.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.19588,-88.053727
+M7.7_Subduction,Intipucá,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.19588,-88.053727
+M7.7_Subduction,Intipucá,La Unión,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.19588,-88.053727
+M7.7_Subduction,Yayantique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,126.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.438943,-88.020533
+M7.7_Subduction,Yayantique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.438943,-88.020533
+M7.7_Subduction,Pasaquina,La Unión,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.584139,-87.837711
+M7.7_Subduction,Pasaquina,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.584139,-87.837711
+M7.7_Subduction,Pasaquina,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.584139,-87.837711
+M7.7_Subduction,Meanguera,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.180111,-87.697561
+M7.7_Subduction,Yucuaiquín,La Unión,,ProteccionCivil ,0.0,0.0,0.0,21.0,0.0,19.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.548302,-88.001825
+M7.7_Subduction,Concepción de Oriente,La Unión,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.791545,-87.71284
+M7.7_Subduction,Nueva Esparta,La Unión,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.783564,-87.835571
+M7.7_Subduction,Polorós,La Unión,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.810821,-87.8166
+M7.7_Subduction,Santa Rosa de Lima,La Unión,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.62592,-87.891132
+M7.7_Subduction,Lislique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.802731,-87.897466
+M7.7_Subduction,Anamorós,La Unión,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.741536,-87.871522
+M7.7_Subduction,Nueva San Salvador,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1630.0,0.0,1100.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.700242,-89.217298
+M7.7_Subduction,Nueva San Salvador,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,48.0,0.0,0.0,DAMAGED_UNITS,13.700242,-89.217298
+M7.7_Subduction,Nueva San Salvador,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.700242,-89.217298
+M7.7_Subduction,Comasagua,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,850.0,0.0,2100.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.637333,-89.376806
+M7.7_Subduction,Comasagua,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.637333,-89.376806
+M7.7_Subduction,Comasagua,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.637333,-89.376806
+M7.7_Subduction,San José Villanueva,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,948.0,0.0,1304.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.576645,-89.265076
+M7.7_Subduction,San José Villanueva,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.576645,-89.265076
+M7.7_Subduction,Colón,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1229.0,0.0,660.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.704768,-89.341304
+M7.7_Subduction,Colón,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.704768,-89.341304
+M7.7_Subduction,Sacacoyo,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,455.0,0.0,746.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.736774,-89.470683
+M7.7_Subduction,Sacacoyo,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.736774,-89.470683
+M7.7_Subduction,Sacacoyo,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.736774,-89.470683
+M7.7_Subduction,Tepecoyo,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,450.0,0.0,1134.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.700708,-89.465701
+M7.7_Subduction,Tepecoyo,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.700708,-89.465701
+M7.7_Subduction,Tepecoyo,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.700708,-89.465701
+M7.7_Subduction,Talnique,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,587.0,0.0,822.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.6817,-89.395484
+M7.7_Subduction,Talnique,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.6817,-89.395484
+M7.7_Subduction,Talnique,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.6817,-89.395484
+M7.7_Subduction,San Juan Opico,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1929.0,0.0,912.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.876403,-89.358455
+M7.7_Subduction,San Juan Opico,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.876403,-89.358455
+M7.7_Subduction,San Juan Opico,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.876403,-89.358455
+M7.7_Subduction,Ciudad Arce,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2755.0,0.0,2000.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.840288,-89.44376
+M7.7_Subduction,Ciudad Arce,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.840288,-89.44376
+M7.7_Subduction,Quezaltepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,53.0,0.0,10.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.833727,-89.270854
+M7.7_Subduction,Quezaltepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.833727,-89.270854
+M7.7_Subduction,Quezaltepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.833727,-89.270854
+M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,410.0,0.0,859.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.587352,-89.235711
+M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.587352,-89.235711
+M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.587352,-89.235711
+M7.7_Subduction,Jayaque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,940.0,0.0,1923.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.674117,-89.43804
+M7.7_Subduction,Jayaque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.674117,-89.43804
+M7.7_Subduction,Jayaque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.674117,-89.43804
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,409.0,0.0,783.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,650.0,0.0,185.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.591431,-89.467144
+M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.591431,-89.467144
+M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.591431,-89.467144
+M7.7_Subduction,Antiguo Cuscatlán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,18.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.672805,-89.246648
+M7.7_Subduction,Antiguo Cuscatlán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.672805,-89.246648
+M7.7_Subduction,San Pablo Tacachico,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,25.0,0.0,25.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.976186,-89.338984
+M7.7_Subduction,Tamanique,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,424.0,0.0,523.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.572306,-89.417065
+M7.7_Subduction,Teotepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,604.0,0.0,167.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.585074,-89.517734
+M7.7_Subduction,Zaragoza,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,75.0,0.0,58.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.587557,-89.288551
+M7.7_Subduction,Zaragoza,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.587557,-89.288551
+M7.7_Subduction,Jicalapa,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,25.0,0.0,8.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.552423,-89.506421
+M7.7_Subduction,Jicalapa,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.552423,-89.506421
+M7.7_Subduction,Nuevo Cuscatlán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,83.0,0.0,386.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.647123,-89.265258
+M7.7_Subduction,Nuevo Cuscatlán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.647123,-89.265258
+M7.7_Subduction,San Matías,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.886102,-89.316527
+M7.7_Subduction,Cuyultitán,La Paz,,ProteccionCivil ,0.0,0.0,0.0,249.0,0.0,125.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.548844,-89.096375
+M7.7_Subduction,Cuyultitán,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.548844,-89.096375
+M7.7_Subduction,Cuyultitán,La Paz,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.548844,-89.096375
+M7.7_Subduction,Paraíso de Osorio,La Paz,,ProteccionCivil ,0.0,0.0,0.0,258.0,0.0,245.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.637746,-88.962126
+M7.7_Subduction,Paraíso de Osorio,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.637746,-88.962126
+M7.7_Subduction,Paraíso de Osorio,La Paz,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.637746,-88.962126
+M7.7_Subduction,San Pedro Masahuat,La Paz,,ProteccionCivil ,0.0,0.0,0.0,2500.0,0.0,2915.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.455722,-89.038137
+M7.7_Subduction,San Pedro Masahuat,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.455722,-89.038137
+M7.7_Subduction,San Pedro Masahuat,La Paz,,ProteccionCivil ,0.0,0.0,0.0,18.0,0.0,0.0,DAMAGED_UNITS,13.455722,-89.038137
+M7.7_Subduction,San Pedro Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1500.0,0.0,2544.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.602228,-88.925838
+M7.7_Subduction,San Pedro Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.602228,-88.925838
+M7.7_Subduction,San Pedro Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,18.0,0.0,0.0,DAMAGED_UNITS,13.602228,-88.925838
+M7.7_Subduction,Zacatecoluca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,3697.0,0.0,1537.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.507316,-88.870206
+M7.7_Subduction,Zacatecoluca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,19.0,0.0,0.0,DAMAGED_UNITS,13.507316,-88.870206
+M7.7_Subduction,Zacatecoluca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,72.0,0.0,0.0,DAMAGED_UNITS,13.507316,-88.870206
+M7.7_Subduction,Jerusalén,La Paz,,ProteccionCivil ,0.0,0.0,0.0,242.0,0.0,168.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.653472,-88.900537
+M7.7_Subduction,Jerusalén,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.653472,-88.900537
+M7.7_Subduction,Jerusalén,La Paz,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.653472,-88.900537
+M7.7_Subduction,Santiago Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,3467.0,0.0,1370.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.512316,-88.940175
+M7.7_Subduction,Santiago Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.512316,-88.940175
+M7.7_Subduction,Santiago Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,21.0,0.0,0.0,DAMAGED_UNITS,13.512316,-88.940175
+M7.7_Subduction,San Juan Tepezontes,La Paz,,ProteccionCivil ,0.0,0.0,0.0,171.0,0.0,280.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.612948,-89.006517
+M7.7_Subduction,San Juan Tepezontes,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.612948,-89.006517
+M7.7_Subduction,San Juan Tepezontes,La Paz,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.612948,-89.006517
+M7.7_Subduction,Olocuilta,La Paz,,ProteccionCivil ,0.0,0.0,0.0,790.0,0.0,1797.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.566482,-89.116608
+M7.7_Subduction,Olocuilta,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.566482,-89.116608
+M7.7_Subduction,Olocuilta,La Paz,,ProteccionCivil ,0.0,0.0,0.0,19.0,0.0,0.0,DAMAGED_UNITS,13.566482,-89.116608
+M7.7_Subduction,San Luis Talpa,La Paz,,ProteccionCivil ,0.0,0.0,0.0,2000.0,0.0,1000.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.473554,-89.088843
+M7.7_Subduction,San Luis Talpa,La Paz,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.473554,-89.088843
+M7.7_Subduction,San Luis Talpa,La Paz,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.473554,-89.088843
+M7.7_Subduction,San Juan Talpa,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1430.0,0.0,542.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.50243,-89.089355
+M7.7_Subduction,San Juan Talpa,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.50243,-89.089355
+M7.7_Subduction,San Juan Talpa,La Paz,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.50243,-89.089355
+M7.7_Subduction,Rosario de la Paz,La Paz,,ProteccionCivil ,0.0,0.0,0.0,750.0,0.0,770.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.498373,-89.028392
+M7.7_Subduction,Rosario de la Paz,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.498373,-89.028392
+M7.7_Subduction,Rosario de la Paz,La Paz,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.498373,-89.028392
+M7.7_Subduction,San Luis la Herradura,La Paz,,ProteccionCivil ,0.0,0.0,0.0,2566.0,0.0,384.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.350253,-88.951631
+M7.7_Subduction,San Luis la Herradura,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.350253,-88.951631
+M7.7_Subduction,San Luis la Herradura,La Paz,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.350253,-88.951631
+M7.7_Subduction,San Juan Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1500.0,0.0,600.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.505187,-88.897894
+M7.7_Subduction,San Juan Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.505187,-88.897894
+M7.7_Subduction,San Juan Nonualco,La Paz,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,13.505187,-88.897894
+M7.7_Subduction,Mercedes la Ceiba,La Paz,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,236.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.647787,-88.912981
+M7.7_Subduction,Mercedes la Ceiba,La Paz,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.647787,-88.912981
+M7.7_Subduction,Mercedes la Ceiba,La Paz,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.647787,-88.912981
+M7.7_Subduction,San Francisco Chinameca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,460.0,0.0,200.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.605799,-89.094659
+M7.7_Subduction,San Francisco Chinameca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.605799,-89.094659
+M7.7_Subduction,San Francisco Chinameca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.605799,-89.094659
+M7.7_Subduction,San Rafael Obrajuelo,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1430.0,0.0,950.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.502758,-88.923246
+M7.7_Subduction,San Rafael Obrajuelo,La Paz,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.502758,-88.923246
+M7.7_Subduction,San Rafael Obrajuelo,La Paz,,ProteccionCivil ,0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,13.502758,-88.923246
+M7.7_Subduction,San Miguel Tepezontes,La Paz,,ProteccionCivil ,0.0,0.0,0.0,693.0,0.0,265.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.622068,-89.020746
+M7.7_Subduction,San Miguel Tepezontes,La Paz,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.622068,-89.020746
+M7.7_Subduction,San Miguel Tepezontes,La Paz,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.622068,-89.020746
+M7.7_Subduction,San Emigdio,La Paz,,ProteccionCivil ,0.0,0.0,0.0,178.0,0.0,128.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.646308,-88.984108
+M7.7_Subduction,San Emigdio,La Paz,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.646308,-88.984108
+M7.7_Subduction,San Emigdio,La Paz,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.646308,-88.984108
+M7.7_Subduction,San Antonio Masahuat,La Paz,,ProteccionCivil ,0.0,0.0,0.0,827.0,0.0,150.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.568554,-89.038021
+M7.7_Subduction,San Antonio Masahuat,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.568554,-89.038021
+M7.7_Subduction,Tapalhuaca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,329.0,0.0,405.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.561275,-89.078292
+M7.7_Subduction,Tapalhuaca,La Paz,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.561275,-89.078292
+M7.7_Subduction,Santa María Ostuma,La Paz,,ProteccionCivil ,0.0,0.0,0.0,24.0,0.0,1385.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.619446,-88.930487
+M7.7_Subduction,Santa María Ostuma,La Paz,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.619446,-88.930487
+M7.7_Subduction,Santa María Ostuma,La Paz,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.619446,-88.930487
+M7.7_Subduction,Guateca,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
+M7.7_Subduction,Gualococti,Morazán,,ProteccionCivil ,0.0,0.0,0.0,34.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.819171,-88.210637
+M7.7_Subduction,Gualococti,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.819171,-88.210637
+M7.7_Subduction,San Francisco Gotera,Morazán,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.678901,-88.092398
+M7.7_Subduction,San Francisco Gotera,Morazán,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.678901,-88.092398
+M7.7_Subduction,El Divisadero,Morazán,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.601599,-88.053444
+M7.7_Subduction,El Divisadero,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.601599,-88.053444
+M7.7_Subduction,Perquín,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.95852,-88.161374
+M7.7_Subduction,Perquín,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.95852,-88.161374
+M7.7_Subduction,Perquín,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.95852,-88.161374
+M7.7_Subduction,Meanguera,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.852392,-88.153633
+M7.7_Subduction,San Isidro,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.859486,-88.232606
+M7.7_Subduction,Yoloaiquín,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.765625,-88.125904
+M7.7_Subduction,Yoloaiquín,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.765625,-88.125904
+M7.7_Subduction,Yoloaiquín,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.765625,-88.125904
+M7.7_Subduction,Chilanga,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.721916,-88.120681
+M7.7_Subduction,Chilanga,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.721916,-88.120681
+M7.7_Subduction,Lolotiquillo,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.726531,-88.090778
+M7.7_Subduction,Corinto,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.809241,-87.969663
+M7.7_Subduction,Osicala,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.804321,-88.152818
+M7.7_Subduction,Sensembra,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.672413,-88.170081
+M7.7_Subduction,Sensembra,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.672413,-88.170081
+M7.7_Subduction,Guatajiagua,Morazán,,ProteccionCivil ,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.664658,-88.20831
+M7.7_Subduction,Guatajiagua,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.664658,-88.20831
+M7.7_Subduction,Yamabal,Morazán,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.664175,-88.172863
+M7.7_Subduction,Yamabal,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.664175,-88.172863
+M7.7_Subduction,El Rosario,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.86587,-88.210534
+M7.7_Subduction,Sociedad,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.698147,-88.007351
+M7.7_Subduction,San Simón,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.830296,-88.227336
+M7.7_Subduction,Cacaopera,Morazán,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.772189,-88.078539
+M7.7_Subduction,Cacaopera,Morazán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.772189,-88.078539
+M7.7_Subduction,San Carlos,Morazán,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.647252,-88.096456
+M7.7_Subduction,Delicias,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.789543,-88.139538
+M7.7_Subduction,Delicias,Morazán,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.789543,-88.139538
+M7.7_Subduction,Jocoro,Morazán,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.612096,-88.02481
+M7.7_Subduction,Jocoro,Morazán,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.612096,-88.02481
+M7.7_Subduction,El Congo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,770.0,0.0,1250.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.905341,-89.496389
+M7.7_Subduction,El Congo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.905341,-89.496389
+M7.7_Subduction,El Congo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.905341,-89.496389
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,8689.0,0.0,886.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,49.0,0.0,0.0,DAMAGED_UNITS,13.994775,-89.556607
+M7.7_Subduction,Metapán,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.332178,-89.448104
+M7.7_Subduction,Metapán,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.332178,-89.448104
+M7.7_Subduction,Metapán,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.332178,-89.448104
+M7.7_Subduction,Chalchuapa,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1399.0,0.0,1003.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.985322,-89.680243
+M7.7_Subduction,Chalchuapa,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.985322,-89.680243
+M7.7_Subduction,Chalchuapa,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.985322,-89.680243
+M7.7_Subduction,Coatepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2831.0,0.0,1568.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.925446,-89.504278
+M7.7_Subduction,Coatepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.925446,-89.504278
+M7.7_Subduction,Coatepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.925446,-89.504278
+M7.7_Subduction,San Sebastián Salitrillo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,131.0,0.0,7.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.969608,-89.638235
+M7.7_Subduction,San Sebastián Salitrillo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.969608,-89.638235
+M7.7_Subduction,San Sebastián Salitrillo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.969608,-89.638235
+M7.7_Subduction,El Porvenir,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,74.0,0.0,68.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.044978,-89.6493
+M7.7_Subduction,El Porvenir,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.044978,-89.6493
+M7.7_Subduction,El Porvenir,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.044978,-89.6493
+M7.7_Subduction,Candelaria de la Frontera,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,33.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.11495,-89.650286
+M7.7_Subduction,Candelaria de la Frontera,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.11495,-89.650286
+M7.7_Subduction,Candelaria de la Frontera,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.11495,-89.650286
+M7.7_Subduction,Santiago de la Frontera,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.183403,-89.608014
+M7.7_Subduction,Santiago de la Frontera,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.183403,-89.608014
+M7.7_Subduction,Texistepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,16.0,0.0,0.0,DAMAGED_UNITS,14.124358,-89.49561
+M7.7_Subduction,Texistepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.124358,-89.49561
+M7.7_Subduction,Texistepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,14.124358,-89.49561
+M7.7_Subduction,San Antonio Pajonal,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.188962,-89.557482
+M7.7_Subduction,Masahuat,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.191426,-89.429723
+M7.7_Subduction,Santa Rosa Guachipilin,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.20617,-89.351801
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3550.0,0.0,747.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,El Tránsito,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,283.0,0.0,7.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.354978,-88.347224
+M7.7_Subduction,El Tránsito,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.354978,-88.347224
+M7.7_Subduction,San Rafael,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1418.0,0.0,609.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.378444,-88.354026
+M7.7_Subduction,San Rafael,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.378444,-88.354026
+M7.7_Subduction,San Rafael,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.378444,-88.354026
+M7.7_Subduction,Chirilagua,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1866.0,0.0,265.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.219602,-88.138129
+M7.7_Subduction,Chirilagua,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.219602,-88.138129
+M7.7_Subduction,Chirilagua,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.219602,-88.138129
+M7.7_Subduction,Chinameca,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2023.0,0.0,1101.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.512244,-88.347966
+M7.7_Subduction,Chinameca,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.512244,-88.347966
+M7.7_Subduction,Chinameca,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.512244,-88.347966
+M7.7_Subduction,Nueva Guadalupe,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,515.0,0.0,25.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.532405,-88.350575
+M7.7_Subduction,Nueva Guadalupe,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.532405,-88.350575
+M7.7_Subduction,Lolotique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,232.0,0.0,40.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.556114,-88.350891
+M7.7_Subduction,Lolotique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.556114,-88.350891
+M7.7_Subduction,Moncagua,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,40.0,0.0,5.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.53304,-88.2556
+M7.7_Subduction,Uluazapa,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,13.502166,-88.070951
+M7.7_Subduction,Uluazapa,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.502166,-88.070951
+M7.7_Subduction,San Jorge,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,320.0,0.0,24.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.414185,-88.343472
+M7.7_Subduction,San Jorge,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.414185,-88.343472
+M7.7_Subduction,San Antonio Silva,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,36.0,0.0,16.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.392537,-88.030639
+M7.7_Subduction,Ciudad Barrios,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,52.0,0.0,61.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.765934,-88.271293
+M7.7_Subduction,Ciudad Barrios,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.765934,-88.271293
+M7.7_Subduction,Ciudad Barrios,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.765934,-88.271293
+M7.7_Subduction,San Gerardo,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,13.809197,-88.407538
+M7.7_Subduction,San Luis de la Reina,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,20.0,0.0,0.0,DAMAGED_UNITS,13.813957,-88.34629
+M7.7_Subduction,San Luis de la Reina,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.813957,-88.34629
+M7.7_Subduction,Nuevo Edén de San Juan,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,80.0,0.0,0.0,DAMAGED_UNITS,13.8251,-88.486551
+M7.7_Subduction,Nuevo Edén de San Juan,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.8251,-88.486551
+M7.7_Subduction,Comacarán,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.530006,-88.065906
+M7.7_Subduction,San Antonio Mosco,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,Sesori,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.720742,-88.360802
+M7.7_Subduction,Sesori,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.720742,-88.360802
+M7.7_Subduction,Chapeltique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.636629,-88.264007
+M7.7_Subduction,Chapeltique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.636629,-88.264007
+M7.7_Subduction,Quelepa,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.51976,-88.233934
+M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,703.0,0.0,337.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.84323,-89.746472
+M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.84323,-89.746472
+M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.84323,-89.746472
+M7.7_Subduction,Armenia,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,575.0,0.0,1961.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.745446,-89.500581
+M7.7_Subduction,Armenia,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.745446,-89.500581
+M7.7_Subduction,Armenia,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.745446,-89.500581
+M7.7_Subduction,Izalco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,4274.0,0.0,1298.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.746213,-89.675629
+M7.7_Subduction,Izalco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,16.0,0.0,0.0,DAMAGED_UNITS,13.746213,-89.675629
+M7.7_Subduction,Izalco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.746213,-89.675629
+M7.7_Subduction,San Julian,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2350.0,0.0,1100.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697364,-89.558157
+M7.7_Subduction,San Julian,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.697364,-89.558157
+M7.7_Subduction,San Julian,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.697364,-89.558157
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,969.0,0.0,543.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Nahuizalco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,4274.0,0.0,1298.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.779218,-89.737295
+M7.7_Subduction,Nahuizalco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.779218,-89.737295
+M7.7_Subduction,Nahuizalco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.779218,-89.737295
+M7.7_Subduction,San Antonio del Monte,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,691.0,0.0,496.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.719432,-89.738823
+M7.7_Subduction,San Antonio del Monte,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.719432,-89.738823
+M7.7_Subduction,Santa Catarina Masahuat,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,876.0,0.0,862.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.788263,-89.766173
+M7.7_Subduction,Santa Catarina Masahuat,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.788263,-89.766173
+M7.7_Subduction,Santa Catarina Masahuat,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.788263,-89.766173
+M7.7_Subduction,Salcoatitán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,60.0,0.0,145.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.83356,-89.761291
+M7.7_Subduction,Salcoatitán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.83356,-89.761291
+M7.7_Subduction,Salcoatitán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.83356,-89.761291
+M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1001.0,0.0,189.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.589797,-89.82976
+M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.589797,-89.82976
+M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.589797,-89.82976
+M7.7_Subduction,Caluco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,402.0,0.0,231.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.725343,-89.661545
+M7.7_Subduction,Caluco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.725343,-89.661545
+M7.7_Subduction,Caluco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.725343,-89.661545
+M7.7_Subduction,Nahulingo,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,359.0,0.0,431.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.660916,-89.726116
+M7.7_Subduction,Nahulingo,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.660916,-89.726116
+M7.7_Subduction,Sonzacate,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,172.0,0.0,222.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.75404,-89.707563
+M7.7_Subduction,Sonzacate,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.75404,-89.707563
+M7.7_Subduction,Santo Domingo,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,537.0,0.0,20.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.717841,-89.797545
+M7.7_Subduction,Santo Domingo,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.717841,-89.797545
+M7.7_Subduction,Cuisnahuat,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,191.0,0.0,134.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.638627,-89.603876
+M7.7_Subduction,Cuisnahuat,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.638627,-89.603876
+M7.7_Subduction,Santa Isabel Ishuatán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,125.0,0.0,372.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.614683,-89.583387
+M7.7_Subduction,Santa Catarina Ishuatan,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,214.0,0.0,862.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Santa Catarina Ishuatan,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Santa Catarina Ishuatan,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1522.0,0.0,1031.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,Rosario de Mora,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1839.0,0.0,18.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.574521,-89.205804
+M7.7_Subduction,Rosario de Mora,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.574521,-89.205804
+M7.7_Subduction,Santo Tomás,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,340.0,0.0,843.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.642991,-89.133566
+M7.7_Subduction,Santo Tomás,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.642991,-89.133566
+M7.7_Subduction,San Jacinto,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,33.0,0.0,0.0,DAMAGED_UNITS,13.680304,-89.174153
+M7.7_Subduction,Mejicanos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1333.0,0.0,622.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.722484,-89.18699
+M7.7_Subduction,Mejicanos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.722484,-89.18699
+M7.7_Subduction,Mejicanos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.722484,-89.18699
+M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,405.0,0.0,104.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.722637,-89.170524
+M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.722637,-89.170524
+M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.722637,-89.170524
+M7.7_Subduction,Cuscatancingo,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2334.0,0.0,1685.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.776137,-89.178493
+M7.7_Subduction,Cuscatancingo,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.776137,-89.178493
+M7.7_Subduction,Santiago Texacuangos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,34.0,0.0,228.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.643055,-89.117119
+M7.7_Subduction,Planes de Renderos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,65.0,0.0,34.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.647329,-89.200417
+M7.7_Subduction,Panchimalco,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,195.0,0.0,1837.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.560518,-89.161312
+M7.7_Subduction,Panchimalco,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.560518,-89.161312
+M7.7_Subduction,San Marcos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,205.0,0.0,450.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.657875,-89.182996
+M7.7_Subduction,Soyapango,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,360.0,0.0,1500.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.703744,-89.15007
+M7.7_Subduction,Zona Metropolitana,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,46.0,0.0,6.0,DAMAGED_UNITS_COLLAPSED_UNITS,-12.031105,-77.069697
+M7.7_Subduction,Zona Metropolitana,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,-12.031105,-77.069697
+M7.7_Subduction,San Martín,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,164.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.738618,-89.055216
+M7.7_Subduction,Ilopango,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,555.0,0.0,172.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.670875,-89.044847
+M7.7_Subduction,Apopa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,880.0,0.0,1130.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.801304,-89.179078
+M7.7_Subduction,Apopa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.801304,-89.179078
+M7.7_Subduction,Apopa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.801304,-89.179078
+M7.7_Subduction,Ayutuxtepeque,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,387.0,0.0,131.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.754842,-89.218586
+M7.7_Subduction,Nejapa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1552.0,0.0,576.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.81421,-89.2303
+M7.7_Subduction,Nejapa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.81421,-89.2303
+M7.7_Subduction,Tonacatepeque,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,447.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.779962,-89.118167
+M7.7_Subduction,Tonacatepeque,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.779962,-89.118167
+M7.7_Subduction,Tonacatepeque,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.779962,-89.118167
+M7.7_Subduction,Guazapa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,80.0,0.0,0.0,DAMAGED_UNITS,13.876846,-89.171891
+M7.7_Subduction,Guazapa,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.876846,-89.171891
+M7.7_Subduction,Aguilares,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.94886,-89.20595
+M7.7_Subduction,El Paisnal,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,13.973917,-89.21722
+M7.7_Subduction,El Paisnal,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.973917,-89.21722
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1702.0,0.0,630.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,Tecoluca,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,997.0,0.0,2827.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.53697,-88.781294
+M7.7_Subduction,Tecoluca,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.53697,-88.781294
+M7.7_Subduction,Tecoluca,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.53697,-88.781294
+M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,841.0,0.0,538.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.667922,-88.779621
+M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.667922,-88.779621
+M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.667922,-88.779621
+M7.7_Subduction,Guadalupe,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,356.0,0.0,200.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.618646,-88.879958
+M7.7_Subduction,Guadalupe,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.618646,-88.879958
+M7.7_Subduction,Guadalupe,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.618646,-88.879958
+M7.7_Subduction,Verapaz,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,701.0,0.0,142.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.659863,-88.872312
+M7.7_Subduction,Verapaz,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.659863,-88.872312
+M7.7_Subduction,Verapaz,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.659863,-88.872312
+M7.7_Subduction,Tepetitan,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,391.0,0.0,84.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.647291,-88.834898
+M7.7_Subduction,Tepetitan,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.647291,-88.834898
+M7.7_Subduction,Tepetitan,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.647291,-88.834898
+M7.7_Subduction,San Cayetano Istepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,200.0,0.0,78.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.649871,-88.80943
+M7.7_Subduction,San Cayetano Istepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.649871,-88.80943
+M7.7_Subduction,San Cayetano Istepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.649871,-88.80943
+M7.7_Subduction,San Lorenzo,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,398.0,0.0,137.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.704252,-88.80484
+M7.7_Subduction,San Lorenzo,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.704252,-88.80484
+M7.7_Subduction,Santo Domingo,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,752.0,0.0,170.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.718585,-88.856321
+M7.7_Subduction,Santo Domingo,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.718585,-88.856321
+M7.7_Subduction,Santo Domingo,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.718585,-88.856321
+M7.7_Subduction,San Esteban Catarina,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,329.0,0.0,179.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.685089,-88.787632
+M7.7_Subduction,San Esteban Catarina,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.685089,-88.787632
+M7.7_Subduction,Santa Clara,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,678.0,0.0,29.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.702703,-88.72797
+M7.7_Subduction,San Ildefonso,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,911.0,0.0,150.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.705595,-88.559277
+M7.7_Subduction,San Ildefonso,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.705595,-88.559277
+M7.7_Subduction,San Marcos Lempa,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,77.0,0.0,0.0,DAMAGED_UNITS,13.421256,-88.695655
+M7.7_Subduction,San Sebastián,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,8959.0,0.0,54.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.722978,-88.816541
+M7.7_Subduction,San Sebastián,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.722978,-88.816541
+M7.7_Subduction,Santiago de María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1115.0,0.0,5000.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.482228,-88.465265
+M7.7_Subduction,Santiago de María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,13.482228,-88.465265
+M7.7_Subduction,Santiago de María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,13.482228,-88.465265
+M7.7_Subduction,San Agustín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,950.0,0.0,1116.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.430686,-88.593454
+M7.7_Subduction,San Agustín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,17.0,0.0,0.0,DAMAGED_UNITS,13.430686,-88.593454
+M7.7_Subduction,San Agustín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.430686,-88.593454
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,5866.0,0.0,3746.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Santa María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,753.0,0.0,275.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.347564,-88.416395
+M7.7_Subduction,Santa María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.347564,-88.416395
+M7.7_Subduction,Santa María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.347564,-88.416395
+M7.7_Subduction,Ozatlán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,260.0,0.0,583.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.383844,-88.505434
+M7.7_Subduction,Ozatlán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,13.383844,-88.505434
+M7.7_Subduction,San Dionisio,Usulután,,ProteccionCivil ,0.0,0.0,0.0,425.0,0.0,155.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.284502,-88.457254
+M7.7_Subduction,San Dionisio,Usulután,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.284502,-88.457254
+M7.7_Subduction,Santa Elena,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1253.0,0.0,1994.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.38161,-88.411583
+M7.7_Subduction,Santa Elena,Usulután,,ProteccionCivil ,0.0,0.0,0.0,17.0,0.0,0.0,DAMAGED_UNITS,13.38161,-88.411583
+M7.7_Subduction,Santa Elena,Usulután,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.38161,-88.411583
+M7.7_Subduction,Concepción Batres,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1200.0,0.0,480.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.341683,-88.37148
+M7.7_Subduction,Concepción Batres,Usulután,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.341683,-88.37148
+M7.7_Subduction,Jucuarán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,610.0,0.0,149.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.254344,-88.247672
+M7.7_Subduction,Jucuarán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,13.254344,-88.247672
+M7.7_Subduction,Jucuapa,Usulután,,ProteccionCivil ,0.0,0.0,0.0,576.0,0.0,2538.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.513933,-88.38468
+M7.7_Subduction,Jucuapa,Usulután,,ProteccionCivil ,0.0,0.0,0.0,11.0,0.0,0.0,DAMAGED_UNITS,13.513933,-88.38468
+M7.7_Subduction,Jucuapa,Usulután,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.513933,-88.38468
+M7.7_Subduction,Tecapán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,678.0,0.0,146.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.455587,-88.49132
+M7.7_Subduction,Tecapán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.455587,-88.49132
+M7.7_Subduction,Tecapán,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.455587,-88.49132
+M7.7_Subduction,California,Usulután,,ProteccionCivil ,0.0,0.0,0.0,578.0,0.0,154.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.441824,-88.463266
+M7.7_Subduction,California,Usulután,,ProteccionCivil ,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.441824,-88.463266
+M7.7_Subduction,California,Usulután,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.441824,-88.463266
+M7.7_Subduction,Puerto El Triunfo,Usulután,,ProteccionCivil ,0.0,0.0,0.0,793.0,0.0,635.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.274788,-88.547165
+M7.7_Subduction,Puerto El Triunfo,Usulután,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.274788,-88.547165
+M7.7_Subduction,Puerto El Triunfo,Usulután,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.274788,-88.547165
+M7.7_Subduction,San Francisco Javier,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1166.0,0.0,1243.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.419046,-88.571012
+M7.7_Subduction,San Francisco Javier,Usulután,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.419046,-88.571012
+M7.7_Subduction,San Francisco Javier,Usulután,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.419046,-88.571012
+M7.7_Subduction,Alegría,Usulután,,ProteccionCivil ,0.0,0.0,0.0,447.0,0.0,1029.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.498686,-88.487854
+M7.7_Subduction,Alegría,Usulután,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.498686,-88.487854
+M7.7_Subduction,Alegría,Usulután,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.498686,-88.487854
+M7.7_Subduction,Estanzuelas,Usulután,,ProteccionCivil ,0.0,0.0,0.0,865.0,0.0,54.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.643809,-88.493579
+M7.7_Subduction,Estanzuelas,Usulután,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.643809,-88.493579
+M7.7_Subduction,Estanzuelas,Usulután,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.643809,-88.493579
+M7.7_Subduction,Mercedes Umaña,Usulután,,ProteccionCivil ,0.0,0.0,0.0,942.0,0.0,1482.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.56221,-88.489229
+M7.7_Subduction,Mercedes Umaña,Usulután,,ProteccionCivil ,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS,13.56221,-88.489229
+M7.7_Subduction,Mercedes Umaña,Usulután,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.56221,-88.489229
+M7.7_Subduction,Jiquilisco,Usulután,,ProteccionCivil ,0.0,0.0,0.0,6707.0,0.0,4256.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.326665,-88.570209
+M7.7_Subduction,Jiquilisco,Usulután,,ProteccionCivil ,0.0,0.0,0.0,44.0,0.0,0.0,DAMAGED_UNITS,13.326665,-88.570209
+M7.7_Subduction,Jiquilisco,Usulután,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.326665,-88.570209
+M7.7_Subduction,Berlín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,3216.0,0.0,3155.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.497134,-88.530317
+M7.7_Subduction,Berlín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,28.0,0.0,0.0,DAMAGED_UNITS,13.497134,-88.530317
+M7.7_Subduction,Nueva Granada,Usulután,,ProteccionCivil ,0.0,0.0,0.0,500.0,0.0,425.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.595632,-88.448809
+M7.7_Subduction,Nueva Granada,Usulután,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.595632,-88.448809
+M7.7_Subduction,San Buenaventura,Usulután,,ProteccionCivil ,0.0,0.0,0.0,316.0,0.0,78.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.540065,-88.382374
+M7.7_Subduction,San Buenaventura,Usulután,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.540065,-88.382374
+M7.7_Subduction,Villa El Triunfo,Usulután,,ProteccionCivil ,0.0,0.0,0.0,700.0,0.0,300.0,DAMAGED_UNITS_COLLAPSED_UNITS,-12.182987,-76.942582
+M7.7_Subduction,Villa El Triunfo,Usulután,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,-12.182987,-76.942582
+M7.7_Subduction,Ereguayquín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,800.0,0.0,300.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.343521,-88.388855
+M7.7_Subduction,Ereguayquín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,13.343521,-88.388855

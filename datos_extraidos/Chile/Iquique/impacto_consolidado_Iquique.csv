@@ -1,0 +1,10 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M8.2_Iquique,Arica y Parinacota,Arica y Parinacota,,Wikipedia_Spanish,0.0,0.0,0.0,147.0,0.0,0.0,DAMAGED_UNITS,-18.57135,-69.788477
+M8.2_Iquique,Tarapacá,Tarapacá,,Wikipedia_Spanish,0.0,0.0,0.0,9400.0,0.0,0.0,DAMAGED_UNITS,-20.163667,-69.546345
+M8.2_Iquique,Tarapacá,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,9774.0,0.0,0.0,DAMAGED_UNITS,-20.163667,-69.546345
+M8.2_Iquique,Iquique,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,8700.0,0.0,0.0,DAMAGED_UNITS,-20.214066,-70.152465
+M8.2_Iquique,Tamarugal,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,1074.0,0.0,0.0,DAMAGED_UNITS,-20.959516,-69.379054
+M8.2_Iquique,Iquique,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,4760.0,0.0,0.0,DAMAGED_UNITS,-20.214066,-70.152465
+M8.2_Iquique,Iquique,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,3940.0,0.0,0.0,DAMAGED_UNITS,-20.214066,-70.152465
+M8.2_Iquique,Tamarugal,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,167.0,0.0,0.0,DAMAGED_UNITS,-20.959516,-69.379054
+M8.2_Iquique,Tamarugal,Tarapacá,,Alejandra_Isabel_Tapia_Tapia_Thesis_2017,0.0,0.0,0.0,907.0,0.0,0.0,DAMAGED_UNITS,-20.959516,-69.379054

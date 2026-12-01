@@ -1,0 +1,25 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Timber/Bamboo ,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,233.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Steel Frame ,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,38.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Tilt-up Concrete,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,131.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Concrete Frame,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,153.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,RC Frame with Masonry Infill,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,23.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Concrete Shear Wall,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,67.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Unreinforced Masonry ,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,183.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Concrete Masonry Unit,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,129.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Canterbury_Region,Canterbury_Region,Other,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,20.0,0.0,0.0,MODERATE,-35.193835,174.294701
+M6.1_Christchurch,Christchurch,Canterbury_Region,Timber/Bamboo ,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,233.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Steel Frame ,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,38.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Tilt-up Concrete,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,131.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Concrete Frame,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,153.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,RC Frame with Masonry Infill,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,23.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Concrete Shear Wall,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,67.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Unreinforced Masonry ,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,183.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Concrete Masonry Unit,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,129.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Other,Lin_et_al_2014 + Cambridge Earthquake Impact Database,0.0,0.0,0.0,20.0,0.0,0.0,MODERATE,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Unreinforced Masonry ,Moon_et_al_2014,0.0,0.0,0.0,0.0,178.0,31.0,HEAVY_MAJOR_COLLAPSED_UNITS,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Unreinforced Masonry ,Ingham_and_Griffith_2011,0.0,0.0,0.0,0.0,191.0,28.0,NONE_HEAVY_MAJOR_COLLAPSED_UNITS,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,RC frames,Kam_et_al_2011,0.0,179.0,0.0,102.0,0.0,76.0,GREEN_YELLOW_RED,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,RC shear walls,Kam_et_al_2011,0.0,44.0,0.0,29.0,0.0,18.0,GREEN_YELLOW_RED,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,RC frames with masonry infills,Kam_et_al_2011,0.0,98.0,0.0,86.0,0.0,25.0,GREEN_YELLOW_RED,-43.530955,172.636434
+M6.1_Christchurch,Christchurch,Canterbury_Region,Tilt up concrete,Kam_et_al_2011,0.0,120.0,0.0,40.0,0.0,16.0,GREEN_YELLOW_RED,-43.530955,172.636434

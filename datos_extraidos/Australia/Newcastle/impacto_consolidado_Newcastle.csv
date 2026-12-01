@@ -1,0 +1,14 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+M5.4_Newcastle,Newcastle,Newcastle,M pre-1920,EEFIT_Report and CEQID,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,M 1920-1940,EEFIT_Report and CEQID,0.0,0.0,0.0,177.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,M 1940-1960,EEFIT_Report and CEQID,0.0,0.0,0.0,93.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,M post-1960,EEFIT_Report and CEQID,0.0,0.0,0.0,48.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,RC pre-1920,EEFIT_Report and CEQID,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,RC 1920-1940,EEFIT_Report and CEQID,0.0,0.0,0.0,25.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,RC 1940-1960,EEFIT_Report and CEQID,0.0,0.0,0.0,46.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,RC post-1960,EEFIT_Report and CEQID,0.0,0.0,0.0,64.0,0.0,0.0,DAMAGED_UNITS,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,Unreinforced Masonry Commercial,Bocchini_et_al_2015 and GEMECD,0.0,0.0,0.0,96.0,0.0,0.0,DAMAGED_UNITS_D5,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,Unreinforced Masonry Residential,Bocchini_et_al_2015 and GEMECD,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS_D5,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,Reinforced Concrete Commercial,Bocchini_et_al_2015 and GEMECD,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS_D5,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,Timber Commercial,Bocchini_et_al_2015 and GEMECD,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS_D5,-32.919295,151.779535
+M5.4_Newcastle,Newcastle,Newcastle,Timber Residential,Bocchini_et_al_2015 and GEMECD,0.0,0.0,0.0,13.0,0.0,0.0,DAMAGED_UNITS_D5,-32.919295,151.779535
