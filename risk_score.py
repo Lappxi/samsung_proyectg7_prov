@@ -2,12 +2,19 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+
 def buscar_archivos_impacto(base_dir: Path) -> list[Path]:
   # Busca archivos CSV de impacto en subcarpetas
   raiz_datos = base_dir / "datos_extraidos"
   if not raiz_datos.exists():
     raiz_datos = base_dir
   return sorted(raiz_datos.rglob("impacto_consolidado_*.csv"))
+
+
+def buscar_impacto_evento(carpeta_evento: Path) -> Path | None:
+  """Retorna el primer impacto_consolidado_*.csv dentro de la carpeta del evento."""
+  archivos = sorted(Path(carpeta_evento).glob("impacto_consolidado_*.csv"))
+  return archivos[0] if archivos else None
 
 
 def resolver_estaciones_evento(carpeta_evento: Path) -> Path | None:
@@ -89,17 +96,17 @@ def preparar_estaciones(stations_path: Path) -> pd.DataFrame:
       st, ["longitude", "lon", "lng", "long", "x", "station_lon"]
   )
   col_pga = _detectar_columna(
-    st,
-    [
-        "pga_value",
-        "pga",
-        "pga_g",
-        "pga(g)",
-        "pga (g)",
-        "pga_cm_s2",
-        "max_pga",
-    ],
-)
+      st,
+      [
+          "pga_value",
+          "pga",
+          "pga_g",
+          "pga(g)",
+          "pga (g)",
+          "pga_cm_s2",
+          "max_pga",
+      ],
+  )
   col_vs30 = _detectar_columna(st, ["vs30", "vs30_ms", "vs_30", "site_vs30"])
   col_id = _detectar_columna(
       st, ["station_code", "station", "station_id", "code", "name", "id"]
@@ -514,22 +521,37 @@ def procesar_evento(
   return salida_csv
 
 
-if __name__ == "__main__":
-  base_dir = Path(__file__).resolve().parent
-  archivos_impacto = buscar_archivos_impacto(base_dir)
+def generar_todos(
+    base_dir: Path | str | None = None,
+    pga_en_cm_s2: bool = False,
+) -> list[Path]:
+  """Genera risk_score_*.csv para todos los eventos con impacto consolidado."""
+  raiz = (
+      Path(base_dir)
+      if base_dir is not None
+      else Path(__file__).resolve().parent
+  )
+  archivos_impacto = buscar_archivos_impacto(raiz)
 
   if not archivos_impacto:
-    raise FileNotFoundError(
-        f"No se encontraron archivos 'impacto_consolidado_*.csv' en {base_dir}"
+    print(
+        "[AVISO] No se encontraron archivos 'impacto_consolidado_*.csv' en "
+        f"{raiz}"
     )
+    return []
 
   generados = []
   for imp_path in archivos_impacto:
     try:
-      res = procesar_evento(imp_path)
+      res = procesar_evento(imp_path, pga_en_cm_s2=pga_en_cm_s2)
       if res is not None:
         generados.append(res)
     except Exception as exc:
       print(f"[ERROR] Falló {imp_path}: {exc}")
 
   print(f"\nTotal de tablas de riesgo generadas: {len(generados)}")
+  return generados
+
+
+if __name__ == "__main__":
+  generar_todos()

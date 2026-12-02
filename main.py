@@ -8,6 +8,7 @@ from pathlib import Path
 
 from file_handler import (
     DATA_FOLDER,
+    OUTPUT_FOLDER,
     consolidate_data,
     data_to_dic,
     process_impact_data,
@@ -25,6 +26,7 @@ earthquakes = {}
 
 def cargar_terremotos(folder):
     # Carga los terremotos por region/pais en el diccionario
+    earthquakes.clear()
     for subfolder in sorted(folder.iterdir()):
         if subfolder.is_dir():
             try:
@@ -67,7 +69,9 @@ def main():
     # Genera risk_score_*.csv para cada evento con datos suficientes
     if generar_risk_scores is not None:
         try:
-            generar_risk_scores()
+            output_dir = Path(OUTPUT_FOLDER)
+            raiz_riesgo = output_dir if output_dir.exists() else Path(__file__).resolve().parent
+            generar_risk_scores(raiz_riesgo)
         except Exception as exc:
             print(f'[Error] risk score generation failed: {exc}')
     else:

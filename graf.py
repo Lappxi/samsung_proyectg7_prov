@@ -65,6 +65,12 @@ def buscar_archivo_riesgo(nombre_evento: str) -> Path:
     return coincidencias[int(seleccion) - 1]
 
 
+def buscar_riesgo_en_evento(carpeta_evento: Path | str) -> Path | None:
+    """Retorna el primer risk_score_*.csv dentro de la carpeta del evento."""
+    archivos = sorted(Path(carpeta_evento).glob("risk_score_*.csv"))
+    return archivos[0] if archivos else None
+
+
 def leer_informacion_evento(ruta: Path) -> dict[str, str]:
     """Lee el CSV del evento en formato FIELD,DESCRIPTION."""
     if not ruta.is_file():
@@ -256,9 +262,9 @@ def graficar_promedio_por_ubicacion(
 
 def graficar_riesgo_por_taxonomia(
     resumen: pd.DataFrame, titulo_evento: str
-) -> None:
+) -> plt.Figure | None:
     if resumen.empty:
-        return
+        return None
 
     ordenado = resumen.sort_values("riesgo_promedio", ascending=True)
     etiquetas = [
@@ -289,6 +295,7 @@ def graficar_riesgo_por_taxonomia(
     ax.set_title(f"Riesgo promedio por taxonomía — {titulo_evento}")
     ax.grid(axis="x", linestyle="--", alpha=0.35)
     fig.tight_layout()
+    return fig
 
 
 def graficar_relacion(
@@ -391,7 +398,9 @@ def graficar_relacion(
     return correlacion
 
 
-def graficar_evento(ruta_riesgo: Path) -> None:
+def crear_figuras_evento(ruta_riesgo: Path | str) -> list[tuple[str, plt.Figure]]:
+    """Genera y retorna las figuras Matplotlib del evento sin llamar a plt.show()."""
+    ruta_riesgo = Path(ruta_riesgo)
     ruta_info = ruta_riesgo.parent / "earthquake_information.csv"
     info = leer_informacion_evento(ruta_info)
     resumen, resumen_taxonomia = preparar_datos(ruta_riesgo, info)
@@ -418,6 +427,8 @@ def graficar_evento(ruta_riesgo: Path) -> None:
     )
     nombres_a_etiquetar.add(str(ubicacion_cercana["UBICACION_ZONA"]))
 
+    figuras: list[tuple[str, plt.Figure]] = []
+
     fig_barras, ax_barras = plt.subplots(
         figsize=(11, max(6, len(resumen) * 0.32))
     )
@@ -430,7 +441,11 @@ def graficar_evento(ruta_riesgo: Path) -> None:
         fontsize=12,
     )
     fig_barras.tight_layout()
-    graficar_riesgo_por_taxonomia(resumen_taxonomia, evento)
+    figuras.append(("Riesgo por ubicación", fig_barras))
+
+    fig_taxonomia = graficar_riesgo_por_taxonomia(resumen_taxonomia, evento)
+    if fig_taxonomia is not None:
+        figuras.append(("Riesgo por taxonomía", fig_taxonomia))
 
     fig_relaciones, axes = plt.subplots(1, 2, figsize=(14, 6), squeeze=False)
     ax_pga_vs30 = axes[0, 0]
@@ -467,7 +482,13 @@ def graficar_evento(ruta_riesgo: Path) -> None:
         "la distancia se mide desde cada sitio al epicentro."
     )
     fig_relaciones.tight_layout()
+    figuras.append(("PGA vs Vs30 y Distancia", fig_relaciones))
 
+    return figuras
+
+
+def graficar_evento(ruta_riesgo: Path) -> None:
+    crear_figuras_evento(ruta_riesgo)
     plt.show()
 
 

@@ -1,0 +1,742 @@
+EVENTO,UBICACION_ZONA,REGION_ADMIN,TAXONOMIA,REFERENCIA,UNKNOWN,SAFE_BASE,MINOR,MODERATE,SEVERE,COLLAPSE,ESQUEMA_DETECTADO,latitude,longitude
+Sequence_UmbriaMarche,Acquacanina		 ,,M2,Colombi et al. (Marche),0.0,24.0,1.0,3.0,9.0,9.0,D0_D1_D2_D3_D4_D5,43.029,13.175
+Sequence_UmbriaMarche,Acquacanina		 ,,M3,Colombi et al. (Marche),0.0,4.0,1.0,0.0,5.0,6.0,D0_D1_D2_D3_D4_D5,43.029,13.175
+Sequence_UmbriaMarche,Acquacanina		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.029,13.175
+Sequence_UmbriaMarche,Acqualagna		 ,,M1,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acqualagna		 ,,M2,Colombi et al. (Marche),0.0,45.0,13.0,11.0,15.0,8.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acqualagna		 ,,M3,Colombi et al. (Marche),0.0,10.0,5.0,3.0,4.0,12.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acqualagna		 ,,RC,Colombi et al. (Marche),0.0,6.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acqualagna		 ,,MX,Colombi et al. (Marche),0.0,4.0,1.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acquasanta Terme		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acquasanta Terme		 ,,M2,Colombi et al. (Marche),0.0,50.0,10.0,5.0,25.0,22.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acquasanta Terme		 ,,M3,Colombi et al. (Marche),0.0,10.0,1.0,1.0,12.0,28.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acquasanta Terme		 ,,RC,Colombi et al. (Marche),0.0,1.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Acquasanta Terme		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.619,12.673
+Sequence_UmbriaMarche,Agugliano		 ,,M2,Colombi et al. (Marche),0.0,4.0,0.0,2.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.544,13.389
+Sequence_UmbriaMarche,Agugliano		 ,,M3,Colombi et al. (Marche),0.0,0.0,2.0,0.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.544,13.389
+Sequence_UmbriaMarche,Agugliano		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.544,13.389
+Sequence_UmbriaMarche,Amandola		 ,,M2,Colombi et al. (Marche),0.0,34.0,10.0,5.0,23.0,19.0,D0_D1_D2_D3_D4_D5,42.98,3.357
+Sequence_UmbriaMarche,Amandola		 ,,M3,Colombi et al. (Marche),0.0,20.0,5.0,3.0,17.0,22.0,D0_D1_D2_D3_D4_D5,42.98,3.357
+Sequence_UmbriaMarche,Amandola		 ,,RC,Colombi et al. (Marche),0.0,7.0,1.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,42.98,3.357
+Sequence_UmbriaMarche,Amandola		 ,,MX,Colombi et al. (Marche),0.0,3.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.98,3.357
+Sequence_UmbriaMarche,Ancona		 ,,M2,Colombi et al. (Marche),0.0,8.0,1.0,0.0,4.0,10.0,D0_D1_D2_D3_D4_D5,43.603,13.507
+Sequence_UmbriaMarche,Ancona		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,1.0,0.0,4.0,D0_D1_D2_D3_D4_D5,43.603,13.507
+Sequence_UmbriaMarche,Ancona		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.603,13.507
+Sequence_UmbriaMarche,Ancona		 ,,ST,Colombi et al. (Marche),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.603,13.507
+Sequence_UmbriaMarche,Apecchio		 ,,M2,Colombi et al. (Marche),0.0,26.0,2.0,3.0,11.0,16.0,D0_D1_D2_D3_D4_D5,43.559,12.42
+Sequence_UmbriaMarche,Apecchio		 ,,M3,Colombi et al. (Marche),0.0,4.0,5.0,1.0,9.0,4.0,D0_D1_D2_D3_D4_D5,43.559,12.42
+Sequence_UmbriaMarche,Apecchio		 ,,RC,Colombi et al. (Marche),0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.559,12.42
+Sequence_UmbriaMarche,Apecchio		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.559,12.42
+Sequence_UmbriaMarche,Apiro		 ,,M2,Colombi et al. (Marche),0.0,48.0,15.0,10.0,31.0,25.0,D0_D1_D2_D3_D4_D5,43.391,13.132
+Sequence_UmbriaMarche,Apiro		 ,,M3,Colombi et al. (Marche),0.0,24.0,14.0,2.0,22.0,39.0,D0_D1_D2_D3_D4_D5,43.391,13.132
+Sequence_UmbriaMarche,Apiro		 ,,RC,Colombi et al. (Marche),0.0,7.0,1.0,3.0,3.0,1.0,D0_D1_D2_D3_D4_D5,43.391,13.132
+Sequence_UmbriaMarche,Apiro		 ,,ST,Colombi et al. (Marche),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.391,13.132
+Sequence_UmbriaMarche,Apiro		 ,,MX,Colombi et al. (Marche),0.0,5.0,1.0,2.0,0.0,3.0,D0_D1_D2_D3_D4_D5,43.391,13.132
+Sequence_UmbriaMarche,Appignano del Tronto		 ,,M2,Colombi et al. (Marche),0.0,8.0,4.0,3.0,12.0,3.0,D0_D1_D2_D3_D4_D5,42.897,13.668
+Sequence_UmbriaMarche,Appignano del Tronto		 ,,M3,Colombi et al. (Marche),0.0,2.0,1.0,1.0,1.0,3.0,D0_D1_D2_D3_D4_D5,42.897,13.668
+Sequence_UmbriaMarche,Appignano		 ,,M2,Colombi et al. (Marche),0.0,5.0,1.0,1.0,3.0,5.0,D0_D1_D2_D3_D4_D5,43.364,13.347
+Sequence_UmbriaMarche,Appignano		 ,,M3,Colombi et al. (Marche),0.0,3.0,0.0,0.0,1.0,6.0,D0_D1_D2_D3_D4_D5,43.364,13.347
+Sequence_UmbriaMarche,Appignano		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.364,13.347
+Sequence_UmbriaMarche,Appignano		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.364,13.347
+Sequence_UmbriaMarche,Arcevia		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.499,12.94
+Sequence_UmbriaMarche,Arcevia		 ,,M2,Colombi et al. (Marche),0.0,205.0,40.0,17.0,91.0,68.0,D0_D1_D2_D3_D4_D5,43.499,12.94
+Sequence_UmbriaMarche,Arcevia		 ,,M3,Colombi et al. (Marche),0.0,39.0,15.0,2.0,37.0,37.0,D0_D1_D2_D3_D4_D5,43.499,12.94
+Sequence_UmbriaMarche,Arcevia		 ,,RC,Colombi et al. (Marche),0.0,10.0,4.0,2.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.499,12.94
+Sequence_UmbriaMarche,Arcevia		 ,,ST,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.499,12.94
+Sequence_UmbriaMarche,Arcevia		 ,,MX,Colombi et al. (Marche),0.0,14.0,2.0,5.0,4.0,2.0,D0_D1_D2_D3_D4_D5,43.499,12.94
+Sequence_UmbriaMarche,Arquata del Tronto		 ,,M2,Colombi et al. (Marche),0.0,62.0,19.0,6.0,24.0,34.0,D0_D1_D2_D3_D4_D5,42.772,13.296
+Sequence_UmbriaMarche,Arquata del Tronto		 ,,M3,Colombi et al. (Marche),0.0,28.0,9.0,4.0,24.0,40.0,D0_D1_D2_D3_D4_D5,42.772,13.296
+Sequence_UmbriaMarche,Arquata del Tronto		 ,,RC,Colombi et al. (Marche),0.0,5.0,2.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,42.772,13.296
+Sequence_UmbriaMarche,Arquata del Tronto		 ,,MX,Colombi et al. (Marche),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.772,13.296
+Sequence_UmbriaMarche,Ascoli Piceno		 ,,M2,Colombi et al. (Marche),0.0,83.0,36.0,18.0,29.0,29.0,D0_D1_D2_D3_D4_D5,42.853,13.578
+Sequence_UmbriaMarche,Ascoli Piceno		 ,,M3,Colombi et al. (Marche),0.0,32.0,14.0,6.0,33.0,62.0,D0_D1_D2_D3_D4_D5,42.853,13.578
+Sequence_UmbriaMarche,Ascoli Piceno		 ,,RC,Colombi et al. (Marche),0.0,20.0,5.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.853,13.578
+Sequence_UmbriaMarche,Ascoli Piceno		 ,,MX,Colombi et al. (Marche),0.0,4.0,1.0,0.0,4.0,2.0,D0_D1_D2_D3_D4_D5,42.853,13.578
+Sequence_UmbriaMarche,Barbara		 ,,M2,Colombi et al. (Marche),0.0,22.0,2.0,1.0,15.0,5.0,D0_D1_D2_D3_D4_D5,43.579,13.025
+Sequence_UmbriaMarche,Barbara		 ,,M3,Colombi et al. (Marche),0.0,7.0,5.0,0.0,2.0,6.0,D0_D1_D2_D3_D4_D5,43.579,13.025
+Sequence_UmbriaMarche,Barbara		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.579,13.025
+Sequence_UmbriaMarche,Barbara		 ,,MX,Colombi et al. (Marche),0.0,3.0,2.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.579,13.025
+Sequence_UmbriaMarche,Barchi		 ,,M2,Colombi et al. (Marche),0.0,1.0,0.0,0.0,2.0,1.0,D0_D1_D2_D3_D4_D5,43.672,12.929
+Sequence_UmbriaMarche,Barchi		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.672,12.929
+Sequence_UmbriaMarche,Belforte del Chienti		 ,,M2,Colombi et al. (Marche),0.0,46.0,7.0,5.0,15.0,18.0,D0_D1_D2_D3_D4_D5,43.163,13.238
+Sequence_UmbriaMarche,Belforte del Chienti		 ,,M3,Colombi et al. (Marche),0.0,17.0,5.0,4.0,21.0,24.0,D0_D1_D2_D3_D4_D5,43.163,13.238
+Sequence_UmbriaMarche,Belforte del Chienti		 ,,RC,Colombi et al. (Marche),0.0,5.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.163,13.238
+Sequence_UmbriaMarche,Belforte del Chienti		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.163,13.238
+Sequence_UmbriaMarche,Belmonte Piceno		 ,,M2,Colombi et al. (Marche),0.0,7.0,1.0,1.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.091,13.539
+Sequence_UmbriaMarche,Belmonte Piceno		 ,,M3,Colombi et al. (Marche),0.0,1.0,1.0,0.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.091,13.539
+Sequence_UmbriaMarche,Belmonte Piceno		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.091,13.539
+Sequence_UmbriaMarche,Belvedere Ostrense		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.58,3.167
+Sequence_UmbriaMarche,Belvedere Ostrense		 ,,M2,Colombi et al. (Marche),0.0,23.0,5.0,2.0,6.0,6.0,D0_D1_D2_D3_D4_D5,43.58,3.167
+Sequence_UmbriaMarche,Belvedere Ostrense		 ,,M3,Colombi et al. (Marche),0.0,6.0,1.0,0.0,2.0,6.0,D0_D1_D2_D3_D4_D5,43.58,3.167
+Sequence_UmbriaMarche,Belvedere Ostrense		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.58,3.167
+Sequence_UmbriaMarche,Belvedere Ostrense		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,1.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.58,3.167
+Sequence_UmbriaMarche,Bolognola		 ,,M2,Colombi et al. (Marche),0.0,11.0,3.0,2.0,10.0,3.0,D0_D1_D2_D3_D4_D5,42.993,13.228
+Sequence_UmbriaMarche,Bolognola		 ,,M3,Colombi et al. (Marche),0.0,2.0,3.0,0.0,5.0,7.0,D0_D1_D2_D3_D4_D5,42.993,13.228
+Sequence_UmbriaMarche,Bolognola		 ,,RC,Colombi et al. (Marche),0.0,14.0,0.0,2.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.993,13.228
+Sequence_UmbriaMarche,Bolognola		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.993,13.228
+Sequence_UmbriaMarche,Borgo Pace		 ,,M2,Colombi et al. (Marche),0.0,13.0,0.0,1.0,3.0,2.0,D0_D1_D2_D3_D4_D5,43.658,12.295
+Sequence_UmbriaMarche,Borgo Pace		 ,,M3,Colombi et al. (Marche),0.0,2.0,1.0,0.0,4.0,3.0,D0_D1_D2_D3_D4_D5,43.658,12.295
+Sequence_UmbriaMarche,Borgo Pace		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.658,12.295
+Sequence_UmbriaMarche,Borgo Pace		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.658,12.295
+Sequence_UmbriaMarche,Cagli		 ,,M2,Colombi et al. (Marche),0.0,159.0,26.0,13.0,79.0,53.0,D0_D1_D2_D3_D4_D5,43.546,12.651
+Sequence_UmbriaMarche,Cagli		 ,,M3,Colombi et al. (Marche),0.0,30.0,16.0,3.0,32.0,48.0,D0_D1_D2_D3_D4_D5,43.546,12.651
+Sequence_UmbriaMarche,Cagli		 ,,RC,Colombi et al. (Marche),0.0,25.0,0.0,2.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.546,12.651
+Sequence_UmbriaMarche,Cagli		 ,,MX,Colombi et al. (Marche),0.0,11.0,1.0,3.0,4.0,1.0,D0_D1_D2_D3_D4_D5,43.546,12.651
+Sequence_UmbriaMarche,Caldarola		 ,,M1,Colombi et al. (Marche),0.0,0.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.137,13.226
+Sequence_UmbriaMarche,Caldarola		 ,,M2,Colombi et al. (Marche),0.0,52.0,15.0,9.0,29.0,20.0,D0_D1_D2_D3_D4_D5,43.137,13.226
+Sequence_UmbriaMarche,Caldarola		 ,,M3,Colombi et al. (Marche),0.0,32.0,8.0,5.0,25.0,44.0,D0_D1_D2_D3_D4_D5,43.137,13.226
+Sequence_UmbriaMarche,Caldarola		 ,,RC,Colombi et al. (Marche),0.0,12.0,1.0,1.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.137,13.226
+Sequence_UmbriaMarche,Caldarola		 ,,ST,Colombi et al. (Marche),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.137,13.226
+Sequence_UmbriaMarche,Caldarola		 ,,MX,Colombi et al. (Marche),0.0,6.0,2.0,0.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.137,13.226
+Sequence_UmbriaMarche,Camerino		 ,,M1,Colombi et al. (Marche),0.0,4.0,1.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.135,13.068
+Sequence_UmbriaMarche,Camerino		 ,,M2,Colombi et al. (Marche),0.0,290.0,63.0,41.0,147.0,127.0,D0_D1_D2_D3_D4_D5,43.135,13.068
+Sequence_UmbriaMarche,Camerino		 ,,M3,Colombi et al. (Marche),0.0,169.0,71.0,46.0,124.0,272.0,D0_D1_D2_D3_D4_D5,43.135,13.068
+Sequence_UmbriaMarche,Camerino		 ,,RC,Colombi et al. (Marche),0.0,50.0,2.0,7.0,3.0,4.0,D0_D1_D2_D3_D4_D5,43.135,13.068
+Sequence_UmbriaMarche,Camerino		 ,,ST,Colombi et al. (Marche),0.0,2.0,0.0,1.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.135,13.068
+Sequence_UmbriaMarche,Camerino		 ,,MX,Colombi et al. (Marche),0.0,31.0,3.0,2.0,4.0,7.0,D0_D1_D2_D3_D4_D5,43.135,13.068
+Sequence_UmbriaMarche,Camporotondo di Fiastrone		 ,,M2,Colombi et al. (Marche),0.0,18.0,6.0,5.0,14.0,9.0,D0_D1_D2_D3_D4_D5,43.131,13.265
+Sequence_UmbriaMarche,Camporotondo di Fiastrone		 ,,M3,Colombi et al. (Marche),0.0,7.0,4.0,1.0,8.0,6.0,D0_D1_D2_D3_D4_D5,43.131,13.265
+Sequence_UmbriaMarche,Camporotondo di Fiastrone		 ,,RC,Colombi et al. (Marche),0.0,7.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.131,13.265
+Sequence_UmbriaMarche,Camporotondo di Fiastrone		 ,,ST,Colombi et al. (Marche),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.131,13.265
+Sequence_UmbriaMarche,Camporotondo di Fiastrone		 ,,MX,Colombi et al. (Marche),0.0,2.0,0.0,0.0,3.0,1.0,D0_D1_D2_D3_D4_D5,43.131,13.265
+Sequence_UmbriaMarche,Cantiano		 ,,M2,Colombi et al. (Marche),0.0,127.0,19.0,3.0,44.0,37.0,D0_D1_D2_D3_D4_D5,43.473,12.628
+Sequence_UmbriaMarche,Cantiano		 ,,M3,Colombi et al. (Marche),0.0,25.0,11.0,2.0,17.0,27.0,D0_D1_D2_D3_D4_D5,43.473,12.628
+Sequence_UmbriaMarche,Cantiano		 ,,RC,Colombi et al. (Marche),0.0,18.0,0.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.473,12.628
+Sequence_UmbriaMarche,Cantiano		 ,,MX,Colombi et al. (Marche),0.0,10.0,1.0,1.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.473,12.628
+Sequence_UmbriaMarche,Carassai		 ,,M2,Colombi et al. (Marche),0.0,10.0,3.0,6.0,4.0,9.0,D0_D1_D2_D3_D4_D5,43.031,13.686
+Sequence_UmbriaMarche,Carassai		 ,,M3,Colombi et al. (Marche),0.0,9.0,1.0,1.0,1.0,7.0,D0_D1_D2_D3_D4_D5,43.031,13.686
+Sequence_UmbriaMarche,Carassai		 ,,RC,Colombi et al. (Marche),0.0,4.0,0.0,1.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.031,13.686
+Sequence_UmbriaMarche,Carassai		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.031,13.686
+Sequence_UmbriaMarche,Carpegna		 ,,M2,Colombi et al. (Marche),0.0,3.0,0.0,0.0,3.0,0.0,D0_D1_D2_D3_D4_D5,43.781,12.336
+Sequence_UmbriaMarche,Carpegna		 ,,M3,Colombi et al. (Marche),0.0,0.0,1.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.781,12.336
+Sequence_UmbriaMarche,Carpegna		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.781,12.336
+Sequence_UmbriaMarche,Castel Colonna		 ,,M2,Colombi et al. (Marche),0.0,7.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.679,13.107
+Sequence_UmbriaMarche,Castel Colonna		 ,,M3,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.679,13.107
+Sequence_UmbriaMarche,Castel Colonna		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.679,13.107
+Sequence_UmbriaMarche,Castel Colonna		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.679,13.107
+Sequence_UmbriaMarche,Castel di Lama		 ,,M2,Colombi et al. (Marche),0.0,6.0,1.0,0.0,1.0,7.0,D0_D1_D2_D3_D4_D5,42.861,13.716
+Sequence_UmbriaMarche,Castel di Lama		 ,,M3,Colombi et al. (Marche),0.0,2.0,1.0,0.0,3.0,4.0,D0_D1_D2_D3_D4_D5,42.861,13.716
+Sequence_UmbriaMarche,Castel di Lama		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.861,13.716
+Sequence_UmbriaMarche,Castelbellino		 ,,M2,Colombi et al. (Marche),0.0,22.0,5.0,0.0,12.0,9.0,D0_D1_D2_D3_D4_D5,43.486,13.145
+Sequence_UmbriaMarche,Castelbellino		 ,,M3,Colombi et al. (Marche),0.0,4.0,1.0,0.0,5.0,9.0,D0_D1_D2_D3_D4_D5,43.486,13.145
+Sequence_UmbriaMarche,Castelbellino		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.486,13.145
+Sequence_UmbriaMarche,Castelbellino		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.486,13.145
+Sequence_UmbriaMarche,Castelleone di Suasa		 ,,M2,Colombi et al. (Marche),0.0,13.0,5.0,0.0,9.0,4.0,D0_D1_D2_D3_D4_D5,43.608,12.977
+Sequence_UmbriaMarche,Castelleone di Suasa		 ,,M3,Colombi et al. (Marche),0.0,4.0,0.0,0.0,6.0,7.0,D0_D1_D2_D3_D4_D5,43.608,12.977
+Sequence_UmbriaMarche,Castelleone di Suasa		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.608,12.977
+Sequence_UmbriaMarche,Castelplanio		 ,,M1,Colombi et al. (Marche),0.0,0.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.493,13.082
+Sequence_UmbriaMarche,Castelplanio		 ,,M2,Colombi et al. (Marche),0.0,55.0,9.0,6.0,35.0,11.0,D0_D1_D2_D3_D4_D5,43.493,13.082
+Sequence_UmbriaMarche,Castelplanio		 ,,M3,Colombi et al. (Marche),0.0,15.0,4.0,0.0,9.0,9.0,D0_D1_D2_D3_D4_D5,43.493,13.082
+Sequence_UmbriaMarche,Castelplanio		 ,,RC,Colombi et al. (Marche),0.0,7.0,1.0,1.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.493,13.082
+Sequence_UmbriaMarche,Castelplanio		 ,,MX,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.493,13.082
+Sequence_UmbriaMarche,Castelraimondo		 ,,M2,Colombi et al. (Marche),0.0,88.0,24.0,13.0,31.0,25.0,D0_D1_D2_D3_D4_D5,43.209,13.057
+Sequence_UmbriaMarche,Castelraimondo		 ,,M3,Colombi et al. (Marche),0.0,34.0,10.0,8.0,23.0,60.0,D0_D1_D2_D3_D4_D5,43.209,13.057
+Sequence_UmbriaMarche,Castelraimondo		 ,,RC,Colombi et al. (Marche),0.0,23.0,5.0,7.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.209,13.057
+Sequence_UmbriaMarche,Castelraimondo		 ,,MX,Colombi et al. (Marche),0.0,13.0,2.0,2.0,3.0,0.0,D0_D1_D2_D3_D4_D5,43.209,13.057
+Sequence_UmbriaMarche,Castelsantangelo sul Nera		 ,,M2,Colombi et al. (Marche),0.0,90.0,26.0,5.0,26.0,24.0,D0_D1_D2_D3_D4_D5,42.895,13.153
+Sequence_UmbriaMarche,Castelsantangelo sul Nera		 ,,M3,Colombi et al. (Marche),0.0,48.0,19.0,4.0,26.0,74.0,D0_D1_D2_D3_D4_D5,42.895,13.153
+Sequence_UmbriaMarche,Castelsantangelo sul Nera		 ,,RC,Colombi et al. (Marche),0.0,12.0,1.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.895,13.153
+Sequence_UmbriaMarche,Castelsantangelo sul Nera		 ,,ST,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.895,13.153
+Sequence_UmbriaMarche,Castelsantangelo sul Nera		 ,,MX,Colombi et al. (Marche),0.0,2.0,3.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,42.895,13.153
+Sequence_UmbriaMarche,Castignano		 ,,M2,Colombi et al. (Marche),0.0,3.0,1.0,1.0,0.0,3.0,D0_D1_D2_D3_D4_D5,42.937,13.622
+Sequence_UmbriaMarche,Castignano		 ,,M3,Colombi et al. (Marche),0.0,0.0,2.0,0.0,1.0,4.0,D0_D1_D2_D3_D4_D5,42.937,13.622
+Sequence_UmbriaMarche,Castignano		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.937,13.622
+Sequence_UmbriaMarche,Castignano		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.937,13.622
+Sequence_UmbriaMarche,Castorano		 ,,M1,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,42.898,13.727
+Sequence_UmbriaMarche,Castorano		 ,,M2,Colombi et al. (Marche),0.0,8.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.898,13.727
+Sequence_UmbriaMarche,Castorano		 ,,M3,Colombi et al. (Marche),0.0,3.0,2.0,0.0,3.0,4.0,D0_D1_D2_D3_D4_D5,42.898,13.727
+Sequence_UmbriaMarche,Castorano		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.898,13.727
+Sequence_UmbriaMarche,Cessapalombo		 ,,M2,Colombi et al. (Marche),0.0,38.0,12.0,6.0,14.0,19.0,D0_D1_D2_D3_D4_D5,43.108,13.258
+Sequence_UmbriaMarche,Cessapalombo		 ,,M3,Colombi et al. (Marche),0.0,11.0,3.0,5.0,8.0,22.0,D0_D1_D2_D3_D4_D5,43.108,13.258
+Sequence_UmbriaMarche,Cessapalombo		 ,,RC,Colombi et al. (Marche),0.0,6.0,0.0,5.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.108,13.258
+Sequence_UmbriaMarche,Cessapalombo		 ,,MX,Colombi et al. (Marche),0.0,1.0,1.0,0.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.108,13.258
+Sequence_UmbriaMarche,Cingoli		 ,,M1,Colombi et al. (Marche),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.375,13.216
+Sequence_UmbriaMarche,Cingoli		 ,,M2,Colombi et al. (Marche),0.0,86.0,26.0,10.0,55.0,44.0,D0_D1_D2_D3_D4_D5,43.375,13.216
+Sequence_UmbriaMarche,Cingoli		 ,,M3,Colombi et al. (Marche),0.0,43.0,14.0,9.0,40.0,61.0,D0_D1_D2_D3_D4_D5,43.375,13.216
+Sequence_UmbriaMarche,Cingoli		 ,,RC,Colombi et al. (Marche),0.0,16.0,4.0,3.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.375,13.216
+Sequence_UmbriaMarche,Cingoli		 ,,MX,Colombi et al. (Marche),0.0,8.0,0.0,2.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.375,13.216
+Sequence_UmbriaMarche,Colli del Tronto		 ,,M2,Colombi et al. (Marche),0.0,4.0,1.0,0.0,3.0,4.0,D0_D1_D2_D3_D4_D5,42.876,13.748
+Sequence_UmbriaMarche,Colli del Tronto		 ,,M3,Colombi et al. (Marche),0.0,0.0,3.0,0.0,3.0,0.0,D0_D1_D2_D3_D4_D5,42.876,13.748
+Sequence_UmbriaMarche,Colli del Tronto		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.876,13.748
+Sequence_UmbriaMarche,Comunanza		 ,,M2,Colombi et al. (Marche),0.0,20.0,9.0,1.0,9.0,7.0,D0_D1_D2_D3_D4_D5,42.959,13.414
+Sequence_UmbriaMarche,Comunanza		 ,,M3,Colombi et al. (Marche),0.0,5.0,4.0,1.0,1.0,12.0,D0_D1_D2_D3_D4_D5,42.959,13.414
+Sequence_UmbriaMarche,Comunanza		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.959,13.414
+Sequence_UmbriaMarche,Comunanza		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.959,13.414
+Sequence_UmbriaMarche,Corinaldo		 ,,M2,Colombi et al. (Marche),0.0,38.0,4.0,0.0,18.0,9.0,D0_D1_D2_D3_D4_D5,43.649,13.048
+Sequence_UmbriaMarche,Corinaldo		 ,,M3,Colombi et al. (Marche),0.0,9.0,1.0,0.0,6.0,10.0,D0_D1_D2_D3_D4_D5,43.649,13.048
+Sequence_UmbriaMarche,Corinaldo		 ,,MX,Colombi et al. (Marche),0.0,5.0,0.0,1.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.649,13.048
+Sequence_UmbriaMarche,Cossignano		 ,,M1,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.983,13.688
+Sequence_UmbriaMarche,Cossignano		 ,,M2,Colombi et al. (Marche),0.0,9.0,0.0,1.0,2.0,2.0,D0_D1_D2_D3_D4_D5,42.983,13.688
+Sequence_UmbriaMarche,Cossignano		 ,,M3,Colombi et al. (Marche),0.0,2.0,2.0,0.0,3.0,7.0,D0_D1_D2_D3_D4_D5,42.983,13.688
+Sequence_UmbriaMarche,Cupramontana		 ,,M2,Colombi et al. (Marche),0.0,108.0,21.0,10.0,44.0,37.0,D0_D1_D2_D3_D4_D5,43.445,13.116
+Sequence_UmbriaMarche,Cupramontana		 ,,M3,Colombi et al. (Marche),0.0,28.0,7.0,5.0,19.0,32.0,D0_D1_D2_D3_D4_D5,43.445,13.116
+Sequence_UmbriaMarche,Cupramontana		 ,,RC,Colombi et al. (Marche),0.0,14.0,0.0,1.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.445,13.116
+Sequence_UmbriaMarche,Cupramontana		 ,,MX,Colombi et al. (Marche),0.0,6.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.445,13.116
+Sequence_UmbriaMarche,Fabriano		 ,,M1,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.335,12.905
+Sequence_UmbriaMarche,Fabriano		 ,,M2,Colombi et al. (Marche),0.0,73.0,19.0,10.0,70.0,79.0,D0_D1_D2_D3_D4_D5,43.335,12.905
+Sequence_UmbriaMarche,Fabriano		 ,,M3,Colombi et al. (Marche),0.0,20.0,9.0,4.0,23.0,51.0,D0_D1_D2_D3_D4_D5,43.335,12.905
+Sequence_UmbriaMarche,Fabriano		 ,,RC,Colombi et al. (Marche),0.0,18.0,0.0,0.0,3.0,6.0,D0_D1_D2_D3_D4_D5,43.335,12.905
+Sequence_UmbriaMarche,Fabriano		 ,,ST,Colombi et al. (Marche),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.335,12.905
+Sequence_UmbriaMarche,Fabriano		 ,,MX,Colombi et al. (Marche),0.0,9.0,1.0,0.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.335,12.905
+Sequence_UmbriaMarche,Falconara Marittima		 ,,M2,Colombi et al. (Marche),0.0,2.0,2.0,0.0,2.0,3.0,D0_D1_D2_D3_D4_D5,43.626,13.389
+Sequence_UmbriaMarche,Falconara Marittima		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,0.0,3.0,1.0,D0_D1_D2_D3_D4_D5,43.626,13.389
+Sequence_UmbriaMarche,Falerone		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.107,13.472
+Sequence_UmbriaMarche,Falerone		 ,,M2,Colombi et al. (Marche),0.0,7.0,2.0,2.0,5.0,6.0,D0_D1_D2_D3_D4_D5,43.107,13.472
+Sequence_UmbriaMarche,Falerone		 ,,M3,Colombi et al. (Marche),0.0,7.0,3.0,2.0,2.0,8.0,D0_D1_D2_D3_D4_D5,43.107,13.472
+Sequence_UmbriaMarche,Falerone		 ,,RC,Colombi et al. (Marche),0.0,2.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.107,13.472
+Sequence_UmbriaMarche,Falerone		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.107,13.472
+Sequence_UmbriaMarche,Fermignano		 ,,M2,Colombi et al. (Marche),0.0,9.0,1.0,1.0,6.0,0.0,D0_D1_D2_D3_D4_D5,43.675,12.647
+Sequence_UmbriaMarche,Fermignano		 ,,M3,Colombi et al. (Marche),0.0,5.0,0.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.675,12.647
+Sequence_UmbriaMarche,Fermignano		 ,,RC,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.675,12.647
+Sequence_UmbriaMarche,Fermo		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.16,3.716
+Sequence_UmbriaMarche,Fermo		 ,,M2,Colombi et al. (Marche),0.0,75.0,12.0,6.0,29.0,32.0,D0_D1_D2_D3_D4_D5,43.16,3.716
+Sequence_UmbriaMarche,Fermo		 ,,M3,Colombi et al. (Marche),0.0,24.0,16.0,6.0,35.0,59.0,D0_D1_D2_D3_D4_D5,43.16,3.716
+Sequence_UmbriaMarche,Fermo		 ,,RC,Colombi et al. (Marche),0.0,2.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.16,3.716
+Sequence_UmbriaMarche,Fermo		 ,,ST,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.16,3.716
+Sequence_UmbriaMarche,Fermo		 ,,MX,Colombi et al. (Marche),0.0,1.0,1.0,1.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.16,3.716
+Sequence_UmbriaMarche,Filottrano		 ,,M2,Colombi et al. (Marche),0.0,29.0,4.0,0.0,13.0,18.0,D0_D1_D2_D3_D4_D5,43.434,13.351
+Sequence_UmbriaMarche,Filottrano		 ,,M3,Colombi et al. (Marche),0.0,7.0,1.0,1.0,4.0,11.0,D0_D1_D2_D3_D4_D5,43.434,13.351
+Sequence_UmbriaMarche,Filottrano		 ,,RC,Colombi et al. (Marche),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.434,13.351
+Sequence_UmbriaMarche,Filottrano		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.434,13.351
+Sequence_UmbriaMarche,Folignano		 ,,M2,Colombi et al. (Marche),0.0,0.0,0.0,0.0,2.0,2.0,D0_D1_D2_D3_D4_D5,42.82,3.633
+Sequence_UmbriaMarche,Folignano		 ,,M3,Colombi et al. (Marche),0.0,2.0,2.0,0.0,3.0,2.0,D0_D1_D2_D3_D4_D5,42.82,3.633
+Sequence_UmbriaMarche,Folignano		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.82,3.633
+Sequence_UmbriaMarche,Force		 ,,M2,Colombi et al. (Marche),0.0,18.0,5.0,1.0,12.0,10.0,D0_D1_D2_D3_D4_D5,42.963,13.491
+Sequence_UmbriaMarche,Force		 ,,M3,Colombi et al. (Marche),0.0,6.0,8.0,2.0,10.0,12.0,D0_D1_D2_D3_D4_D5,42.963,13.491
+Sequence_UmbriaMarche,Force		 ,,RC,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.963,13.491
+Sequence_UmbriaMarche,Force		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,42.963,13.491
+Sequence_UmbriaMarche,Fossombrone		 ,,M2,Colombi et al. (Marche),0.0,16.0,9.0,3.0,11.0,7.0,D0_D1_D2_D3_D4_D5,43.688,12.81
+Sequence_UmbriaMarche,Fossombrone		 ,,M3,Colombi et al. (Marche),0.0,3.0,2.0,0.0,0.0,5.0,D0_D1_D2_D3_D4_D5,43.688,12.81
+Sequence_UmbriaMarche,Fossombrone		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.688,12.81
+Sequence_UmbriaMarche,Fossombrone		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.688,12.81
+Sequence_UmbriaMarche,Francavilla d'Ete		 ,,M2,Colombi et al. (Marche),0.0,3.0,3.0,3.0,6.0,1.0,D0_D1_D2_D3_D4_D5,43.19,3.54
+Sequence_UmbriaMarche,Francavilla d'Ete		 ,,M3,Colombi et al. (Marche),0.0,5.0,1.0,0.0,1.0,5.0,D0_D1_D2_D3_D4_D5,43.19,3.54
+Sequence_UmbriaMarche,Francavilla d'Ete		 ,,RC,Colombi et al. (Marche),0.0,1.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.19,3.54
+Sequence_UmbriaMarche,Fratte Rosa		 ,,M1,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.632,12.902
+Sequence_UmbriaMarche,Fratte Rosa		 ,,M2,Colombi et al. (Marche),0.0,10.0,0.0,1.0,4.0,4.0,D0_D1_D2_D3_D4_D5,43.632,12.902
+Sequence_UmbriaMarche,Fratte Rosa		 ,,M3,Colombi et al. (Marche),0.0,10.0,2.0,2.0,5.0,7.0,D0_D1_D2_D3_D4_D5,43.632,12.902
+Sequence_UmbriaMarche,Fratte Rosa		 ,,MX,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.632,12.902
+Sequence_UmbriaMarche,Frontone		 ,,M2,Colombi et al. (Marche),0.0,40.0,6.0,1.0,15.0,17.0,D0_D1_D2_D3_D4_D5,43.513,12.734
+Sequence_UmbriaMarche,Frontone		 ,,M3,Colombi et al. (Marche),0.0,7.0,2.0,0.0,6.0,19.0,D0_D1_D2_D3_D4_D5,43.513,12.734
+Sequence_UmbriaMarche,Frontone		 ,,RC,Colombi et al. (Marche),0.0,5.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.513,12.734
+Sequence_UmbriaMarche,Frontone		 ,,MX,Colombi et al. (Marche),0.0,2.0,1.0,0.0,0.0,3.0,D0_D1_D2_D3_D4_D5,43.513,12.734
+Sequence_UmbriaMarche,Gagliole		 ,,M2,Colombi et al. (Marche),0.0,35.0,3.0,0.0,10.0,10.0,D0_D1_D2_D3_D4_D5,43.237,13.067
+Sequence_UmbriaMarche,Gagliole		 ,,M3,Colombi et al. (Marche),0.0,11.0,4.0,1.0,12.0,26.0,D0_D1_D2_D3_D4_D5,43.237,13.067
+Sequence_UmbriaMarche,Gagliole		 ,,RC,Colombi et al. (Marche),0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.237,13.067
+Sequence_UmbriaMarche,Gagliole		 ,,MX,Colombi et al. (Marche),0.0,2.0,0.0,1.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.237,13.067
+Sequence_UmbriaMarche,Genga		 ,,M2,Colombi et al. (Marche),0.0,135.0,9.0,8.0,47.0,32.0,D0_D1_D2_D3_D4_D5,43.429,12.935
+Sequence_UmbriaMarche,Genga		 ,,M3,Colombi et al. (Marche),0.0,41.0,8.0,10.0,25.0,27.0,D0_D1_D2_D3_D4_D5,43.429,12.935
+Sequence_UmbriaMarche,Genga		 ,,RC,Colombi et al. (Marche),0.0,15.0,0.0,2.0,2.0,1.0,D0_D1_D2_D3_D4_D5,43.429,12.935
+Sequence_UmbriaMarche,Genga		 ,,MX,Colombi et al. (Marche),0.0,5.0,1.0,2.0,3.0,1.0,D0_D1_D2_D3_D4_D5,43.429,12.935
+Sequence_UmbriaMarche,Gualdo		 ,,M2,Colombi et al. (Marche),0.0,22.0,9.0,3.0,11.0,16.0,D0_D1_D2_D3_D4_D5,43.066,13.338
+Sequence_UmbriaMarche,Gualdo		 ,,M3,Colombi et al. (Marche),0.0,11.0,6.0,2.0,10.0,15.0,D0_D1_D2_D3_D4_D5,43.066,13.338
+Sequence_UmbriaMarche,Gualdo		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,0.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.066,13.338
+Sequence_UmbriaMarche,Gualdo		 ,,MX,Colombi et al. (Marche),0.0,2.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.066,13.338
+Sequence_UmbriaMarche,Isola del Piano		 ,,M2,Colombi et al. (Marche),0.0,5.0,1.0,0.0,2.0,2.0,D0_D1_D2_D3_D4_D5,43.736,12.783
+Sequence_UmbriaMarche,Isola del Piano		 ,,M3,Colombi et al. (Marche),0.0,7.0,0.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.736,12.783
+Sequence_UmbriaMarche,Isola del Piano		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.736,12.783
+Sequence_UmbriaMarche,Jesi		 ,,M2,Colombi et al. (Marche),0.0,76.0,23.0,6.0,55.0,40.0,D0_D1_D2_D3_D4_D5,43.522,13.245
+Sequence_UmbriaMarche,Jesi		 ,,M3,Colombi et al. (Marche),0.0,13.0,5.0,2.0,24.0,36.0,D0_D1_D2_D3_D4_D5,43.522,13.245
+Sequence_UmbriaMarche,Jesi		 ,,RC,Colombi et al. (Marche),0.0,6.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.522,13.245
+Sequence_UmbriaMarche,Jesi		 ,,ST,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.522,13.245
+Sequence_UmbriaMarche,Jesi		 ,,MX,Colombi et al. (Marche),0.0,6.0,2.0,1.0,3.0,1.0,D0_D1_D2_D3_D4_D5,43.522,13.245
+Sequence_UmbriaMarche,Loro Piceno		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.166,13.416
+Sequence_UmbriaMarche,Loro Piceno		 ,,M2,Colombi et al. (Marche),0.0,19.0,4.0,6.0,10.0,7.0,D0_D1_D2_D3_D4_D5,43.166,13.416
+Sequence_UmbriaMarche,Loro Piceno		 ,,M3,Colombi et al. (Marche),0.0,4.0,1.0,1.0,1.0,17.0,D0_D1_D2_D3_D4_D5,43.166,13.416
+Sequence_UmbriaMarche,Loro Piceno		 ,,RC,Colombi et al. (Marche),0.0,8.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.166,13.416
+Sequence_UmbriaMarche,Loro Piceno		 ,,MX,Colombi et al. (Marche),0.0,1.0,1.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.166,13.416
+Sequence_UmbriaMarche,Macerata		 ,,M1,Colombi et al. (Marche),0.0,0.0,2.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.299,13.452
+Sequence_UmbriaMarche,Macerata		 ,,M2,Colombi et al. (Marche),0.0,122.0,38.0,20.0,74.0,89.0,D0_D1_D2_D3_D4_D5,43.299,13.452
+Sequence_UmbriaMarche,Macerata		 ,,M3,Colombi et al. (Marche),0.0,43.0,23.0,10.0,45.0,99.0,D0_D1_D2_D3_D4_D5,43.299,13.452
+Sequence_UmbriaMarche,Macerata		 ,,RC,Colombi et al. (Marche),0.0,25.0,2.0,0.0,0.0,3.0,D0_D1_D2_D3_D4_D5,43.299,13.452
+Sequence_UmbriaMarche,Macerata		 ,,ST,Colombi et al. (Marche),0.0,6.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.299,13.452
+Sequence_UmbriaMarche,Macerata		 ,,MX,Colombi et al. (Marche),0.0,7.0,5.0,0.0,5.0,1.0,D0_D1_D2_D3_D4_D5,43.299,13.452
+Sequence_UmbriaMarche,Magliano di Tenna		 ,,M2,Colombi et al. (Marche),0.0,2.0,0.0,1.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.138,13.586
+Sequence_UmbriaMarche,Magliano di Tenna		 ,,M3,Colombi et al. (Marche),0.0,1.0,1.0,1.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.138,13.586
+Sequence_UmbriaMarche,Magliano di Tenna		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.138,13.586
+Sequence_UmbriaMarche,Magliano di Tenna		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.138,13.586
+Sequence_UmbriaMarche,Maiolati Spontini		 ,,M2,Colombi et al. (Marche),0.0,49.0,8.0,4.0,19.0,15.0,D0_D1_D2_D3_D4_D5,43.476,13.12
+Sequence_UmbriaMarche,Maiolati Spontini		 ,,M3,Colombi et al. (Marche),0.0,7.0,2.0,1.0,11.0,6.0,D0_D1_D2_D3_D4_D5,43.476,13.12
+Sequence_UmbriaMarche,Maiolati Spontini		 ,,RC,Colombi et al. (Marche),0.0,8.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.476,13.12
+Sequence_UmbriaMarche,Maiolati Spontini		 ,,MX,Colombi et al. (Marche),0.0,4.0,2.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.476,13.12
+Sequence_UmbriaMarche,Maltignano		 ,,M2,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,2.0,D0_D1_D2_D3_D4_D5,42.831,13.687
+Sequence_UmbriaMarche,Maltignano		 ,,M3,Colombi et al. (Marche),0.0,1.0,0.0,0.0,3.0,2.0,D0_D1_D2_D3_D4_D5,42.831,13.687
+Sequence_UmbriaMarche,Massa Fermana		 ,,M2,Colombi et al. (Marche),0.0,5.0,0.0,1.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.149,13.476
+Sequence_UmbriaMarche,Massa Fermana		 ,,M3,Colombi et al. (Marche),0.0,1.0,3.0,0.0,2.0,4.0,D0_D1_D2_D3_D4_D5,43.149,13.476
+Sequence_UmbriaMarche,Massignano		 ,,M2,Colombi et al. (Marche),0.0,3.0,4.0,2.0,1.0,2.0,D0_D1_D2_D3_D4_D5,43.05,3.798
+Sequence_UmbriaMarche,Massignano		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.05,3.798
+Sequence_UmbriaMarche,Massignano		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.05,3.798
+Sequence_UmbriaMarche,Massignano		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.05,3.798
+Sequence_UmbriaMarche,Matelica		 ,,M1,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.256,13.009
+Sequence_UmbriaMarche,Matelica		 ,,M2,Colombi et al. (Marche),0.0,216.0,56.0,10.0,100.0,67.0,D0_D1_D2_D3_D4_D5,43.256,13.009
+Sequence_UmbriaMarche,Matelica		 ,,M3,Colombi et al. (Marche),0.0,73.0,17.0,11.0,35.0,47.0,D0_D1_D2_D3_D4_D5,43.256,13.009
+Sequence_UmbriaMarche,Matelica		 ,,RC,Colombi et al. (Marche),0.0,36.0,7.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.256,13.009
+Sequence_UmbriaMarche,Matelica		 ,,MX,Colombi et al. (Marche),0.0,17.0,3.0,0.0,2.0,1.0,D0_D1_D2_D3_D4_D5,43.256,13.009
+Sequence_UmbriaMarche,Mercatello sul Metauro		 ,,M2,Colombi et al. (Marche),0.0,11.0,0.0,2.0,4.0,2.0,D0_D1_D2_D3_D4_D5,43.647,12.337
+Sequence_UmbriaMarche,Mercatello sul Metauro		 ,,M3,Colombi et al. (Marche),0.0,6.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.647,12.337
+Sequence_UmbriaMarche,Mergo		 ,,M2,Colombi et al. (Marche),0.0,27.0,8.0,1.0,13.0,11.0,D0_D1_D2_D3_D4_D5,43.471,13.037
+Sequence_UmbriaMarche,Mergo		 ,,M3,Colombi et al. (Marche),0.0,11.0,4.0,1.0,9.0,12.0,D0_D1_D2_D3_D4_D5,43.471,13.037
+Sequence_UmbriaMarche,Mergo		 ,,RC,Colombi et al. (Marche),0.0,5.0,0.0,1.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.471,13.037
+Sequence_UmbriaMarche,Mergo		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.471,13.037
+Sequence_UmbriaMarche,Mogliano		 ,,M2,Colombi et al. (Marche),0.0,44.0,8.0,4.0,18.0,10.0,D0_D1_D2_D3_D4_D5,43.185,13.479
+Sequence_UmbriaMarche,Mogliano		 ,,M3,Colombi et al. (Marche),0.0,14.0,6.0,3.0,20.0,35.0,D0_D1_D2_D3_D4_D5,43.185,13.479
+Sequence_UmbriaMarche,Mogliano		 ,,RC,Colombi et al. (Marche),0.0,3.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.185,13.479
+Sequence_UmbriaMarche,Mogliano		 ,,ST,Colombi et al. (Marche),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.185,13.479
+Sequence_UmbriaMarche,Mogliano		 ,,MX,Colombi et al. (Marche),0.0,2.0,2.0,0.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.185,13.479
+Sequence_UmbriaMarche,Mondavio		 ,,M2,Colombi et al. (Marche),0.0,8.0,2.0,3.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.674,12.969
+Sequence_UmbriaMarche,Mondavio		 ,,M3,Colombi et al. (Marche),0.0,2.0,0.0,0.0,1.0,3.0,D0_D1_D2_D3_D4_D5,43.674,12.969
+Sequence_UmbriaMarche,Mondavio		 ,,RC,Colombi et al. (Marche),0.0,0.0,0.0,2.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.674,12.969
+Sequence_UmbriaMarche,Mondavio		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.674,12.969
+Sequence_UmbriaMarche,Mondolfo		 ,,M2,Colombi et al. (Marche),0.0,0.0,0.0,1.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.751,13.096
+Sequence_UmbriaMarche,Mondolfo		 ,,M3,Colombi et al. (Marche),0.0,0.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.751,13.096
+Sequence_UmbriaMarche,Monsampietro Morico		 ,,M2,Colombi et al. (Marche),0.0,7.0,0.0,0.0,0.0,3.0,D0_D1_D2_D3_D4_D5,43.066,13.556
+Sequence_UmbriaMarche,Monsampietro Morico		 ,,M3,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,4.0,D0_D1_D2_D3_D4_D5,43.066,13.556
+Sequence_UmbriaMarche,Monsampietro Morico		 ,,RC,Colombi et al. (Marche),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.066,13.556
+Sequence_UmbriaMarche,Monsano		 ,,M2,Colombi et al. (Marche),0.0,24.0,3.0,2.0,3.0,8.0,D0_D1_D2_D3_D4_D5,43.563,13.25
+Sequence_UmbriaMarche,Monsano		 ,,M3,Colombi et al. (Marche),0.0,3.0,0.0,0.0,2.0,3.0,D0_D1_D2_D3_D4_D5,43.563,13.25
+Sequence_UmbriaMarche,Monsano		 ,,RC,Colombi et al. (Marche),0.0,5.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.563,13.25
+Sequence_UmbriaMarche,Monsano		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.563,13.25
+Sequence_UmbriaMarche,Montalto delle Marche		 ,,M2,Colombi et al. (Marche),0.0,21.0,3.0,1.0,13.0,13.0,D0_D1_D2_D3_D4_D5,42.988,13.609
+Sequence_UmbriaMarche,Montalto delle Marche		 ,,M3,Colombi et al. (Marche),0.0,8.0,4.0,0.0,9.0,15.0,D0_D1_D2_D3_D4_D5,42.988,13.609
+Sequence_UmbriaMarche,Montalto delle Marche		 ,,RC,Colombi et al. (Marche),0.0,10.0,0.0,1.0,2.0,0.0,D0_D1_D2_D3_D4_D5,42.988,13.609
+Sequence_UmbriaMarche,Montalto delle Marche		 ,,ST,Colombi et al. (Marche),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.988,13.609
+Sequence_UmbriaMarche,Montalto delle Marche		 ,,MX,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.988,13.609
+Sequence_UmbriaMarche,Montappone		 ,,M2,Colombi et al. (Marche),0.0,11.0,5.0,1.0,6.0,2.0,D0_D1_D2_D3_D4_D5,43.137,13.47
+Sequence_UmbriaMarche,Montappone		 ,,M3,Colombi et al. (Marche),0.0,2.0,4.0,2.0,6.0,7.0,D0_D1_D2_D3_D4_D5,43.137,13.47
+Sequence_UmbriaMarche,Montappone		 ,,RC,Colombi et al. (Marche),0.0,4.0,0.0,0.0,2.0,0.0,D0_D1_D2_D3_D4_D5,43.137,13.47
+Sequence_UmbriaMarche,Montappone		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.137,13.47
+Sequence_UmbriaMarche,Monte Cavallo		 ,,M2,Colombi et al. (Marche),0.0,26.0,8.0,6.0,11.0,13.0,D0_D1_D2_D3_D4_D5,42.993,13.001
+Sequence_UmbriaMarche,Monte Cavallo		 ,,M3,Colombi et al. (Marche),0.0,11.0,3.0,6.0,12.0,22.0,D0_D1_D2_D3_D4_D5,42.993,13.001
+Sequence_UmbriaMarche,Monte Cavallo		 ,,RC,Colombi et al. (Marche),0.0,8.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.993,13.001
+Sequence_UmbriaMarche,Monte Cavallo		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,2.0,2.0,0.0,D0_D1_D2_D3_D4_D5,42.993,13.001
+Sequence_UmbriaMarche,Monte Cerignone		 ,,M2,Colombi et al. (Marche),0.0,1.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.84,2.413
+Sequence_UmbriaMarche,Monte Cerignone		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.84,2.413
+Sequence_UmbriaMarche,Monte Giberto		 ,,M2,Colombi et al. (Marche),0.0,2.0,0.0,1.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.091,13.631
+Sequence_UmbriaMarche,Monte Giberto		 ,,M3,Colombi et al. (Marche),0.0,2.0,0.0,0.0,2.0,3.0,D0_D1_D2_D3_D4_D5,43.091,13.631
+Sequence_UmbriaMarche,Monte Rinaldo		 ,,M2,Colombi et al. (Marche),0.0,8.0,1.0,0.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.028,13.58
+Sequence_UmbriaMarche,Monte Rinaldo		 ,,M3,Colombi et al. (Marche),0.0,1.0,0.0,0.0,2.0,2.0,D0_D1_D2_D3_D4_D5,43.028,13.58
+Sequence_UmbriaMarche,Monte Rinaldo		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.028,13.58
+Sequence_UmbriaMarche,Monte San Giusto		 ,,M2,Colombi et al. (Marche),0.0,7.0,2.0,0.0,3.0,11.0,D0_D1_D2_D3_D4_D5,43.236,13.595
+Sequence_UmbriaMarche,Monte San Giusto		 ,,M3,Colombi et al. (Marche),0.0,4.0,0.0,2.0,2.0,8.0,D0_D1_D2_D3_D4_D5,43.236,13.595
+Sequence_UmbriaMarche,Monte San Giusto		 ,,RC,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.236,13.595
+Sequence_UmbriaMarche,Monte San Giusto		 ,,MX,Colombi et al. (Marche),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.236,13.595
+Sequence_UmbriaMarche,Monte San Martino		 ,,M2,Colombi et al. (Marche),0.0,21.0,7.0,2.0,7.0,10.0,D0_D1_D2_D3_D4_D5,43.03,3.439
+Sequence_UmbriaMarche,Monte San Martino		 ,,M3,Colombi et al. (Marche),0.0,13.0,0.0,0.0,2.0,5.0,D0_D1_D2_D3_D4_D5,43.03,3.439
+Sequence_UmbriaMarche,Monte San Martino		 ,,RC,Colombi et al. (Marche),0.0,8.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.03,3.439
+Sequence_UmbriaMarche,Monte San Pietrangeli		 ,,M2,Colombi et al. (Marche),0.0,5.0,3.0,0.0,2.0,5.0,D0_D1_D2_D3_D4_D5,43.191,13.578
+Sequence_UmbriaMarche,Monte San Pietrangeli		 ,,M3,Colombi et al. (Marche),0.0,2.0,1.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.191,13.578
+Sequence_UmbriaMarche,Monte San Pietrangeli		 ,,RC,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.191,13.578
+Sequence_UmbriaMarche,Monte San Pietrangeli		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.191,13.578
+Sequence_UmbriaMarche,Monte San Vito		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.601,13.271
+Sequence_UmbriaMarche,Monte San Vito		 ,,M2,Colombi et al. (Marche),0.0,30.0,4.0,2.0,15.0,12.0,D0_D1_D2_D3_D4_D5,43.601,13.271
+Sequence_UmbriaMarche,Monte San Vito		 ,,M3,Colombi et al. (Marche),0.0,5.0,2.0,0.0,3.0,7.0,D0_D1_D2_D3_D4_D5,43.601,13.271
+Sequence_UmbriaMarche,Monte San Vito		 ,,RC,Colombi et al. (Marche),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.601,13.271
+Sequence_UmbriaMarche,Monte San Vito		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.601,13.271
+Sequence_UmbriaMarche,Monte Urano		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.202,13.673
+Sequence_UmbriaMarche,Monte Vidon Corrado		 ,,M2,Colombi et al. (Marche),0.0,7.0,7.0,2.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.121,13.486
+Sequence_UmbriaMarche,Monte Vidon Corrado		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.121,13.486
+Sequence_UmbriaMarche,Monte Vidon Corrado		 ,,RC,Colombi et al. (Marche),0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.121,13.486
+Sequence_UmbriaMarche,Monte Vidon Corrado		 ,,MX,Colombi et al. (Marche),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.121,13.486
+Sequence_UmbriaMarche,Montecassiano		 ,,M2,Colombi et al. (Marche),0.0,8.0,2.0,0.0,5.0,2.0,D0_D1_D2_D3_D4_D5,43.363,13.436
+Sequence_UmbriaMarche,Montecassiano		 ,,M3,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,7.0,D0_D1_D2_D3_D4_D5,43.363,13.436
+Sequence_UmbriaMarche,Montefalcone Appennino		 ,,M2,Colombi et al. (Marche),0.0,0.0,1.0,2.0,2.0,1.0,D0_D1_D2_D3_D4_D5,42.987,13.46
+Sequence_UmbriaMarche,Montefalcone Appennino		 ,,M3,Colombi et al. (Marche),0.0,3.0,0.0,1.0,1.0,6.0,D0_D1_D2_D3_D4_D5,42.987,13.46
+Sequence_UmbriaMarche,Montefano		 ,,M1,Colombi et al. (Marche),0.0,0.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.411,13.438
+Sequence_UmbriaMarche,Montefano		 ,,M2,Colombi et al. (Marche),0.0,27.0,4.0,3.0,7.0,6.0,D0_D1_D2_D3_D4_D5,43.411,13.438
+Sequence_UmbriaMarche,Montefano		 ,,M3,Colombi et al. (Marche),0.0,7.0,8.0,3.0,1.0,9.0,D0_D1_D2_D3_D4_D5,43.411,13.438
+Sequence_UmbriaMarche,Montefano		 ,,RC,Colombi et al. (Marche),0.0,5.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.411,13.438
+Sequence_UmbriaMarche,Montefano		 ,,MX,Colombi et al. (Marche),0.0,2.0,1.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.411,13.438
+Sequence_UmbriaMarche,Montefelcino		 ,,M2,Colombi et al. (Marche),0.0,12.0,1.0,0.0,5.0,3.0,D0_D1_D2_D3_D4_D5,43.734,12.834
+Sequence_UmbriaMarche,Montefelcino		 ,,M3,Colombi et al. (Marche),0.0,2.0,0.0,0.0,3.0,2.0,D0_D1_D2_D3_D4_D5,43.734,12.834
+Sequence_UmbriaMarche,Montefelcino		 ,,RC,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.734,12.834
+Sequence_UmbriaMarche,Montefelcino		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.734,12.834
+Sequence_UmbriaMarche,Montefiore dell'Aso		 ,,M1,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.051,13.751
+Sequence_UmbriaMarche,Montefiore dell'Aso		 ,,M2,Colombi et al. (Marche),0.0,9.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.051,13.751
+Sequence_UmbriaMarche,Montefiore dell'Aso		 ,,M3,Colombi et al. (Marche),0.0,2.0,3.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.051,13.751
+Sequence_UmbriaMarche,Montefiore dell'Aso		 ,,RC,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,43.051,13.751
+Sequence_UmbriaMarche,Montefortino		 ,,M2,Colombi et al. (Marche),0.0,11.0,2.0,4.0,6.0,11.0,D0_D1_D2_D3_D4_D5,42.942,13.342
+Sequence_UmbriaMarche,Montefortino		 ,,M3,Colombi et al. (Marche),0.0,7.0,4.0,2.0,10.0,19.0,D0_D1_D2_D3_D4_D5,42.942,13.342
+Sequence_UmbriaMarche,Montefortino		 ,,RC,Colombi et al. (Marche),0.0,5.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,42.942,13.342
+Sequence_UmbriaMarche,Montefortino		 ,,MX,Colombi et al. (Marche),0.0,1.0,2.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,42.942,13.342
+Sequence_UmbriaMarche,Montegallo		 ,,M1,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,42.841,13.333
+Sequence_UmbriaMarche,Montegallo		 ,,M2,Colombi et al. (Marche),0.0,44.0,15.0,9.0,20.0,26.0,D0_D1_D2_D3_D4_D5,42.841,13.333
+Sequence_UmbriaMarche,Montegallo		 ,,M3,Colombi et al. (Marche),0.0,27.0,8.0,6.0,20.0,50.0,D0_D1_D2_D3_D4_D5,42.841,13.333
+Sequence_UmbriaMarche,Montegallo		 ,,RC,Colombi et al. (Marche),0.0,5.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,42.841,13.333
+Sequence_UmbriaMarche,Montegallo		 ,,ST,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4_D5,42.841,13.333
+Sequence_UmbriaMarche,Montegallo		 ,,MX,Colombi et al. (Marche),0.0,4.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,42.841,13.333
+Sequence_UmbriaMarche,Montegiorgio		 ,,M2,Colombi et al. (Marche),0.0,26.0,11.0,3.0,13.0,10.0,D0_D1_D2_D3_D4_D5,43.13,3.537
+Sequence_UmbriaMarche,Montegiorgio		 ,,M3,Colombi et al. (Marche),0.0,11.0,9.0,4.0,17.0,17.0,D0_D1_D2_D3_D4_D5,43.13,3.537
+Sequence_UmbriaMarche,Montegiorgio		 ,,RC,Colombi et al. (Marche),0.0,3.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.13,3.537
+Sequence_UmbriaMarche,Montegiorgio		 ,,MX,Colombi et al. (Marche),0.0,0.0,0.0,0.0,1.0,1.0,D0_D1_D2_D3_D4_D5,43.13,3.537
+Sequence_UmbriaMarche,Montegranaro		 ,,M2,Colombi et al. (Marche),0.0,10.0,3.0,3.0,3.0,4.0,D0_D1_D2_D3_D4_D5,43.232,13.633
+Sequence_UmbriaMarche,Montegranaro		 ,,M3,Colombi et al. (Marche),0.0,2.0,4.0,0.0,3.0,4.0,D0_D1_D2_D3_D4_D5,43.232,13.633
+Sequence_UmbriaMarche,Montelabbate		 ,,M2,Colombi et al. (Marche),0.0,1.0,1.0,0.0,0.0,2.0,D0_D1_D2_D3_D4_D5,43.848,12.79
+Sequence_UmbriaMarche,Montelabbate		 ,,M3,Colombi et al. (Marche),0.0,0.0,1.0,1.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.848,12.79
+Sequence_UmbriaMarche,Monteleone di Fermo		 ,,M2,Colombi et al. (Marche),0.0,5.0,4.0,2.0,3.0,4.0,D0_D1_D2_D3_D4_D5,43.047,13.529
+Sequence_UmbriaMarche,Monteleone di Fermo		 ,,M3,Colombi et al. (Marche),0.0,3.0,1.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.047,13.529
+Sequence_UmbriaMarche,Monteleone di Fermo		 ,,RC,Colombi et al. (Marche),0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.047,13.529
+Sequence_UmbriaMarche,Montelparo		 ,,M2,Colombi et al. (Marche),0.0,4.0,1.0,1.0,4.0,6.0,D0_D1_D2_D3_D4_D5,43.018,13.536
+Sequence_UmbriaMarche,Montelparo		 ,,M3,Colombi et al. (Marche),0.0,3.0,2.0,2.0,2.0,5.0,D0_D1_D2_D3_D4_D5,43.018,13.536
+Sequence_UmbriaMarche,Montelparo		 ,,RC,Colombi et al. (Marche),0.0,2.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4_D5,43.018,13.536
+Sequence_UmbriaMarche,Montelparo		 ,,MX,Colombi et al. (Marche),0.0,1.0,0.0,0.0,0.0,1.0,D0_D1_D2_D3_D4_D5,43.018,13.536
+Sequence_UmbriaMarche,ACQUASPARTA		 ,,M2,Colombi et al. (Umbria),0.0,1.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.69,2.546
+Sequence_UmbriaMarche,ACQUASPARTA		 ,,M3,Colombi et al. (Umbria),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.69,2.546
+Sequence_UmbriaMarche,ACQUASPARTA		 ,,M4,Colombi et al. (Umbria),0.0,7.0,30.0,49.0,5.0,0.0,D0_D1_D2_D3_D4,42.69,2.546
+Sequence_UmbriaMarche,ACQUASPARTA		 ,,M5,Colombi et al. (Umbria),0.0,3.0,6.0,7.0,0.0,0.0,D0_D1_D2_D3_D4,42.69,2.546
+Sequence_UmbriaMarche,ACQUASPARTA		 ,,RC,Colombi et al. (Umbria),0.0,0.0,0.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,42.69,2.546
+Sequence_UmbriaMarche,ACQUASPARTA		 ,,MX,Colombi et al. (Umbria),0.0,0.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.69,2.546
+Sequence_UmbriaMarche,ARRONE		 ,,M2,Colombi et al. (Umbria),0.0,1.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.583,12.768
+Sequence_UmbriaMarche,ARRONE		 ,,M3,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.583,12.768
+Sequence_UmbriaMarche,ARRONE		 ,,M4,Colombi et al. (Umbria),0.0,50.0,155.0,60.0,13.0,2.0,D0_D1_D2_D3_D4,42.583,12.768
+Sequence_UmbriaMarche,ARRONE		 ,,M5,Colombi et al. (Umbria),0.0,12.0,15.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.583,12.768
+Sequence_UmbriaMarche,ARRONE		 ,,RC,Colombi et al. (Umbria),0.0,4.0,5.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.583,12.768
+Sequence_UmbriaMarche,ARRONE		 ,,MX,Colombi et al. (Umbria),0.0,8.0,16.0,4.0,1.0,0.0,D0_D1_D2_D3_D4,42.583,12.768
+Sequence_UmbriaMarche,ASSISI		 ,,M2,Colombi et al. (Umbria),0.0,14.0,2.0,2.0,0.0,1.0,D0_D1_D2_D3_D4,43.07,2.616
+Sequence_UmbriaMarche,ASSISI		 ,,M3,Colombi et al. (Umbria),0.0,19.0,12.0,3.0,4.0,0.0,D0_D1_D2_D3_D4,43.07,2.616
+Sequence_UmbriaMarche,ASSISI		 ,,M4,Colombi et al. (Umbria),0.0,147.0,100.0,58.0,11.0,2.0,D0_D1_D2_D3_D4,43.07,2.616
+Sequence_UmbriaMarche,ASSISI		 ,,M5,Colombi et al. (Umbria),0.0,95.0,25.0,6.0,2.0,0.0,D0_D1_D2_D3_D4,43.07,2.616
+Sequence_UmbriaMarche,ASSISI		 ,,RC,Colombi et al. (Umbria),0.0,9.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.07,2.616
+Sequence_UmbriaMarche,ASSISI		 ,,MX,Colombi et al. (Umbria),0.0,64.0,30.0,19.0,3.0,0.0,D0_D1_D2_D3_D4,43.07,2.616
+Sequence_UmbriaMarche,AVIGLIANO UMBRO		 ,,M2,Colombi et al. (Umbria),0.0,3.0,2.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.651,12.428
+Sequence_UmbriaMarche,AVIGLIANO UMBRO		 ,,M3,Colombi et al. (Umbria),0.0,0.0,0.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.651,12.428
+Sequence_UmbriaMarche,AVIGLIANO UMBRO		 ,,M4,Colombi et al. (Umbria),0.0,26.0,48.0,19.0,0.0,1.0,D0_D1_D2_D3_D4,42.651,12.428
+Sequence_UmbriaMarche,AVIGLIANO UMBRO		 ,,M5,Colombi et al. (Umbria),0.0,13.0,20.0,6.0,0.0,0.0,D0_D1_D2_D3_D4,42.651,12.428
+Sequence_UmbriaMarche,AVIGLIANO UMBRO		 ,,RC,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4,42.651,12.428
+Sequence_UmbriaMarche,AVIGLIANO UMBRO		 ,,MX,Colombi et al. (Umbria),0.0,0.0,5.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.651,12.428
+Sequence_UmbriaMarche,BASCHI		 ,,M2,Colombi et al. (Umbria),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.669,12.216
+Sequence_UmbriaMarche,BASCHI		 ,,M4,Colombi et al. (Umbria),0.0,20.0,20.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.669,12.216
+Sequence_UmbriaMarche,BASCHI		 ,,M5,Colombi et al. (Umbria),0.0,0.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.669,12.216
+Sequence_UmbriaMarche,BASCHI		 ,,MX,Colombi et al. (Umbria),0.0,5.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.669,12.216
+Sequence_UmbriaMarche,BEVAGNA		 ,,M2,Colombi et al. (Umbria),0.0,5.0,3.0,4.0,2.0,0.0,D0_D1_D2_D3_D4,42.932,42.932
+Sequence_UmbriaMarche,BEVAGNA		 ,,M3,Colombi et al. (Umbria),0.0,15.0,8.0,11.0,0.0,0.0,D0_D1_D2_D3_D4,42.932,42.932
+Sequence_UmbriaMarche,BEVAGNA		 ,,M4,Colombi et al. (Umbria),0.0,80.0,73.0,41.0,4.0,1.0,D0_D1_D2_D3_D4,42.932,42.932
+Sequence_UmbriaMarche,BEVAGNA		 ,,M5,Colombi et al. (Umbria),0.0,30.0,13.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,42.932,42.932
+Sequence_UmbriaMarche,BEVAGNA		 ,,RC,Colombi et al. (Umbria),0.0,4.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.932,42.932
+Sequence_UmbriaMarche,BEVAGNA		 ,,MX,Colombi et al. (Umbria),0.0,20.0,23.0,8.0,0.0,0.0,D0_D1_D2_D3_D4,42.932,42.932
+Sequence_UmbriaMarche,CAMPELLO SUL CLITUNN		 ,,M2,Colombi et al. (Umbria),0.0,6.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.777
+Sequence_UmbriaMarche,CAMPELLO SUL CLITUNN		 ,,M3,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,1.0,0.0,D0_D1_D2_D3_D4,42.819,12.777
+Sequence_UmbriaMarche,CAMPELLO SUL CLITUNN		 ,,M4,Colombi et al. (Umbria),0.0,41.0,77.0,52.0,9.0,1.0,D0_D1_D2_D3_D4,42.819,12.777
+Sequence_UmbriaMarche,CAMPELLO SUL CLITUNN		 ,,M5,Colombi et al. (Umbria),0.0,16.0,14.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.777
+Sequence_UmbriaMarche,CAMPELLO SUL CLITUNN		 ,,RC,Colombi et al. (Umbria),0.0,1.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.777
+Sequence_UmbriaMarche,CAMPELLO SUL CLITUNN		 ,,MX,Colombi et al. (Umbria),0.0,7.0,9.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.777
+Sequence_UmbriaMarche,CANNARA		 ,,M2,Colombi et al. (Umbria),0.0,6.0,5.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.994,12.583
+Sequence_UmbriaMarche,CANNARA		 ,,M3,Colombi et al. (Umbria),0.0,7.0,13.0,11.0,2.0,0.0,D0_D1_D2_D3_D4,42.994,12.583
+Sequence_UmbriaMarche,CANNARA		 ,,M4,Colombi et al. (Umbria),0.0,58.0,91.0,56.0,14.0,2.0,D0_D1_D2_D3_D4,42.994,12.583
+Sequence_UmbriaMarche,CANNARA		 ,,M5,Colombi et al. (Umbria),0.0,39.0,27.0,8.0,1.0,0.0,D0_D1_D2_D3_D4,42.994,12.583
+Sequence_UmbriaMarche,CANNARA		 ,,RC,Colombi et al. (Umbria),0.0,3.0,5.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.994,12.583
+Sequence_UmbriaMarche,CANNARA		 ,,MX,Colombi et al. (Umbria),0.0,10.0,16.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,42.994,12.583
+Sequence_UmbriaMarche,CASCIA		 ,,M2,Colombi et al. (Umbria),0.0,2.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,13.013
+Sequence_UmbriaMarche,CASCIA		 ,,M3,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,13.013
+Sequence_UmbriaMarche,CASCIA		 ,,M4,Colombi et al. (Umbria),0.0,18.0,52.0,64.0,23.0,12.0,D0_D1_D2_D3_D4,42.718,13.013
+Sequence_UmbriaMarche,CASCIA		 ,,M5,Colombi et al. (Umbria),0.0,17.0,16.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,13.013
+Sequence_UmbriaMarche,CASCIA		 ,,RC,Colombi et al. (Umbria),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,13.013
+Sequence_UmbriaMarche,CASCIA		 ,,MX,Colombi et al. (Umbria),0.0,4.0,5.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,13.013
+Sequence_UmbriaMarche,CASTEL RITALDI		 ,,M2,Colombi et al. (Umbria),0.0,6.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.822,12.673
+Sequence_UmbriaMarche,CASTEL RITALDI		 ,,M3,Colombi et al. (Umbria),0.0,6.0,7.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.822,12.673
+Sequence_UmbriaMarche,CASTEL RITALDI		 ,,M4,Colombi et al. (Umbria),0.0,35.0,63.0,32.0,8.0,0.0,D0_D1_D2_D3_D4,42.822,12.673
+Sequence_UmbriaMarche,CASTEL RITALDI		 ,,M5,Colombi et al. (Umbria),0.0,5.0,9.0,0.0,1.0,0.0,D0_D1_D2_D3_D4,42.822,12.673
+Sequence_UmbriaMarche,CASTEL RITALDI		 ,,RC,Colombi et al. (Umbria),0.0,3.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.822,12.673
+Sequence_UmbriaMarche,CASTEL RITALDI		 ,,MX,Colombi et al. (Umbria),0.0,6.0,13.0,9.0,0.0,0.0,D0_D1_D2_D3_D4,42.822,12.673
+Sequence_UmbriaMarche,CERRETO DI SPOLETO		 ,,M2,Colombi et al. (Umbria),0.0,9.0,1.0,1.0,0.0,1.0,D0_D1_D2_D3_D4,42.819,12.917
+Sequence_UmbriaMarche,CERRETO DI SPOLETO		 ,,M3,Colombi et al. (Umbria),0.0,3.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.917
+Sequence_UmbriaMarche,CERRETO DI SPOLETO		 ,,M4,Colombi et al. (Umbria),0.0,97.0,81.0,67.0,21.0,19.0,D0_D1_D2_D3_D4,42.819,12.917
+Sequence_UmbriaMarche,CERRETO DI SPOLETO		 ,,M5,Colombi et al. (Umbria),0.0,28.0,4.0,5.0,1.0,1.0,D0_D1_D2_D3_D4,42.819,12.917
+Sequence_UmbriaMarche,CERRETO DI SPOLETO		 ,,RC,Colombi et al. (Umbria),0.0,2.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.917
+Sequence_UmbriaMarche,CERRETO DI SPOLETO		 ,,MX,Colombi et al. (Umbria),0.0,16.0,6.0,7.0,0.0,0.0,D0_D1_D2_D3_D4,42.819,12.917
+Sequence_UmbriaMarche,CITERNA		 ,,M2,Colombi et al. (Umbria),0.0,2.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.498,12.116
+Sequence_UmbriaMarche,CITERNA		 ,,M3,Colombi et al. (Umbria),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.498,12.116
+Sequence_UmbriaMarche,CITERNA		 ,,M4,Colombi et al. (Umbria),0.0,10.0,19.0,8.0,0.0,0.0,D0_D1_D2_D3_D4,43.498,12.116
+Sequence_UmbriaMarche,CITERNA		 ,,M5,Colombi et al. (Umbria),0.0,2.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.498,12.116
+Sequence_UmbriaMarche,CITERNA		 ,,RC,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.498,12.116
+Sequence_UmbriaMarche,CITERNA		 ,,MX,Colombi et al. (Umbria),0.0,3.0,8.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,43.498,12.116
+Sequence_UmbriaMarche,CITTA' DI CASTELLO		 ,,M2,Colombi et al. (Umbria),0.0,4.0,5.0,2.0,1.0,0.0,D0_D1_D2_D3_D4,43.456,12.239
+Sequence_UmbriaMarche,CITTA' DI CASTELLO		 ,,M3,Colombi et al. (Umbria),0.0,35.0,25.0,8.0,1.0,0.0,D0_D1_D2_D3_D4,43.456,12.239
+Sequence_UmbriaMarche,CITTA' DI CASTELLO		 ,,M4,Colombi et al. (Umbria),0.0,299.0,206.0,58.0,4.0,1.0,D0_D1_D2_D3_D4,43.456,12.239
+Sequence_UmbriaMarche,CITTA' DI CASTELLO		 ,,M5,Colombi et al. (Umbria),0.0,37.0,28.0,2.0,0.0,1.0,D0_D1_D2_D3_D4,43.456,12.239
+Sequence_UmbriaMarche,CITTA' DI CASTELLO		 ,,RC,Colombi et al. (Umbria),0.0,15.0,5.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.456,12.239
+Sequence_UmbriaMarche,CITTA' DI CASTELLO		 ,,MX,Colombi et al. (Umbria),0.0,74.0,68.0,14.0,0.0,0.0,D0_D1_D2_D3_D4,43.456,12.239
+Sequence_UmbriaMarche,COLLAZZONE		 ,,M2,Colombi et al. (Umbria),0.0,2.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.9,0.436
+Sequence_UmbriaMarche,COLLAZZONE		 ,,M3,Colombi et al. (Umbria),0.0,1.0,3.0,0.0,0.0,2.0,D0_D1_D2_D3_D4,42.9,0.436
+Sequence_UmbriaMarche,COLLAZZONE		 ,,M4,Colombi et al. (Umbria),0.0,58.0,86.0,34.0,7.0,5.0,D0_D1_D2_D3_D4,42.9,0.436
+Sequence_UmbriaMarche,COLLAZZONE		 ,,M5,Colombi et al. (Umbria),0.0,22.0,9.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.9,0.436
+Sequence_UmbriaMarche,COLLAZZONE		 ,,RC,Colombi et al. (Umbria),0.0,3.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.9,0.436
+Sequence_UmbriaMarche,COLLAZZONE		 ,,MX,Colombi et al. (Umbria),0.0,17.0,15.0,3.0,1.0,0.0,D0_D1_D2_D3_D4,42.9,0.436
+Sequence_UmbriaMarche,CORCIANO		 ,,M2,Colombi et al. (Umbria),0.0,1.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.104,12.312
+Sequence_UmbriaMarche,CORCIANO		 ,,M3,Colombi et al. (Umbria),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.104,12.312
+Sequence_UmbriaMarche,CORCIANO		 ,,M4,Colombi et al. (Umbria),0.0,42.0,20.0,11.0,2.0,0.0,D0_D1_D2_D3_D4,43.104,12.312
+Sequence_UmbriaMarche,CORCIANO		 ,,M5,Colombi et al. (Umbria),0.0,12.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.104,12.312
+Sequence_UmbriaMarche,CORCIANO		 ,,RC,Colombi et al. (Umbria),0.0,9.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.104,12.312
+Sequence_UmbriaMarche,CORCIANO		 ,,MX,Colombi et al. (Umbria),0.0,11.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.104,12.312
+Sequence_UmbriaMarche,COSTACCIARO		 ,,M2,Colombi et al. (Umbria),0.0,11.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.358,12.712
+Sequence_UmbriaMarche,COSTACCIARO		 ,,M3,Colombi et al. (Umbria),0.0,5.0,3.0,2.0,2.0,0.0,D0_D1_D2_D3_D4,43.358,12.712
+Sequence_UmbriaMarche,COSTACCIARO		 ,,M4,Colombi et al. (Umbria),0.0,173.0,96.0,28.0,2.0,0.0,D0_D1_D2_D3_D4,43.358,12.712
+Sequence_UmbriaMarche,COSTACCIARO		 ,,M5,Colombi et al. (Umbria),0.0,21.0,10.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.358,12.712
+Sequence_UmbriaMarche,COSTACCIARO		 ,,RC,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.358,12.712
+Sequence_UmbriaMarche,COSTACCIARO		 ,,MX,Colombi et al. (Umbria),0.0,6.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.358,12.712
+Sequence_UmbriaMarche,DERUTA		 ,,M2,Colombi et al. (Umbria),0.0,3.0,5.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.982,12.419
+Sequence_UmbriaMarche,DERUTA		 ,,M3,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.982,12.419
+Sequence_UmbriaMarche,DERUTA		 ,,M4,Colombi et al. (Umbria),0.0,3.0,4.0,2.0,1.0,0.0,D0_D1_D2_D3_D4,42.982,12.419
+Sequence_UmbriaMarche,DERUTA		 ,,M5,Colombi et al. (Umbria),0.0,6.0,4.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.982,12.419
+Sequence_UmbriaMarche,DERUTA		 ,,RC,Colombi et al. (Umbria),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.982,12.419
+Sequence_UmbriaMarche,DERUTA		 ,,MX,Colombi et al. (Umbria),0.0,6.0,9.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,42.982,12.419
+Sequence_UmbriaMarche,FERENTILLO		 ,,M4,Colombi et al. (Umbria),0.0,16.0,127.0,81.0,17.0,3.0,D0_D1_D2_D3_D4,42.62,2.791
+Sequence_UmbriaMarche,FERENTILLO		 ,,M5,Colombi et al. (Umbria),0.0,2.0,9.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.62,2.791
+Sequence_UmbriaMarche,FERENTILLO		 ,,RC,Colombi et al. (Umbria),0.0,2.0,4.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.62,2.791
+Sequence_UmbriaMarche,FERENTILLO		 ,,MX,Colombi et al. (Umbria),0.0,2.0,6.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.62,2.791
+Sequence_UmbriaMarche,FOLIGNO		 ,,M2,Colombi et al. (Umbria),0.0,54.0,29.0,8.0,8.0,0.0,D0_D1_D2_D3_D4,42.955,12.704
+Sequence_UmbriaMarche,FOLIGNO		 ,,M3,Colombi et al. (Umbria),0.0,122.0,106.0,65.0,14.0,3.0,D0_D1_D2_D3_D4,42.955,12.704
+Sequence_UmbriaMarche,FOLIGNO		 ,,M4,Colombi et al. (Umbria),0.0,626.0,818.0,622.0,270.0,51.0,D0_D1_D2_D3_D4,42.955,12.704
+Sequence_UmbriaMarche,FOLIGNO		 ,,M5,Colombi et al. (Umbria),0.0,150.0,96.0,32.0,12.0,3.0,D0_D1_D2_D3_D4,42.955,12.704
+Sequence_UmbriaMarche,FOLIGNO		 ,,RC,Colombi et al. (Umbria),0.0,82.0,33.0,7.0,2.0,0.0,D0_D1_D2_D3_D4,42.955,12.704
+Sequence_UmbriaMarche,FOLIGNO		 ,,MX,Colombi et al. (Umbria),0.0,227.0,201.0,137.0,49.0,7.0,D0_D1_D2_D3_D4,42.955,12.704
+Sequence_UmbriaMarche,FOSSATO DI VICO		 ,,M2,Colombi et al. (Umbria),0.0,26.0,21.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,43.295,12.762
+Sequence_UmbriaMarche,FOSSATO DI VICO		 ,,M3,Colombi et al. (Umbria),0.0,5.0,4.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,43.295,12.762
+Sequence_UmbriaMarche,FOSSATO DI VICO		 ,,M4,Colombi et al. (Umbria),0.0,121.0,87.0,67.0,1.0,0.0,D0_D1_D2_D3_D4,43.295,12.762
+Sequence_UmbriaMarche,FOSSATO DI VICO		 ,,M5,Colombi et al. (Umbria),0.0,13.0,10.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.295,12.762
+Sequence_UmbriaMarche,FOSSATO DI VICO		 ,,RC,Colombi et al. (Umbria),0.0,7.0,7.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.295,12.762
+Sequence_UmbriaMarche,FOSSATO DI VICO		 ,,MX,Colombi et al. (Umbria),0.0,30.0,12.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,43.295,12.762
+Sequence_UmbriaMarche,FRATTA TODINA		 ,,M2,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.857,12.366
+Sequence_UmbriaMarche,FRATTA TODINA		 ,,M3,Colombi et al. (Umbria),0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.857,12.366
+Sequence_UmbriaMarche,FRATTA TODINA		 ,,M4,Colombi et al. (Umbria),0.0,16.0,10.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.857,12.366
+Sequence_UmbriaMarche,FRATTA TODINA		 ,,M5,Colombi et al. (Umbria),0.0,14.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.857,12.366
+Sequence_UmbriaMarche,FRATTA TODINA		 ,,RC,Colombi et al. (Umbria),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.857,12.366
+Sequence_UmbriaMarche,FRATTA TODINA		 ,,MX,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.857,12.366
+Sequence_UmbriaMarche,GIANO DELL'UMBRIA		 ,,M2,Colombi et al. (Umbria),0.0,7.0,3.0,0.0,2.0,0.0,D0_D1_D2_D3_D4,42.833,12.578
+Sequence_UmbriaMarche,GIANO DELL'UMBRIA		 ,,M3,Colombi et al. (Umbria),0.0,4.0,1.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,42.833,12.578
+Sequence_UmbriaMarche,GIANO DELL'UMBRIA		 ,,M4,Colombi et al. (Umbria),0.0,55.0,78.0,52.0,15.0,0.0,D0_D1_D2_D3_D4,42.833,12.578
+Sequence_UmbriaMarche,GIANO DELL'UMBRIA		 ,,M5,Colombi et al. (Umbria),0.0,24.0,19.0,10.0,1.0,0.0,D0_D1_D2_D3_D4,42.833,12.578
+Sequence_UmbriaMarche,GIANO DELL'UMBRIA		 ,,RC,Colombi et al. (Umbria),0.0,3.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.833,12.578
+Sequence_UmbriaMarche,GIANO DELL'UMBRIA		 ,,MX,Colombi et al. (Umbria),0.0,16.0,7.0,6.0,2.0,0.0,D0_D1_D2_D3_D4,42.833,12.578
+Sequence_UmbriaMarche,GUALDO CATTANEO		 ,,M2,Colombi et al. (Umbria),0.0,2.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.911,12.556
+Sequence_UmbriaMarche,GUALDO CATTANEO		 ,,M3,Colombi et al. (Umbria),0.0,1.0,1.0,2.0,1.0,0.0,D0_D1_D2_D3_D4,42.911,12.556
+Sequence_UmbriaMarche,GUALDO CATTANEO		 ,,M4,Colombi et al. (Umbria),0.0,125.0,93.0,67.0,12.0,2.0,D0_D1_D2_D3_D4,42.911,12.556
+Sequence_UmbriaMarche,GUALDO CATTANEO		 ,,M5,Colombi et al. (Umbria),0.0,46.0,25.0,9.0,0.0,0.0,D0_D1_D2_D3_D4,42.911,12.556
+Sequence_UmbriaMarche,GUALDO CATTANEO		 ,,RC,Colombi et al. (Umbria),0.0,6.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.911,12.556
+Sequence_UmbriaMarche,GUALDO CATTANEO		 ,,MX,Colombi et al. (Umbria),0.0,29.0,13.0,9.0,2.0,0.0,D0_D1_D2_D3_D4,42.911,12.556
+Sequence_UmbriaMarche,GUALDO TADINO		 ,,M2,Colombi et al. (Umbria),0.0,65.0,35.0,13.0,1.0,0.0,D0_D1_D2_D3_D4,43.23,2.785
+Sequence_UmbriaMarche,GUALDO TADINO		 ,,M3,Colombi et al. (Umbria),0.0,15.0,7.0,6.0,0.0,0.0,D0_D1_D2_D3_D4,43.23,2.785
+Sequence_UmbriaMarche,GUALDO TADINO		 ,,M4,Colombi et al. (Umbria),0.0,186.0,180.0,82.0,14.0,5.0,D0_D1_D2_D3_D4,43.23,2.785
+Sequence_UmbriaMarche,GUALDO TADINO		 ,,M5,Colombi et al. (Umbria),0.0,81.0,35.0,6.0,1.0,0.0,D0_D1_D2_D3_D4,43.23,2.785
+Sequence_UmbriaMarche,GUALDO TADINO		 ,,RC,Colombi et al. (Umbria),0.0,12.0,4.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.23,2.785
+Sequence_UmbriaMarche,GUALDO TADINO		 ,,MX,Colombi et al. (Umbria),0.0,99.0,71.0,17.0,0.0,0.0,D0_D1_D2_D3_D4,43.23,2.785
+Sequence_UmbriaMarche,GUARDEA		 ,,M4,Colombi et al. (Umbria),0.0,8.0,5.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.622,12.298
+Sequence_UmbriaMarche,GUARDEA		 ,,M5,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.622,12.298
+Sequence_UmbriaMarche,GUBBIO		 ,,M2,Colombi et al. (Umbria),0.0,129.0,80.0,18.0,0.0,0.0,D0_D1_D2_D3_D4,43.351,12.577
+Sequence_UmbriaMarche,GUBBIO		 ,,M3,Colombi et al. (Umbria),0.0,9.0,19.0,8.0,1.0,0.0,D0_D1_D2_D3_D4,43.351,12.577
+Sequence_UmbriaMarche,GUBBIO		 ,,M4,Colombi et al. (Umbria),0.0,222.0,230.0,84.0,25.0,5.0,D0_D1_D2_D3_D4,43.351,12.577
+Sequence_UmbriaMarche,GUBBIO		 ,,M5,Colombi et al. (Umbria),0.0,79.0,74.0,7.0,0.0,0.0,D0_D1_D2_D3_D4,43.351,12.577
+Sequence_UmbriaMarche,GUBBIO		 ,,RC,Colombi et al. (Umbria),0.0,6.0,7.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.351,12.577
+Sequence_UmbriaMarche,GUBBIO		 ,,MX,Colombi et al. (Umbria),0.0,95.0,90.0,33.0,4.0,1.0,D0_D1_D2_D3_D4,43.351,12.577
+Sequence_UmbriaMarche,LISCIANO NICCONE		 ,,M2,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.246,12.143
+Sequence_UmbriaMarche,LISCIANO NICCONE		 ,,M4,Colombi et al. (Umbria),0.0,1.0,13.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,43.246,12.143
+Sequence_UmbriaMarche,LISCIANO NICCONE		 ,,M5,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.246,12.143
+Sequence_UmbriaMarche,MAGIONE		 ,,M2,Colombi et al. (Umbria),0.0,1.0,4.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.141,12.206
+Sequence_UmbriaMarche,MAGIONE		 ,,M3,Colombi et al. (Umbria),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.141,12.206
+Sequence_UmbriaMarche,MAGIONE		 ,,M4,Colombi et al. (Umbria),0.0,48.0,22.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.141,12.206
+Sequence_UmbriaMarche,MAGIONE		 ,,M5,Colombi et al. (Umbria),0.0,3.0,8.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.141,12.206
+Sequence_UmbriaMarche,MAGIONE		 ,,RC,Colombi et al. (Umbria),0.0,3.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.141,12.206
+Sequence_UmbriaMarche,MAGIONE		 ,,MX,Colombi et al. (Umbria),0.0,9.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.141,12.206
+Sequence_UmbriaMarche,MARSCIANO		 ,,M2,Colombi et al. (Umbria),0.0,6.0,4.0,1.0,1.0,0.0,D0_D1_D2_D3_D4,42.91,2.338
+Sequence_UmbriaMarche,MARSCIANO		 ,,M3,Colombi et al. (Umbria),0.0,6.0,30.0,6.0,1.0,0.0,D0_D1_D2_D3_D4,42.91,2.338
+Sequence_UmbriaMarche,MARSCIANO		 ,,M4,Colombi et al. (Umbria),0.0,60.0,87.0,25.0,1.0,0.0,D0_D1_D2_D3_D4,42.91,2.338
+Sequence_UmbriaMarche,MARSCIANO		 ,,M5,Colombi et al. (Umbria),0.0,18.0,33.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,42.91,2.338
+Sequence_UmbriaMarche,MARSCIANO		 ,,RC,Colombi et al. (Umbria),0.0,3.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.91,2.338
+Sequence_UmbriaMarche,MARSCIANO		 ,,MX,Colombi et al. (Umbria),0.0,23.0,24.0,6.0,1.0,0.0,D0_D1_D2_D3_D4,42.91,2.338
+Sequence_UmbriaMarche,MASSA MARTANA		 ,,M2,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.775,12.525
+Sequence_UmbriaMarche,MASSA MARTANA		 ,,M3,Colombi et al. (Umbria),0.0,0.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.775,12.525
+Sequence_UmbriaMarche,MASSA MARTANA		 ,,M4,Colombi et al. (Umbria),0.0,16.0,21.0,6.0,1.0,0.0,D0_D1_D2_D3_D4,42.775,12.525
+Sequence_UmbriaMarche,MASSA MARTANA		 ,,M5,Colombi et al. (Umbria),0.0,4.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.775,12.525
+Sequence_UmbriaMarche,MASSA MARTANA		 ,,MX,Colombi et al. (Umbria),0.0,6.0,4.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.775,12.525
+Sequence_UmbriaMarche,MONTE CASTELLO DI VI		 ,,M4,Colombi et al. (Umbria),0.0,15.0,12.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,42.84,2.352
+Sequence_UmbriaMarche,MONTE CASTELLO DI VI		 ,,M5,Colombi et al. (Umbria),0.0,4.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.84,2.352
+Sequence_UmbriaMarche,MONTE CASTELLO DI VI		 ,,MX,Colombi et al. (Umbria),0.0,2.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.84,2.352
+Sequence_UmbriaMarche,MONTE SANTA MARIA TI		 ,,M3,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.437,12.162
+Sequence_UmbriaMarche,MONTE SANTA MARIA TI		 ,,M4,Colombi et al. (Umbria),0.0,23.0,26.0,9.0,0.0,0.0,D0_D1_D2_D3_D4,43.437,12.162
+Sequence_UmbriaMarche,MONTE SANTA MARIA TI		 ,,M5,Colombi et al. (Umbria),0.0,1.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.437,12.162
+Sequence_UmbriaMarche,MONTE SANTA MARIA TI		 ,,RC,Colombi et al. (Umbria),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.437,12.162
+Sequence_UmbriaMarche,MONTE SANTA MARIA TI		 ,,MX,Colombi et al. (Umbria),0.0,0.0,1.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.437,12.162
+Sequence_UmbriaMarche,MONTECASTRILLI		 ,,M2,Colombi et al. (Umbria),0.0,0.0,8.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,42.65,2.487
+Sequence_UmbriaMarche,MONTECASTRILLI		 ,,M3,Colombi et al. (Umbria),0.0,0.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.65,2.487
+Sequence_UmbriaMarche,MONTECASTRILLI		 ,,M4,Colombi et al. (Umbria),0.0,1.0,127.0,24.0,1.0,0.0,D0_D1_D2_D3_D4,42.65,2.487
+Sequence_UmbriaMarche,MONTECASTRILLI		 ,,M5,Colombi et al. (Umbria),0.0,0.0,28.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,42.65,2.487
+Sequence_UmbriaMarche,MONTECASTRILLI		 ,,RC,Colombi et al. (Umbria),0.0,0.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.65,2.487
+Sequence_UmbriaMarche,MONTECASTRILLI		 ,,MX,Colombi et al. (Umbria),0.0,0.0,12.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,42.65,2.487
+Sequence_UmbriaMarche,MONTECCHIO		 ,,M2,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.662,12.286
+Sequence_UmbriaMarche,MONTECCHIO		 ,,M4,Colombi et al. (Umbria),0.0,9.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.662,12.286
+Sequence_UmbriaMarche,MONTECCHIO		 ,,M5,Colombi et al. (Umbria),0.0,0.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.662,12.286
+Sequence_UmbriaMarche,MONTECCHIO		 ,,MX,Colombi et al. (Umbria),0.0,0.0,1.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.662,12.286
+Sequence_UmbriaMarche,MONTEFALCO		 ,,M2,Colombi et al. (Umbria),0.0,24.0,40.0,11.0,4.0,2.0,D0_D1_D2_D3_D4,42.893,12.652
+Sequence_UmbriaMarche,MONTEFALCO		 ,,M3,Colombi et al. (Umbria),0.0,38.0,39.0,29.0,13.0,2.0,D0_D1_D2_D3_D4,42.893,12.652
+Sequence_UmbriaMarche,MONTEFALCO		 ,,M4,Colombi et al. (Umbria),0.0,126.0,113.0,126.0,40.0,9.0,D0_D1_D2_D3_D4,42.893,12.652
+Sequence_UmbriaMarche,MONTEFALCO		 ,,M5,Colombi et al. (Umbria),0.0,35.0,41.0,11.0,2.0,1.0,D0_D1_D2_D3_D4,42.893,12.652
+Sequence_UmbriaMarche,MONTEFALCO		 ,,RC,Colombi et al. (Umbria),0.0,6.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.893,12.652
+Sequence_UmbriaMarche,MONTEFALCO		 ,,MX,Colombi et al. (Umbria),0.0,33.0,56.0,56.0,16.0,0.0,D0_D1_D2_D3_D4,42.893,12.652
+Sequence_UmbriaMarche,MONTEFRANCO		 ,,M2,Colombi et al. (Umbria),0.0,0.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4,42.597,12.766
+Sequence_UmbriaMarche,MONTEFRANCO		 ,,M4,Colombi et al. (Umbria),0.0,22.0,30.0,7.0,4.0,0.0,D0_D1_D2_D3_D4,42.597,12.766
+Sequence_UmbriaMarche,MONTEFRANCO		 ,,M5,Colombi et al. (Umbria),0.0,5.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.597,12.766
+Sequence_UmbriaMarche,MONTEFRANCO		 ,,RC,Colombi et al. (Umbria),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.597,12.766
+Sequence_UmbriaMarche,MONTEFRANCO		 ,,MX,Colombi et al. (Umbria),0.0,15.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.597,12.766
+Sequence_UmbriaMarche,MONTELEONE DI SPOLET		 ,,M4,Colombi et al. (Umbria),0.0,21.0,12.0,4.0,1.0,1.0,D0_D1_D2_D3_D4,42.652,12.953
+Sequence_UmbriaMarche,MONTELEONE DI SPOLET		 ,,M5,Colombi et al. (Umbria),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.652,12.953
+Sequence_UmbriaMarche,MONTELEONE DI SPOLET		 ,,RC,Colombi et al. (Umbria),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.652,12.953
+Sequence_UmbriaMarche,MONTELEONE DI SPOLET		 ,,MX,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.652,12.953
+Sequence_UmbriaMarche,NARNI		 ,,M2,Colombi et al. (Umbria),0.0,3.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.517,12.521
+Sequence_UmbriaMarche,NARNI		 ,,M3,Colombi et al. (Umbria),0.0,2.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.517,12.521
+Sequence_UmbriaMarche,NARNI		 ,,M4,Colombi et al. (Umbria),0.0,63.0,89.0,35.0,9.0,1.0,D0_D1_D2_D3_D4,42.517,12.521
+Sequence_UmbriaMarche,NARNI		 ,,M5,Colombi et al. (Umbria),0.0,22.0,26.0,16.0,0.0,0.0,D0_D1_D2_D3_D4,42.517,12.521
+Sequence_UmbriaMarche,NARNI		 ,,RC,Colombi et al. (Umbria),0.0,2.0,4.0,8.0,0.0,0.0,D0_D1_D2_D3_D4,42.517,12.521
+Sequence_UmbriaMarche,NARNI		 ,,MX,Colombi et al. (Umbria),0.0,25.0,48.0,13.0,2.0,0.0,D0_D1_D2_D3_D4,42.517,12.521
+Sequence_UmbriaMarche,NOCERA UMBRA		 ,,M2,Colombi et al. (Umbria),0.0,28.0,15.0,7.0,8.0,0.0,D0_D1_D2_D3_D4,43.113,12.788
+Sequence_UmbriaMarche,NOCERA UMBRA		 ,,M3,Colombi et al. (Umbria),0.0,14.0,8.0,15.0,7.0,1.0,D0_D1_D2_D3_D4,43.113,12.788
+Sequence_UmbriaMarche,NOCERA UMBRA		 ,,M4,Colombi et al. (Umbria),0.0,159.0,212.0,310.0,191.0,56.0,D0_D1_D2_D3_D4,43.113,12.788
+Sequence_UmbriaMarche,NOCERA UMBRA		 ,,M5,Colombi et al. (Umbria),0.0,41.0,70.0,33.0,32.0,3.0,D0_D1_D2_D3_D4,43.113,12.788
+Sequence_UmbriaMarche,NOCERA UMBRA		 ,,RC,Colombi et al. (Umbria),0.0,12.0,13.0,3.0,1.0,0.0,D0_D1_D2_D3_D4,43.113,12.788
+Sequence_UmbriaMarche,NOCERA UMBRA		 ,,MX,Colombi et al. (Umbria),0.0,30.0,31.0,32.0,18.0,11.0,D0_D1_D2_D3_D4,43.113,12.788
+Sequence_UmbriaMarche,NORCIA		 ,,M2,Colombi et al. (Umbria),0.0,5.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.792,13.094
+Sequence_UmbriaMarche,NORCIA		 ,,M3,Colombi et al. (Umbria),0.0,8.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.792,13.094
+Sequence_UmbriaMarche,NORCIA		 ,,M4,Colombi et al. (Umbria),0.0,73.0,58.0,55.0,36.0,19.0,D0_D1_D2_D3_D4,42.792,13.094
+Sequence_UmbriaMarche,NORCIA		 ,,M5,Colombi et al. (Umbria),0.0,17.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.792,13.094
+Sequence_UmbriaMarche,NORCIA		 ,,RC,Colombi et al. (Umbria),0.0,5.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.792,13.094
+Sequence_UmbriaMarche,NORCIA		 ,,MX,Colombi et al. (Umbria),0.0,18.0,19.0,8.0,0.0,0.0,D0_D1_D2_D3_D4,42.792,13.094
+Sequence_UmbriaMarche,ORVIETO		 ,,M2,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,12.113
+Sequence_UmbriaMarche,ORVIETO		 ,,M4,Colombi et al. (Umbria),0.0,4.0,6.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,12.113
+Sequence_UmbriaMarche,ORVIETO		 ,,M5,Colombi et al. (Umbria),0.0,28.0,28.0,5.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,12.113
+Sequence_UmbriaMarche,ORVIETO		 ,,RC,Colombi et al. (Umbria),0.0,1.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,12.113
+Sequence_UmbriaMarche,ORVIETO		 ,,MX,Colombi et al. (Umbria),0.0,6.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.718,12.113
+Sequence_UmbriaMarche,PANICALE		 ,,M2,Colombi et al. (Umbria),0.0,1.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.028,12.099
+Sequence_UmbriaMarche,PANICALE		 ,,M4,Colombi et al. (Umbria),0.0,19.0,5.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.028,12.099
+Sequence_UmbriaMarche,PANICALE		 ,,M5,Colombi et al. (Umbria),0.0,2.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.028,12.099
+Sequence_UmbriaMarche,PANICALE		 ,,MX,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.028,12.099
+Sequence_UmbriaMarche,PASSIGNANO SUL TRASI		 ,,M2,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.187,12.136
+Sequence_UmbriaMarche,PASSIGNANO SUL TRASI		 ,,M4,Colombi et al. (Umbria),0.0,2.0,3.0,0.0,1.0,0.0,D0_D1_D2_D3_D4,43.187,12.136
+Sequence_UmbriaMarche,PASSIGNANO SUL TRASI		 ,,MX,Colombi et al. (Umbria),0.0,1.0,7.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.187,12.136
+Sequence_UmbriaMarche,PERUGIA		 ,,M2,Colombi et al. (Umbria),0.0,2.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.106,12.386
+Sequence_UmbriaMarche,PERUGIA		 ,,M3,Colombi et al. (Umbria),0.0,13.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.106,12.386
+Sequence_UmbriaMarche,PERUGIA		 ,,M4,Colombi et al. (Umbria),0.0,50.0,47.0,5.0,2.0,0.0,D0_D1_D2_D3_D4,43.106,12.386
+Sequence_UmbriaMarche,PERUGIA		 ,,M5,Colombi et al. (Umbria),0.0,12.0,11.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.106,12.386
+Sequence_UmbriaMarche,PERUGIA		 ,,RC,Colombi et al. (Umbria),0.0,17.0,39.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.106,12.386
+Sequence_UmbriaMarche,PERUGIA		 ,,MX,Colombi et al. (Umbria),0.0,17.0,18.0,9.0,1.0,0.0,D0_D1_D2_D3_D4,43.106,12.386
+Sequence_UmbriaMarche,PIEGARO		 ,,M2,Colombi et al. (Umbria),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.97,2.086
+Sequence_UmbriaMarche,PIEGARO		 ,,M3,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.97,2.086
+Sequence_UmbriaMarche,PIEGARO		 ,,M4,Colombi et al. (Umbria),0.0,25.0,32.0,13.0,0.0,0.0,D0_D1_D2_D3_D4,42.97,2.086
+Sequence_UmbriaMarche,PIEGARO		 ,,M5,Colombi et al. (Umbria),0.0,2.0,0.0,1.0,1.0,0.0,D0_D1_D2_D3_D4,42.97,2.086
+Sequence_UmbriaMarche,PIEGARO		 ,,MX,Colombi et al. (Umbria),0.0,1.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.97,2.086
+Sequence_UmbriaMarche,PIETRALUNGA		 ,,M2,Colombi et al. (Umbria),0.0,0.0,4.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.442,12.436
+Sequence_UmbriaMarche,PIETRALUNGA		 ,,M3,Colombi et al. (Umbria),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.442,12.436
+Sequence_UmbriaMarche,PIETRALUNGA		 ,,M4,Colombi et al. (Umbria),0.0,43.0,56.0,23.0,0.0,0.0,D0_D1_D2_D3_D4,43.442,12.436
+Sequence_UmbriaMarche,PIETRALUNGA		 ,,M5,Colombi et al. (Umbria),0.0,11.0,12.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.442,12.436
+Sequence_UmbriaMarche,PIETRALUNGA		 ,,RC,Colombi et al. (Umbria),0.0,2.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.442,12.436
+Sequence_UmbriaMarche,PIETRALUNGA		 ,,MX,Colombi et al. (Umbria),0.0,17.0,16.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,43.442,12.436
+Sequence_UmbriaMarche,POGGIODOMO		 ,,M2,Colombi et al. (Umbria),0.0,2.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.711,12.934
+Sequence_UmbriaMarche,POGGIODOMO		 ,,M4,Colombi et al. (Umbria),0.0,24.0,73.0,10.0,4.0,2.0,D0_D1_D2_D3_D4,42.711,12.934
+Sequence_UmbriaMarche,POGGIODOMO		 ,,MX,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.711,12.934
+Sequence_UmbriaMarche,POLINO		 ,,M4,Colombi et al. (Umbria),0.0,4.0,7.0,1.0,1.0,1.0,D0_D1_D2_D3_D4,42.584,12.844
+Sequence_UmbriaMarche,POLINO		 ,,MX,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.584,12.844
+Sequence_UmbriaMarche,PRECI		 ,,M2,Colombi et al. (Umbria),0.0,3.0,4.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.878,13.039
+Sequence_UmbriaMarche,PRECI		 ,,M3,Colombi et al. (Umbria),0.0,2.0,0.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.878,13.039
+Sequence_UmbriaMarche,PRECI		 ,,M4,Colombi et al. (Umbria),0.0,110.0,100.0,78.0,27.0,28.0,D0_D1_D2_D3_D4,42.878,13.039
+Sequence_UmbriaMarche,PRECI		 ,,M5,Colombi et al. (Umbria),0.0,3.0,1.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,42.878,13.039
+Sequence_UmbriaMarche,PRECI		 ,,RC,Colombi et al. (Umbria),0.0,1.0,0.0,1.0,1.0,0.0,D0_D1_D2_D3_D4,42.878,13.039
+Sequence_UmbriaMarche,PRECI		 ,,MX,Colombi et al. (Umbria),0.0,8.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.878,13.039
+Sequence_UmbriaMarche,SAN GEMINI		 ,,M2,Colombi et al. (Umbria),0.0,3.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.613,12.547
+Sequence_UmbriaMarche,SAN GEMINI		 ,,M3,Colombi et al. (Umbria),0.0,2.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.613,12.547
+Sequence_UmbriaMarche,SAN GEMINI		 ,,M4,Colombi et al. (Umbria),0.0,31.0,15.0,6.0,3.0,0.0,D0_D1_D2_D3_D4,42.613,12.547
+Sequence_UmbriaMarche,SAN GEMINI		 ,,M5,Colombi et al. (Umbria),0.0,18.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.613,12.547
+Sequence_UmbriaMarche,SAN GEMINI		 ,,RC,Colombi et al. (Umbria),0.0,2.0,0.0,0.0,1.0,0.0,D0_D1_D2_D3_D4,42.613,12.547
+Sequence_UmbriaMarche,SAN GEMINI		 ,,MX,Colombi et al. (Umbria),0.0,11.0,7.0,3.0,1.0,0.0,D0_D1_D2_D3_D4,42.613,12.547
+Sequence_UmbriaMarche,SAN GIUSTINO		 ,,M2,Colombi et al. (Umbria),0.0,14.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.549,12.175
+Sequence_UmbriaMarche,SAN GIUSTINO		 ,,M3,Colombi et al. (Umbria),0.0,4.0,6.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.549,12.175
+Sequence_UmbriaMarche,SAN GIUSTINO		 ,,M4,Colombi et al. (Umbria),0.0,108.0,63.0,32.0,2.0,0.0,D0_D1_D2_D3_D4,43.549,12.175
+Sequence_UmbriaMarche,SAN GIUSTINO		 ,,M5,Colombi et al. (Umbria),0.0,33.0,15.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,43.549,12.175
+Sequence_UmbriaMarche,SAN GIUSTINO		 ,,RC,Colombi et al. (Umbria),0.0,5.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.549,12.175
+Sequence_UmbriaMarche,SAN GIUSTINO		 ,,MX,Colombi et al. (Umbria),0.0,18.0,9.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,43.549,12.175
+Sequence_UmbriaMarche,SANT'ANATOLIA DI NAR		 ,,M2,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.734,12.836
+Sequence_UmbriaMarche,SANT'ANATOLIA DI NAR		 ,,M4,Colombi et al. (Umbria),0.0,5.0,26.0,24.0,21.0,4.0,D0_D1_D2_D3_D4,42.734,12.836
+Sequence_UmbriaMarche,SANT'ANATOLIA DI NAR		 ,,M5,Colombi et al. (Umbria),0.0,3.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.734,12.836
+Sequence_UmbriaMarche,SANT'ANATOLIA DI NAR		 ,,MX,Colombi et al. (Umbria),0.0,0.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.734,12.836
+Sequence_UmbriaMarche,SCHEGGIA E PASCELUPO		 ,,M2,Colombi et al. (Umbria),0.0,11.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.402,12.668
+Sequence_UmbriaMarche,SCHEGGIA E PASCELUPO		 ,,M3,Colombi et al. (Umbria),0.0,6.0,4.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.402,12.668
+Sequence_UmbriaMarche,SCHEGGIA E PASCELUPO		 ,,M4,Colombi et al. (Umbria),0.0,89.0,75.0,23.0,4.0,2.0,D0_D1_D2_D3_D4,43.402,12.668
+Sequence_UmbriaMarche,SCHEGGIA E PASCELUPO		 ,,M5,Colombi et al. (Umbria),0.0,9.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.402,12.668
+Sequence_UmbriaMarche,SCHEGGIA E PASCELUPO		 ,,RC,Colombi et al. (Umbria),0.0,8.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.402,12.668
+Sequence_UmbriaMarche,SCHEGGIA E PASCELUPO		 ,,MX,Colombi et al. (Umbria),0.0,11.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.402,12.668
+Sequence_UmbriaMarche,SCHEGGINO		 ,,M2,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.712,12.831
+Sequence_UmbriaMarche,SCHEGGINO		 ,,M3,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.712,12.831
+Sequence_UmbriaMarche,SCHEGGINO		 ,,M4,Colombi et al. (Umbria),0.0,18.0,29.0,14.0,0.0,0.0,D0_D1_D2_D3_D4,42.712,12.831
+Sequence_UmbriaMarche,SCHEGGINO		 ,,M5,Colombi et al. (Umbria),0.0,5.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.712,12.831
+Sequence_UmbriaMarche,SCHEGGINO		 ,,MX,Colombi et al. (Umbria),0.0,2.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.712,12.831
+Sequence_UmbriaMarche,SELLANO		 ,,M2,Colombi et al. (Umbria),0.0,1.0,4.0,6.0,2.0,0.0,D0_D1_D2_D3_D4,42.888,12.927
+Sequence_UmbriaMarche,SELLANO		 ,,M3,Colombi et al. (Umbria),0.0,0.0,2.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,42.888,12.927
+Sequence_UmbriaMarche,SELLANO		 ,,M4,Colombi et al. (Umbria),0.0,68.0,102.0,174.0,118.0,34.0,D0_D1_D2_D3_D4,42.888,12.927
+Sequence_UmbriaMarche,SELLANO		 ,,M5,Colombi et al. (Umbria),0.0,9.0,11.0,9.0,5.0,0.0,D0_D1_D2_D3_D4,42.888,12.927
+Sequence_UmbriaMarche,SELLANO		 ,,RC,Colombi et al. (Umbria),0.0,3.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.888,12.927
+Sequence_UmbriaMarche,SELLANO		 ,,MX,Colombi et al. (Umbria),0.0,21.0,18.0,25.0,9.0,5.0,D0_D1_D2_D3_D4,42.888,12.927
+Sequence_UmbriaMarche,SIGILLO		 ,,M2,Colombi et al. (Umbria),0.0,2.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.331,12.741
+Sequence_UmbriaMarche,SIGILLO		 ,,M3,Colombi et al. (Umbria),0.0,0.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.331,12.741
+Sequence_UmbriaMarche,SIGILLO		 ,,M4,Colombi et al. (Umbria),0.0,3.0,3.0,9.0,0.0,1.0,D0_D1_D2_D3_D4,43.331,12.741
+Sequence_UmbriaMarche,SIGILLO		 ,,M5,Colombi et al. (Umbria),0.0,1.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.331,12.741
+Sequence_UmbriaMarche,SIGILLO		 ,,MX,Colombi et al. (Umbria),0.0,2.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.331,12.741
+Sequence_UmbriaMarche,SPELLO		 ,,M2,Colombi et al. (Umbria),0.0,12.0,5.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.992,12.668
+Sequence_UmbriaMarche,SPELLO		 ,,M3,Colombi et al. (Umbria),0.0,7.0,5.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.992,12.668
+Sequence_UmbriaMarche,SPELLO		 ,,M4,Colombi et al. (Umbria),0.0,79.0,73.0,39.0,4.0,1.0,D0_D1_D2_D3_D4,42.992,12.668
+Sequence_UmbriaMarche,SPELLO		 ,,M5,Colombi et al. (Umbria),0.0,46.0,9.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.992,12.668
+Sequence_UmbriaMarche,SPELLO		 ,,RC,Colombi et al. (Umbria),0.0,7.0,3.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.992,12.668
+Sequence_UmbriaMarche,SPELLO		 ,,MX,Colombi et al. (Umbria),0.0,49.0,26.0,8.0,1.0,0.0,D0_D1_D2_D3_D4,42.992,12.668
+Sequence_UmbriaMarche,SPOLETO		 ,,M2,Colombi et al. (Umbria),0.0,22.0,24.0,8.0,3.0,0.0,D0_D1_D2_D3_D4,42.732,12.736
+Sequence_UmbriaMarche,SPOLETO		 ,,M3,Colombi et al. (Umbria),0.0,56.0,47.0,20.0,12.0,0.0,D0_D1_D2_D3_D4,42.732,12.736
+Sequence_UmbriaMarche,SPOLETO		 ,,M4,Colombi et al. (Umbria),0.0,376.0,683.0,249.0,65.0,10.0,D0_D1_D2_D3_D4,42.732,12.736
+Sequence_UmbriaMarche,SPOLETO		 ,,M5,Colombi et al. (Umbria),0.0,95.0,86.0,17.0,5.0,0.0,D0_D1_D2_D3_D4,42.732,12.736
+Sequence_UmbriaMarche,SPOLETO		 ,,RC,Colombi et al. (Umbria),0.0,34.0,12.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.732,12.736
+Sequence_UmbriaMarche,SPOLETO		 ,,MX,Colombi et al. (Umbria),0.0,116.0,144.0,41.0,6.0,1.0,D0_D1_D2_D3_D4,42.732,12.736
+Sequence_UmbriaMarche,STRONCONE		 ,,M3,Colombi et al. (Umbria),0.0,0.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.498,12.662
+Sequence_UmbriaMarche,STRONCONE		 ,,M4,Colombi et al. (Umbria),0.0,19.0,19.0,8.0,0.0,0.0,D0_D1_D2_D3_D4,42.498,12.662
+Sequence_UmbriaMarche,STRONCONE		 ,,M5,Colombi et al. (Umbria),0.0,5.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.498,12.662
+Sequence_UmbriaMarche,STRONCONE		 ,,RC,Colombi et al. (Umbria),0.0,4.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.498,12.662
+Sequence_UmbriaMarche,STRONCONE		 ,,MX,Colombi et al. (Umbria),0.0,2.0,1.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.498,12.662
+Sequence_UmbriaMarche,TERNI		 ,,M2,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.561,12.648
+Sequence_UmbriaMarche,TERNI		 ,,M3,Colombi et al. (Umbria),0.0,3.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.561,12.648
+Sequence_UmbriaMarche,TERNI		 ,,M4,Colombi et al. (Umbria),0.0,16.0,10.0,2.0,3.0,0.0,D0_D1_D2_D3_D4,42.561,12.648
+Sequence_UmbriaMarche,TERNI		 ,,M5,Colombi et al. (Umbria),0.0,6.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.561,12.648
+Sequence_UmbriaMarche,TERNI		 ,,RC,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.561,12.648
+Sequence_UmbriaMarche,TERNI		 ,,MX,Colombi et al. (Umbria),0.0,9.0,6.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.561,12.648
+Sequence_UmbriaMarche,TODI		 ,,M2,Colombi et al. (Umbria),0.0,4.0,6.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.781,12.407
+Sequence_UmbriaMarche,TODI		 ,,M3,Colombi et al. (Umbria),0.0,1.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.781,12.407
+Sequence_UmbriaMarche,TODI		 ,,M4,Colombi et al. (Umbria),0.0,49.0,48.0,10.0,3.0,0.0,D0_D1_D2_D3_D4,42.781,12.407
+Sequence_UmbriaMarche,TODI		 ,,M5,Colombi et al. (Umbria),0.0,2.0,0.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,42.781,12.407
+Sequence_UmbriaMarche,TODI		 ,,RC,Colombi et al. (Umbria),0.0,8.0,2.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.781,12.407
+Sequence_UmbriaMarche,TODI		 ,,MX,Colombi et al. (Umbria),0.0,49.0,69.0,12.0,2.0,0.0,D0_D1_D2_D3_D4,42.781,12.407
+Sequence_UmbriaMarche,TORGIANO		 ,,M2,Colombi et al. (Umbria),0.0,2.0,6.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,43.025,12.436
+Sequence_UmbriaMarche,TORGIANO		 ,,M3,Colombi et al. (Umbria),0.0,4.0,3.0,4.0,2.0,0.0,D0_D1_D2_D3_D4,43.025,12.436
+Sequence_UmbriaMarche,TORGIANO		 ,,M4,Colombi et al. (Umbria),0.0,64.0,95.0,39.0,0.0,0.0,D0_D1_D2_D3_D4,43.025,12.436
+Sequence_UmbriaMarche,TORGIANO		 ,,M5,Colombi et al. (Umbria),0.0,43.0,56.0,9.0,0.0,0.0,D0_D1_D2_D3_D4,43.025,12.436
+Sequence_UmbriaMarche,TORGIANO		 ,,RC,Colombi et al. (Umbria),0.0,6.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.025,12.436
+Sequence_UmbriaMarche,TORGIANO		 ,,MX,Colombi et al. (Umbria),0.0,8.0,7.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,43.025,12.436
+Sequence_UmbriaMarche,TREVI		 ,,M2,Colombi et al. (Umbria),0.0,9.0,2.0,1.0,1.0,0.0,D0_D1_D2_D3_D4,42.877,12.747
+Sequence_UmbriaMarche,TREVI		 ,,M3,Colombi et al. (Umbria),0.0,3.0,2.0,1.0,1.0,0.0,D0_D1_D2_D3_D4,42.877,12.747
+Sequence_UmbriaMarche,TREVI		 ,,M4,Colombi et al. (Umbria),0.0,113.0,143.0,98.0,23.0,1.0,D0_D1_D2_D3_D4,42.877,12.747
+Sequence_UmbriaMarche,TREVI		 ,,M5,Colombi et al. (Umbria),0.0,16.0,11.0,1.0,0.0,1.0,D0_D1_D2_D3_D4,42.877,12.747
+Sequence_UmbriaMarche,TREVI		 ,,RC,Colombi et al. (Umbria),0.0,3.0,3.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.877,12.747
+Sequence_UmbriaMarche,TREVI		 ,,MX,Colombi et al. (Umbria),0.0,16.0,17.0,3.0,1.0,0.0,D0_D1_D2_D3_D4,42.877,12.747
+Sequence_UmbriaMarche,UMBERTIDE		 ,,M2,Colombi et al. (Umbria),0.0,6.0,3.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,43.305,12.331
+Sequence_UmbriaMarche,UMBERTIDE		 ,,M3,Colombi et al. (Umbria),0.0,2.0,11.0,4.0,1.0,0.0,D0_D1_D2_D3_D4,43.305,12.331
+Sequence_UmbriaMarche,UMBERTIDE		 ,,M4,Colombi et al. (Umbria),0.0,169.0,148.0,30.0,10.0,0.0,D0_D1_D2_D3_D4,43.305,12.331
+Sequence_UmbriaMarche,UMBERTIDE		 ,,M5,Colombi et al. (Umbria),0.0,40.0,20.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,43.305,12.331
+Sequence_UmbriaMarche,UMBERTIDE		 ,,RC,Colombi et al. (Umbria),0.0,23.0,8.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.305,12.331
+Sequence_UmbriaMarche,UMBERTIDE		 ,,MX,Colombi et al. (Umbria),0.0,44.0,11.0,3.0,1.0,0.0,D0_D1_D2_D3_D4,43.305,12.331
+Sequence_UmbriaMarche,VALFABBRICA		 ,,M2,Colombi et al. (Umbria),0.0,24.0,4.0,3.0,1.0,0.0,D0_D1_D2_D3_D4,43.158,12.602
+Sequence_UmbriaMarche,VALFABBRICA		 ,,M3,Colombi et al. (Umbria),0.0,2.0,1.0,6.0,0.0,0.0,D0_D1_D2_D3_D4,43.158,12.602
+Sequence_UmbriaMarche,VALFABBRICA		 ,,M4,Colombi et al. (Umbria),0.0,175.0,160.0,114.0,35.0,15.0,D0_D1_D2_D3_D4,43.158,12.602
+Sequence_UmbriaMarche,VALFABBRICA		 ,,M5,Colombi et al. (Umbria),0.0,63.0,62.0,31.0,7.0,0.0,D0_D1_D2_D3_D4,43.158,12.602
+Sequence_UmbriaMarche,VALFABBRICA		 ,,RC,Colombi et al. (Umbria),0.0,10.0,5.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,43.158,12.602
+Sequence_UmbriaMarche,VALFABBRICA		 ,,MX,Colombi et al. (Umbria),0.0,14.0,16.0,4.0,0.0,0.0,D0_D1_D2_D3_D4,43.158,12.602
+Sequence_UmbriaMarche,VALLO DI NERA		 ,,M2,Colombi et al. (Umbria),0.0,0.0,1.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.769,12.863
+Sequence_UmbriaMarche,VALLO DI NERA		 ,,M4,Colombi et al. (Umbria),0.0,13.0,33.0,41.0,8.0,3.0,D0_D1_D2_D3_D4,42.769,12.863
+Sequence_UmbriaMarche,VALLO DI NERA		 ,,M5,Colombi et al. (Umbria),0.0,1.0,3.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,42.769,12.863
+Sequence_UmbriaMarche,VALLO DI NERA		 ,,RC,Colombi et al. (Umbria),0.0,6.0,0.0,0.0,0.0,0.0,D0_D1_D2_D3_D4,42.769,12.863
+Sequence_UmbriaMarche,VALLO DI NERA		 ,,MX,Colombi et al. (Umbria),0.0,2.0,6.0,3.0,0.0,0.0,D0_D1_D2_D3_D4,42.769,12.863
+Sequence_UmbriaMarche,VALTOPINA		 ,,M2,Colombi et al. (Umbria),0.0,6.0,3.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.056,12.754
+Sequence_UmbriaMarche,VALTOPINA		 ,,M3,Colombi et al. (Umbria),0.0,0.0,0.0,2.0,0.0,0.0,D0_D1_D2_D3_D4,43.056,12.754
+Sequence_UmbriaMarche,VALTOPINA		 ,,M4,Colombi et al. (Umbria),0.0,52.0,74.0,88.0,63.0,14.0,D0_D1_D2_D3_D4,43.056,12.754
+Sequence_UmbriaMarche,VALTOPINA		 ,,M5,Colombi et al. (Umbria),0.0,23.0,18.0,4.0,2.0,0.0,D0_D1_D2_D3_D4,43.056,12.754
+Sequence_UmbriaMarche,VALTOPINA		 ,,RC,Colombi et al. (Umbria),0.0,1.0,2.0,1.0,0.0,0.0,D0_D1_D2_D3_D4,43.056,12.754
+Sequence_UmbriaMarche,VALTOPINA		 ,,MX,Colombi et al. (Umbria),0.0,16.0,10.0,5.0,6.0,0.0,D0_D1_D2_D3_D4,43.056,12.754
