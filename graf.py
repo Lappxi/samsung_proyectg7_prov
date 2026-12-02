@@ -18,7 +18,7 @@ COLUMNAS_REQUERIDAS = {
     "UBICACION_ZONA",
     "TAXONOMIA",
     "RISK_SCORE",
-    "TASA_DE_COLAPSOS",
+    "TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA",
     "latitude",
     "longitude",
     "VS30_USADO",
@@ -105,6 +105,13 @@ def preparar_datos(
     ruta_riesgo: Path, info_evento: dict[str, str]
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     df = pd.read_csv(ruta_riesgo)
+    if "TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA" not in df.columns:
+        if "TASA_DE_COLAPSOS" in df.columns:
+            df = df.rename(
+                columns={
+                    "TASA_DE_COLAPSOS": "TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA"
+                }
+            )
     faltantes = COLUMNAS_REQUERIDAS.difference(df.columns)
     if faltantes:
         raise ValueError(
@@ -122,7 +129,7 @@ def preparar_datos(
 
     columnas_numericas = [
         "RISK_SCORE",
-        "TASA_DE_COLAPSOS",
+        "TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA",
         "latitude",
         "longitude",
         "VS30_USADO",
@@ -168,7 +175,7 @@ def preparar_datos(
         filas_taxonomia.groupby("TAXONOMIA", as_index=False)
         .agg(
             riesgo_promedio=("RISK_SCORE", "mean"),
-            tasa_colapsos=("TASA_DE_COLAPSOS", "mean"),
+            tasa_colapsos=("TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA", "mean"),
             registros=("RISK_SCORE", "count"),
         )
         .sort_values("riesgo_promedio", ascending=False)

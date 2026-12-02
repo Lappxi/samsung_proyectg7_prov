@@ -375,23 +375,25 @@ def calcular_risk_score(
         tasas_por_taxonomia["colapsos"] + tasa_global * k_tasa_colapso
     ) / (tasas_por_taxonomia["total_conocido"] + k_tasa_colapso)
 
+    df["TASA_COLAPSO_GLOBAL"] = tasa_global
     df["COLAPSOS_TAXONOMIA"] = taxonomia.map(
         tasas_por_taxonomia["colapsos"]
     )
     df["TOTAL_EVALUADO_TAXONOMIA"] = taxonomia.map(
         tasas_por_taxonomia["total_conocido"]
     )
-    df["TASA_DE_COLAPSOS_OBSERVADA"] = taxonomia.map(
+    df["TASA_COLAPSO_OBSERVADA_POR_TAXONOMIA"] = taxonomia.map(
         tasas_por_taxonomia["tasa_observada"]
     )
-    df["TASA_DE_COLAPSOS"] = taxonomia.map(
+    df["TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA"] = taxonomia.map(
         tasas_por_taxonomia["tasa_ajustada"]
     )
   else:
+    df["TASA_COLAPSO_GLOBAL"] = np.nan
     df["COLAPSOS_TAXONOMIA"] = np.nan
     df["TOTAL_EVALUADO_TAXONOMIA"] = np.nan
-    df["TASA_DE_COLAPSOS_OBSERVADA"] = np.nan
-    df["TASA_DE_COLAPSOS"] = np.nan
+    df["TASA_COLAPSO_OBSERVADA_POR_TAXONOMIA"] = np.nan
+    df["TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA"] = np.nan
 
   pga_vals = pd.to_numeric(df["PGA_USADO"], errors="coerce")
   if pga_en_cm_s2:
@@ -410,11 +412,12 @@ def calcular_risk_score(
   df["RISK_SCORE"] = 100.0 * (
       w_pga * df["SCORE_PGA"]
       + w_vs30 * df["SCORE_VS30"]
-      + w_colapso * df["TASA_DE_COLAPSOS"].fillna(0.0)
+      + w_colapso * df["TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA"].fillna(0.0)
   ) / (
       w_pga
       + w_vs30
-      + w_colapso * df["TASA_DE_COLAPSOS"].notna().astype(float)
+      + w_colapso
+      * df["TASA_COLAPSO_AJUSTADA_POR_TAXONOMIA"].notna().astype(float)
   )
   return df.sort_values("RISK_SCORE", ascending=False).reset_index(drop=True)
 
