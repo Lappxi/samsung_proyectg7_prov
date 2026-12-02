@@ -1,7 +1,6 @@
 from pathlib import Path
 import numpy as np
 import pandas as pd
-import os
 
 def buscar_archivos_impacto(base_dir: Path) -> list[Path]:
   # Busca archivos CSV de impacto en subcarpetas
@@ -24,6 +23,39 @@ def resolver_estaciones_evento(carpeta_evento: Path) -> Path | None:
       return ruta
 
   return None
+
+
+def leer_coordenadas_epicentro(carpeta_evento: Path) -> tuple[float, float]:
+  """Lee las coordenadas del epicentro desde earthquake_information.csv."""
+  ruta_info = carpeta_evento / "earthquake_information.csv"
+  if not ruta_info.is_file():
+    raise FileNotFoundError(
+        f"No se encontró earthquake_information.csv en {carpeta_evento}"
+    )
+
+  info = pd.read_csv(ruta_info)
+  if not {"FIELD", "DESCRIPTION"}.issubset(info.columns):
+    raise ValueError(
+        f"Formato inesperado en {ruta_info}; se requieren FIELD y DESCRIPTION."
+    )
+
+  campos = info.set_index("FIELD")["DESCRIPTION"]
+  try:
+    latitud = float(campos["Latitude (decimal degrees)"])
+    longitud = float(campos["Longitude (decimal degrees)"])
+  except (KeyError, TypeError, ValueError) as error:
+    raise ValueError(
+        f"No se pudieron leer las coordenadas del epicentro en {ruta_info}."
+    ) from error
+
+  if (
+      not np.isfinite(latitud)
+      or not np.isfinite(longitud)
+      or not -90 <= latitud <= 90
+      or not -180 <= longitud <= 180
+  ):
+    raise ValueError(f"Coordenadas de epicentro inválidas en {ruta_info}.")
+  return latitud, longitud
 
 
 def haversine_km(lat1, lon1, lat2, lon2):
@@ -97,6 +129,82 @@ def preparar_estaciones(stations_path: Path) -> pd.DataFrame:
   return out.dropna(subset=["ST_LAT", "ST_LON"]).reset_index(drop=True)
 
 
+def preparar_gmf(gmf_paths: list[Path]) -> pd.DataFrame:
+  """Combina los valores GMPE de todos los GMF usando la mediana por sitio."""
+  mediciones = []
+  for ruta in gmf_paths:
+    gmf = pd.read_csv(ruta, comment="#")
+    col_lat = _detectar_columna(gmf, ["latitude", "lat"])
+    col_lon = _detectar_columna(gmf, ["longitude", "lon", "lng"])
+    col_id = _detectar_columna(gmf, ["custom_site_id", "site_id", "id"])
+    if not col_lat or not col_lon:
+      raise ValueError(
+          f"No se encontraron coordenadas en {ruta}. "
+          f"Columnas disponibles: {list(gmf.columns)}"
+      )
+
+    columnas_modelo = [
+        columna
+        for columna in gmf.columns
+        if columna not in {col_lat, col_lon, col_id}
+    ]
+    valores = gmf[columnas_modelo].apply(pd.to_numeric, errors="coerce")
+    valores = valores.dropna(axis=1, how="all")
+    if valores.shape[1] == 0:
+      raise ValueError(f"No hay valores PGA de modelos GMPE en {ruta}.")
+
+    cantidad_modelos = valores.shape[1]
+    bloque = pd.DataFrame({
+        "SITE_LAT": np.repeat(
+            pd.to_numeric(gmf[col_lat], errors="coerce").to_numpy(),
+            cantidad_modelos,
+        ),
+        "SITE_LON": np.repeat(
+            pd.to_numeric(gmf[col_lon], errors="coerce").to_numpy(),
+            cantidad_modelos,
+        ),
+        "PGA_GMF": valores.to_numpy(dtype=float).reshape(-1),
+    })
+    bloque = bloque.replace([np.inf, -np.inf], np.nan).dropna()
+    if not bloque.empty:
+      mediciones.append(bloque)
+
+  if not mediciones:
+    raise ValueError("Los archivos GMF no contienen coordenadas y PGA válidos.")
+
+  todas = pd.concat(mediciones, ignore_index=True)
+  todas["SITE_LAT"] = todas["SITE_LAT"].round(6)
+  todas["SITE_LON"] = todas["SITE_LON"].round(6)
+  return (
+      todas.groupby(["SITE_LAT", "SITE_LON"], as_index=False)["PGA_GMF"]
+      .median()
+  )
+
+
+def preparar_site_model(site_model_path: Path) -> pd.DataFrame:
+  """Normaliza coordenadas y Vs30 de site_model.csv."""
+  site_model = pd.read_csv(site_model_path)
+  col_lat = _detectar_columna(site_model, ["latitude", "lat"])
+  col_lon = _detectar_columna(site_model, ["longitude", "lon", "lng"])
+  col_vs30 = _detectar_columna(
+      site_model, ["vs30", "vs30_ms", "vs_30", "site_vs30"]
+  )
+  if not col_lat or not col_lon or not col_vs30:
+    raise ValueError(
+        f"No se encontraron latitud, longitud y Vs30 en {site_model_path}. "
+        f"Columnas disponibles: {list(site_model.columns)}"
+    )
+
+  sitios = pd.DataFrame({
+      "SITE_LAT": pd.to_numeric(site_model[col_lat], errors="coerce"),
+      "SITE_LON": pd.to_numeric(site_model[col_lon], errors="coerce"),
+      "VS30_SITE_MODEL": pd.to_numeric(
+          site_model[col_vs30], errors="coerce"
+      ),
+  })
+  return sitios.replace([np.inf, -np.inf], np.nan).dropna().reset_index(drop=True)
+
+
 def asociar_estacion_mas_cercana(
     df_loc: pd.DataFrame, df_estaciones: pd.DataFrame
 ) -> pd.DataFrame:
@@ -148,34 +256,158 @@ def asociar_estacion_mas_cercana(
   return df
 
 
+def asociar_valor_mas_cercano(
+    df_localidades: pd.DataFrame,
+    sitios: pd.DataFrame,
+    col_valor_sitio: str,
+    col_salida: str,
+    col_distancia: str,
+) -> pd.DataFrame:
+  """Asocia a cada localidad el valor del sitio geográfico más cercano."""
+  df = df_localidades.copy()
+  col_lat = _detectar_columna(df, ["latitude", "lat"])
+  col_lon = _detectar_columna(df, ["longitude", "lon", "lng"])
+  if not col_lat or not col_lon:
+    raise ValueError(
+        "El DataFrame de localidades debe tener coordenadas latitude/longitude."
+    )
+  if sitios.empty:
+    raise ValueError(f"No hay sitios válidos para asociar {col_salida}.")
+
+  lat_local = pd.to_numeric(df[col_lat], errors="coerce").to_numpy()
+  lon_local = pd.to_numeric(df[col_lon], errors="coerce").to_numpy()
+  lat_sitio = sitios["SITE_LAT"].to_numpy()
+  lon_sitio = sitios["SITE_LON"].to_numpy()
+  valores = np.full(len(df), np.nan)
+  distancias = np.full(len(df), np.nan)
+  datos_sitio = sitios[col_valor_sitio].to_numpy()
+
+  for inicio in range(0, len(df), 256):
+    fin = min(inicio + 256, len(df))
+    distancia = haversine_km(
+        lat_local[inicio:fin, None],
+        lon_local[inicio:fin, None],
+        lat_sitio[None, :],
+        lon_sitio[None, :],
+    )
+    for indice in range(inicio, fin):
+      if np.isnan(lat_local[indice]) or np.isnan(lon_local[indice]):
+        continue
+      fila_distancia = distancia[indice - inicio]
+      indice_cercano = int(np.argmin(fila_distancia))
+      valores[indice] = datos_sitio[indice_cercano]
+      distancias[indice] = fila_distancia[indice_cercano]
+
+  df[col_salida] = valores
+  df[col_distancia] = distancias
+  return df
+
+
 def calcular_risk_score(
     df_asociado: pd.DataFrame,
-    pesos: tuple[float, float, float] = (0.45, 0.35, 0.20),
-    escala_dist_km: float = 25.0,
+    pesos: tuple[float, float, float] = (0.30, 0.45, 0.25),
     escala_pga: float = 0.50,
+    k_tasa_colapso: float = 100.0,
     pga_en_cm_s2: bool = False,
 ) -> pd.DataFrame:
-  """Calcula un score de riesgo [0-100] usando distancia a la estación más cercana, PGA y Vs30."""
-  w_pga, w_vs30, w_dist = pesos
-  df = df_asociado.copy()
+  """Calcula el score con pesos colapso/PGA/Vs30 y suaviza tasas pequeñas."""
+  w_colapso, w_pga, w_vs30 = pesos
+  if not np.isfinite(k_tasa_colapso) or k_tasa_colapso < 0:
+    raise ValueError("k_tasa_colapso debe ser un número finito no negativo.")
 
-  pga_vals = df["PGA_ESTACION"].astype(float)
+  df = df_asociado.copy()
+  df = df.drop(columns=["SCORE_CERCANIA"], errors="ignore")
+  columnas_tasa = {
+      "TAXONOMIA",
+      "COLLAPSE",
+      "SAFE_BASE",
+      "MINOR",
+      "MODERATE",
+      "SEVERE",
+  }
+  faltantes = columnas_tasa.difference(df.columns)
+  if faltantes:
+    raise ValueError(
+        "Faltan columnas para calcular la tasa de colapsos por taxonomía: "
+        f"{', '.join(sorted(faltantes))}"
+    )
+  faltantes_mediciones = {"PGA_USADO", "VS30_USADO"}.difference(df.columns)
+  if faltantes_mediciones:
+    raise ValueError(
+        "Faltan las mediciones requeridas para el score: "
+        f"{', '.join(sorted(faltantes_mediciones))}"
+    )
+
+  conteos = df[
+      ["SAFE_BASE", "MINOR", "MODERATE", "SEVERE", "COLLAPSE"]
+  ].apply(pd.to_numeric, errors="coerce")
+  total_conocido = conteos.sum(axis=1, min_count=1)
+  taxonomia = df["TAXONOMIA"].astype("string").str.strip().replace("", pd.NA)
+  tasas = pd.DataFrame({
+      "taxonomia": taxonomia,
+      "colapsos": conteos["COLLAPSE"],
+      "total_conocido": total_conocido,
+  })
+  validas = tasas["colapsos"].notna() & tasas["total_conocido"].gt(0)
+  tasas_validas = tasas.loc[validas]
+  if not tasas_validas.empty:
+    tasa_global = (
+        tasas_validas["colapsos"].sum()
+        / tasas_validas["total_conocido"].sum()
+    )
+    tasas_por_taxonomia = (
+        tasas_validas.loc[tasas_validas["taxonomia"].notna()]
+        .groupby("taxonomia")[["colapsos", "total_conocido"]]
+        .sum()
+    )
+    tasas_por_taxonomia["tasa_observada"] = (
+        tasas_por_taxonomia["colapsos"]
+        / tasas_por_taxonomia["total_conocido"]
+    )
+    tasas_por_taxonomia["tasa_ajustada"] = (
+        tasas_por_taxonomia["colapsos"] + tasa_global * k_tasa_colapso
+    ) / (tasas_por_taxonomia["total_conocido"] + k_tasa_colapso)
+
+    df["COLAPSOS_TAXONOMIA"] = taxonomia.map(
+        tasas_por_taxonomia["colapsos"]
+    )
+    df["TOTAL_EVALUADO_TAXONOMIA"] = taxonomia.map(
+        tasas_por_taxonomia["total_conocido"]
+    )
+    df["TASA_DE_COLAPSOS_OBSERVADA"] = taxonomia.map(
+        tasas_por_taxonomia["tasa_observada"]
+    )
+    df["TASA_DE_COLAPSOS"] = taxonomia.map(
+        tasas_por_taxonomia["tasa_ajustada"]
+    )
+  else:
+    df["COLAPSOS_TAXONOMIA"] = np.nan
+    df["TOTAL_EVALUADO_TAXONOMIA"] = np.nan
+    df["TASA_DE_COLAPSOS_OBSERVADA"] = np.nan
+    df["TASA_DE_COLAPSOS"] = np.nan
+
+  pga_vals = pd.to_numeric(df["PGA_USADO"], errors="coerce")
   if pga_en_cm_s2:
     pga_vals = pga_vals / 980.665
 
-  # Cercanía a la estación más cercana (1 cerca -> decae con distancia)
-  df["SCORE_CERCANIA"] = np.exp(-df["DIST_ESTACION_KM"] / escala_dist_km)
   # Mayor PGA -> mayor demanda sísmica
   df["SCORE_PGA"] = 1.0 - np.exp(-pga_vals.fillna(0.0) / escala_pga)
   # Menor Vs30 -> suelo más blando / mayor amplificación
   df["SCORE_VS30"] = np.clip(
-      (760.0 - df["VS30_ESTACION"].fillna(760.0)) / (760.0 - 150.0), 0.0, 1.0
+      (760.0 - pd.to_numeric(df["VS30_USADO"], errors="coerce").fillna(760.0))
+      / (760.0 - 150.0),
+      0.0,
+      1.0,
   )
 
   df["RISK_SCORE"] = 100.0 * (
       w_pga * df["SCORE_PGA"]
       + w_vs30 * df["SCORE_VS30"]
-      + w_dist * df["SCORE_CERCANIA"]
+      + w_colapso * df["TASA_DE_COLAPSOS"].fillna(0.0)
+  ) / (
+      w_pga
+      + w_vs30
+      + w_colapso * df["TASA_DE_COLAPSOS"].notna().astype(float)
   )
   return df.sort_values("RISK_SCORE", ascending=False).reset_index(drop=True)
 
@@ -183,17 +415,8 @@ def calcular_risk_score(
 def procesar_evento(
     impacto_path: Path, pga_en_cm_s2: bool = False
 ) -> Path | None:
-  """Calcula el risk score para un archivo de impacto y lo guarda en su carpeta."""
+  """Calcula el score con GMF/site_model y usa estaciones si falta una fuente."""
   carpeta_evento = impacto_path.parent
-  stations_path = resolver_estaciones_evento(carpeta_evento)
-
-  if stations_path is None:
-    print(
-        f"[AVISO] Sin archivo de estaciones en {carpeta_evento}; se omite"
-        f" {impacto_path.name}"
-    )
-    return None
-
   df_imp = pd.read_csv(impacto_path)
   col_lat = _detectar_columna(df_imp, ["latitude", "lat"])
   col_lon = _detectar_columna(df_imp, ["longitude", "lon", "lng"])
@@ -203,22 +426,91 @@ def procesar_evento(
         " se omite"
     )
     return None
-
-  df_st = preparar_estaciones(stations_path)
-  if df_st.empty:
-    print(
-        f"[AVISO] Sin estaciones válidas en {stations_path}; se omite"
-        f" {impacto_path.name}"
-    )
+  if df_imp.empty:
+    print(f"[AVISO] {impacto_path.name} no contiene registros; se omite")
     return None
 
-  df_asoc = asociar_estacion_mas_cercana(df_imp, df_st)
+  carpeta_gmf = carpeta_evento / "4_OpenQuake_gmfs"
+  archivos_gmf = sorted(
+      (carpeta_gmf / "Sensitivity").glob("gmf_median_PGA*.csv")
+  )
+  ruta_site_model = carpeta_gmf / "site_model.csv"
+  tiene_site_model = ruta_site_model.is_file()
+  necesita_respaldo = not archivos_gmf or not tiene_site_model
+
+  df_asoc = df_imp.copy()
+  stations_path = None
+  if necesita_respaldo:
+    stations_path = resolver_estaciones_evento(carpeta_evento)
+    if stations_path is None:
+      faltantes = []
+      if not archivos_gmf:
+        faltantes.append("gmf_median_PGA*.csv")
+      if not tiene_site_model:
+        faltantes.append("site_model.csv")
+      print(
+          f"[AVISO] Faltan {', '.join(faltantes)} y no hay estación de "
+          f"respaldo en {carpeta_evento}; se omite {impacto_path.name}"
+      )
+      return None
+
+    df_st = preparar_estaciones(stations_path)
+    if df_st.empty:
+      print(
+          f"[AVISO] Sin estaciones válidas en {stations_path}; se omite"
+          f" {impacto_path.name}"
+      )
+      return None
+    df_asoc = asociar_estacion_mas_cercana(df_asoc, df_st)
+
+  if archivos_gmf:
+    sitios_gmf = preparar_gmf(archivos_gmf)
+    df_asoc = asociar_valor_mas_cercano(
+        df_asoc,
+        sitios_gmf,
+        "PGA_GMF",
+        "PGA_USADO",
+        "DIST_GMF_KM",
+    )
+    df_asoc["FUENTE_PGA"] = (
+        f"gmf_median_PGA (mediana de {len(archivos_gmf)} archivos)"
+    )
+  else:
+    df_asoc["PGA_USADO"] = df_asoc["PGA_ESTACION"]
+    df_asoc["FUENTE_PGA"] = f"Estaciones ({stations_path.name})"
+
+  if tiene_site_model:
+    sitios_vs30 = preparar_site_model(ruta_site_model)
+    df_asoc = asociar_valor_mas_cercano(
+        df_asoc,
+        sitios_vs30,
+        "VS30_SITE_MODEL",
+        "VS30_USADO",
+        "DIST_SITE_MODEL_KM",
+    )
+    df_asoc["FUENTE_VS30"] = "site_model.csv"
+  else:
+    df_asoc["VS30_USADO"] = df_asoc["VS30_ESTACION"]
+    df_asoc["FUENTE_VS30"] = f"Estaciones ({stations_path.name})"
+
+  latitud_epicentro, longitud_epicentro = leer_coordenadas_epicentro(
+      carpeta_evento
+  )
+  df_asoc["DIST_EPICENTRO_KM"] = haversine_km(
+      pd.to_numeric(df_asoc[col_lat], errors="coerce").to_numpy(),
+      pd.to_numeric(df_asoc[col_lon], errors="coerce").to_numpy(),
+      latitud_epicentro,
+      longitud_epicentro,
+  )
   df_scored = calcular_risk_score(df_asoc, pga_en_cm_s2=pga_en_cm_s2)
 
   nombre_limpio = impacto_path.stem.replace("impacto_consolidado_", "")
   salida_csv = carpeta_evento / f"risk_score_{nombre_limpio}.csv"
   df_scored.to_csv(salida_csv, index=False)
-  print(f"[OK] {salida_csv}  (estaciones: {stations_path.name})")
+  print(
+      f"[OK] {salida_csv}  (PGA: {df_scored['FUENTE_PGA'].iloc[0]}; "
+      f"Vs30: {df_scored['FUENTE_VS30'].iloc[0]})"
+  )
   return salida_csv
 
 
