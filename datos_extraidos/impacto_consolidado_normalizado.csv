@@ -34,11 +34,11 @@ M7.7_Subduction,Cuscatlán,Cuscatlán,,ProteccionCivil,0.0,0.0,0.0,47.0,0.0,0.0,
 M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,308.0,0.0,16.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.176531,-89.093296
 M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
 M7.7_Subduction,Chalatenango,Chalatenango,,ProteccionCivil,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,14.176531,-89.093296
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,15245.0,0.0,15723.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,48.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,15245.0,0.0,15723.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,48.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,25076.0,0.0,17996.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.466977,-88.985062
 M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,46.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
 M7.7_Subduction,La Paz,La Paz,,ProteccionCivil,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
@@ -51,36 +51,36 @@ M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,94.0,0.0,5.0,DAMA
 M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
 M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,35.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
 M7.7_Subduction,Morazán,Morazán,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.772618,-88.095197
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,10524.0,0.0,2902.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,12836.0,0.0,10372.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,19.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,20.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,76.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,10524.0,0.0,2902.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,15.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,12836.0,0.0,10372.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,19.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,20.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,76.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,17292.0,0.0,5218.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
 M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
 M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
 M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil,0.0,0.0,0.0,40.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,13925.0,0.0,4823.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,49.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,13925.0,0.0,4823.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,49.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,17773.0,0.0,10501.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,69.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Sonsonate,Sonsonate,,ProteccionCivil,0.0,0.0,0.0,38.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,30716.0,0.0,29293.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.43247,-88.539836
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,90.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,335.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
-M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,10102.0,0.0,9091.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,30716.0,0.0,29293.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,90.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,335.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,10102.0,0.0,9091.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,Yushimura_et_al_2001,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,21790.0,0.0,16038.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.466977,-88.985062
 M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
 M7.7_Subduction,La Paz,La Paz,,Yushimura_et_al_2001,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.466977,-88.985062
@@ -89,10 +89,10 @@ M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,9776.0,0.0
 M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Sonsonate,Sonsonate,,Yushimura_et_al_2001,0.0,0.0,0.0,36.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
-M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,725.0,0.0,944.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,31.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,725.0,0.0,944.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,31.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,Yushimura_et_al_2001,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,4401.0,0.0,2068.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85869,-89.063259
 M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
 M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,47.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
@@ -100,14 +100,14 @@ M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,26418.0,
 M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,14.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
 M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
 M7.7_Subduction,Cuscatlán,Cuscatlán,,Yushimura_et_al_2001,0.0,0.0,0.0,236.0,0.0,0.0,DAMAGED_UNITS,13.85869,-89.063259
-M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,3579.0,0.0,1031.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,9372.0,0.0,2902.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,3579.0,0.0,1031.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,Yushimura_et_al_2001,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,9372.0,0.0,2902.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,Yushimura_et_al_2001,0.0,0.0,0.0,23.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,13783.0,0.0,3788.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
 M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
 M7.7_Subduction,San Vicente,San Vicente,,Yushimura_et_al_2001,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
@@ -153,14 +153,14 @@ M7.7_Subduction,San Francisco Menendez,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0
 M7.7_Subduction,San Lorenzo,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,126.0,0.0,3.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.026083,-89.784025
 M7.7_Subduction,El Refugio,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,787.0,0.0,235.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.975006,-89.705987
 M7.7_Subduction,El Refugio,Ahuachapán,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.975006,-89.705987
-M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,606.0,0.0,80.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.843012,-88.848917
-M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.843012,-88.848917
-M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.843012,-88.848917
+M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,606.0,0.0,80.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Ilobasco,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
 M7.7_Subduction,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,240.0,0.0,220.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.85238,-88.904781
 M7.7_Subduction,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.85238,-88.904781
 M7.7_Subduction,Tejutepeque,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.85238,-88.904781
-M7.7_Subduction,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.889157,-88.901909
-M7.7_Subduction,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.889157,-88.901909
+M7.7_Subduction,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
+M7.7_Subduction,Jutiapa,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.883292,-88.73831
 M7.7_Subduction,Dolores,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,200.0,0.0,1.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.777834,-88.566133
 M7.7_Subduction,Dolores,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.777834,-88.566133
 M7.7_Subduction,Dolores,Cabañas,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.777834,-88.566133
@@ -248,8 +248,8 @@ M7.7_Subduction,El Sauce,La Unión,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAM
 M7.7_Subduction,Intipucá,La Unión,,ProteccionCivil ,0.0,0.0,0.0,194.0,0.0,17.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.19588,-88.053727
 M7.7_Subduction,Intipucá,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.19588,-88.053727
 M7.7_Subduction,Intipucá,La Unión,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.19588,-88.053727
-M7.7_Subduction,Yayantique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,126.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.438943,-88.020533
-M7.7_Subduction,Yayantique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.438943,-88.020533
+M7.7_Subduction,Yayantique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,126.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.448822,-88.022978
+M7.7_Subduction,Yayantique,La Unión,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.448822,-88.022978
 M7.7_Subduction,Pasaquina,La Unión,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.584139,-87.837711
 M7.7_Subduction,Pasaquina,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.584139,-87.837711
 M7.7_Subduction,Pasaquina,La Unión,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.584139,-87.837711
@@ -288,18 +288,18 @@ M7.7_Subduction,Ciudad Arce,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.
 M7.7_Subduction,Quezaltepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,53.0,0.0,10.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.833727,-89.270854
 M7.7_Subduction,Quezaltepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.833727,-89.270854
 M7.7_Subduction,Quezaltepeque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.833727,-89.270854
-M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,410.0,0.0,859.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.587352,-89.235711
-M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.587352,-89.235711
-M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.587352,-89.235711
+M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,410.0,0.0,859.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
+M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
+M7.7_Subduction,Huizúcar,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
 M7.7_Subduction,Jayaque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,940.0,0.0,1923.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.674117,-89.43804
 M7.7_Subduction,Jayaque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.674117,-89.43804
 M7.7_Subduction,Jayaque,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.674117,-89.43804
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,409.0,0.0,783.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.744962,-89.361082
-M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,650.0,0.0,185.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.591431,-89.467144
-M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.591431,-89.467144
-M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.591431,-89.467144
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,409.0,0.0,783.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,La Libertad,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,650.0,0.0,185.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Chiltiupán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,Antiguo Cuscatlán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,18.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.672805,-89.246648
 M7.7_Subduction,Antiguo Cuscatlán,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.672805,-89.246648
 M7.7_Subduction,San Pablo Tacachico,La Libertad,,ProteccionCivil ,0.0,0.0,0.0,25.0,0.0,25.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.976186,-89.338984
@@ -415,9 +415,9 @@ M7.7_Subduction,Jocoro,Morazán,,ProteccionCivil ,0.0,0.0,0.0,7.0,0.0,0.0,DAMAGE
 M7.7_Subduction,El Congo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,770.0,0.0,1250.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.905341,-89.496389
 M7.7_Subduction,El Congo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.905341,-89.496389
 M7.7_Subduction,El Congo,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.905341,-89.496389
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,8689.0,0.0,886.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
-M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,49.0,0.0,0.0,DAMAGED_UNITS,13.972109,-89.56053
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,8689.0,0.0,886.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,24.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Santa Ana,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,49.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,Metapán,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,4.0,DAMAGED_UNITS_COLLAPSED_UNITS,14.332178,-89.448104
 M7.7_Subduction,Metapán,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.332178,-89.448104
 M7.7_Subduction,Metapán,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,14.332178,-89.448104
@@ -441,12 +441,12 @@ M7.7_Subduction,Santiago de la Frontera,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,
 M7.7_Subduction,Texistepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,16.0,0.0,0.0,DAMAGED_UNITS,14.124358,-89.49561
 M7.7_Subduction,Texistepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,14.124358,-89.49561
 M7.7_Subduction,Texistepeque,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,12.0,0.0,0.0,DAMAGED_UNITS,14.124358,-89.49561
-M7.7_Subduction,San Antonio Pajonal,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.188962,-89.557482
+M7.7_Subduction,San Antonio Pajonal,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.196597,-89.580945
 M7.7_Subduction,Masahuat,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.191426,-89.429723
 M7.7_Subduction,Santa Rosa Guachipilin,Santa Ana,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,14.20617,-89.351801
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3550.0,0.0,747.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
-M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.48039,-88.17722
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3550.0,0.0,747.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,San Miguel,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,El Tránsito,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,283.0,0.0,7.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.354978,-88.347224
 M7.7_Subduction,El Tránsito,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.354978,-88.347224
 M7.7_Subduction,San Rafael,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1418.0,0.0,609.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.378444,-88.354026
@@ -462,7 +462,7 @@ M7.7_Subduction,Nueva Guadalupe,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,515.0,0
 M7.7_Subduction,Nueva Guadalupe,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.532405,-88.350575
 M7.7_Subduction,Lolotique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,232.0,0.0,40.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.556114,-88.350891
 M7.7_Subduction,Lolotique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.556114,-88.350891
-M7.7_Subduction,Moncagua,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,40.0,0.0,5.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.53304,-88.2556
+M7.7_Subduction,Moncagua,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,40.0,0.0,5.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.48039,-88.17722
 M7.7_Subduction,Uluazapa,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,13.502166,-88.070951
 M7.7_Subduction,Uluazapa,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.502166,-88.070951
 M7.7_Subduction,San Jorge,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,320.0,0.0,24.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.414185,-88.343472
@@ -483,9 +483,9 @@ M7.7_Subduction,Sesori,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMA
 M7.7_Subduction,Chapeltique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,2.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.636629,-88.264007
 M7.7_Subduction,Chapeltique,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.636629,-88.264007
 M7.7_Subduction,Quelepa,San Miguel,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.51976,-88.233934
-M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,703.0,0.0,337.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.84323,-89.746472
-M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.84323,-89.746472
-M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.84323,-89.746472
+M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,703.0,0.0,337.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
+M7.7_Subduction,Juayúa,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Armenia,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,575.0,0.0,1961.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.745446,-89.500581
 M7.7_Subduction,Armenia,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.745446,-89.500581
 M7.7_Subduction,Armenia,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.745446,-89.500581
@@ -509,9 +509,9 @@ M7.7_Subduction,Santa Catarina Masahuat,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,
 M7.7_Subduction,Salcoatitán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,60.0,0.0,145.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.83356,-89.761291
 M7.7_Subduction,Salcoatitán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.83356,-89.761291
 M7.7_Subduction,Salcoatitán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.83356,-89.761291
-M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1001.0,0.0,189.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.616602,-89.828864
-M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.616602,-89.828864
-M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.616602,-89.828864
+M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1001.0,0.0,189.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.589797,-89.82976
+M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,6.0,0.0,0.0,DAMAGED_UNITS,13.589797,-89.82976
+M7.7_Subduction,Acajutla,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.589797,-89.82976
 M7.7_Subduction,Caluco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,402.0,0.0,231.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.725343,-89.661545
 M7.7_Subduction,Caluco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,10.0,0.0,0.0,DAMAGED_UNITS,13.725343,-89.661545
 M7.7_Subduction,Caluco,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,9.0,0.0,0.0,DAMAGED_UNITS,13.725343,-89.661545
@@ -527,8 +527,8 @@ M7.7_Subduction,Santa Isabel Ishuatán,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,1
 M7.7_Subduction,Santa Catarina Ishuatan,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,214.0,0.0,862.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Santa Catarina Ishuatan,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
 M7.7_Subduction,Santa Catarina Ishuatan,Sonsonate,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.71151,-89.660584
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1522.0,0.0,1031.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
-M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1522.0,0.0,1031.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,San Salvador,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,45.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,Rosario de Mora,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1839.0,0.0,18.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.574521,-89.205804
 M7.7_Subduction,Rosario de Mora,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.574521,-89.205804
 M7.7_Subduction,Santo Tomás,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,340.0,0.0,843.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.642991,-89.133566
@@ -537,9 +537,9 @@ M7.7_Subduction,San Jacinto,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,33.0,0.0,
 M7.7_Subduction,Mejicanos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1333.0,0.0,622.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.722484,-89.18699
 M7.7_Subduction,Mejicanos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.722484,-89.18699
 M7.7_Subduction,Mejicanos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.722484,-89.18699
-M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,405.0,0.0,104.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.722637,-89.170524
-M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.722637,-89.170524
-M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.722637,-89.170524
+M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,405.0,0.0,104.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.697629,-89.191156
+M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
+M7.7_Subduction,Ciudad Delgado,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,5.0,0.0,0.0,DAMAGED_UNITS,13.697629,-89.191156
 M7.7_Subduction,Cuscatancingo,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2334.0,0.0,1685.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.776137,-89.178493
 M7.7_Subduction,Cuscatancingo,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.776137,-89.178493
 M7.7_Subduction,Santiago Texacuangos,San Salvador,,ProteccionCivil ,0.0,0.0,0.0,34.0,0.0,228.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.643055,-89.117119
@@ -572,9 +572,9 @@ M7.7_Subduction,San Vicente,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,15.0,0.0,0
 M7.7_Subduction,Tecoluca,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,997.0,0.0,2827.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.53697,-88.781294
 M7.7_Subduction,Tecoluca,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.53697,-88.781294
 M7.7_Subduction,Tecoluca,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.53697,-88.781294
-M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,841.0,0.0,538.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.667922,-88.779621
-M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.667922,-88.779621
-M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.667922,-88.779621
+M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,841.0,0.0,538.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.527494,-88.739699
+M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
+M7.7_Subduction,Apastepeque,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.527494,-88.739699
 M7.7_Subduction,Guadalupe,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,356.0,0.0,200.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.618646,-88.879958
 M7.7_Subduction,Guadalupe,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,1.0,0.0,0.0,DAMAGED_UNITS,13.618646,-88.879958
 M7.7_Subduction,Guadalupe,San Vicente,,ProteccionCivil ,0.0,0.0,0.0,3.0,0.0,0.0,DAMAGED_UNITS,13.618646,-88.879958
@@ -606,9 +606,9 @@ M7.7_Subduction,Santiago de María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,23.0,
 M7.7_Subduction,San Agustín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,950.0,0.0,1116.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.430686,-88.593454
 M7.7_Subduction,San Agustín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,17.0,0.0,0.0,DAMAGED_UNITS,13.430686,-88.593454
 M7.7_Subduction,San Agustín,Usulután,,ProteccionCivil ,0.0,0.0,0.0,8.0,0.0,0.0,DAMAGED_UNITS,13.430686,-88.593454
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,5866.0,0.0,3746.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.43247,-88.539836
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
-M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,13.43247,-88.539836
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,5866.0,0.0,3746.0,DAMAGED_UNITS_COLLAPSED_UNITS,12.83,-88.79
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,29.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
+M7.7_Subduction,Usulután,Usulután,,ProteccionCivil ,0.0,0.0,0.0,22.0,0.0,0.0,DAMAGED_UNITS,12.83,-88.79
 M7.7_Subduction,Santa María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,753.0,0.0,275.0,DAMAGED_UNITS_COLLAPSED_UNITS,13.347564,-88.416395
 M7.7_Subduction,Santa María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,4.0,0.0,0.0,DAMAGED_UNITS,13.347564,-88.416395
 M7.7_Subduction,Santa María,Usulután,,ProteccionCivil ,0.0,0.0,0.0,2.0,0.0,0.0,DAMAGED_UNITS,13.347564,-88.416395
@@ -847,7 +847,7 @@ M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,
 M6.9_Kobe,"Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,Unknown,Building_Research_Institute_1996 - Survey Committee of Earthquake Damaged Buildings,118.0,0.0,3.0,4.0,2.0,2.0,UNKNOWN_MINOR_MIDDLE_SEVERE_COLLAPSE,34.687824,135.191696
 M6.9_Kobe,Akashi City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,303.0,0.0,10.0,0.0,2.0,X_SAFE_DAMAGED_FATAL,34.651818,134.995287
 M6.9_Kobe,"Tarumi-ku, Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,38.0,6327.0,0.0,224.0,0.0,274.0,X_SAFE_DAMAGED_FATAL,34.679642,135.172422
-M6.9_Kobe,Ashiya City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,14.0,612.0,0.0,31.0,0.0,24.0,X_SAFE_DAMAGED_FATAL,34.726365,135.304816
+M6.9_Kobe,Ashiya City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,14.0,612.0,0.0,31.0,0.0,24.0,X_SAFE_DAMAGED_FATAL,34.727021,135.304095
 M6.9_Kobe,Nishinomiya City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,6.0,2799.0,0.0,46.0,0.0,43.0,X_SAFE_DAMAGED_FATAL,34.732054,135.324474
 M6.9_Kobe,Takarazuka City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,506.0,0.0,7.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.799483,135.360153
 M6.9_Kobe,Itami City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,1.0,661.0,0.0,13.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.782478,135.417251
@@ -855,14 +855,14 @@ M6.9_Kobe,Amagasaki City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emerg
 M6.9_Kobe,Kawanishi City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,274.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.830183,135.417219
 M6.9_Kobe,Awaji City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,21.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.439694,134.914971
 M6.9_Kobe,Hokudan,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,20.0,0.0,2.0,0.0,2.0,X_SAFE_DAMAGED_FATAL,34.519668,134.888012
-M6.9_Kobe,Higashiura,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,25.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.541891,134.97752
+M6.9_Kobe,Higashiura,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,25.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.548478,134.986762
 M6.9_Kobe,Ichinomiya,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,24.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
 M6.9_Kobe,Tsuna,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,37.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
 M6.9_Kobe,Sumoto City,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,95.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.342951,134.895422
-M6.9_Kobe,Seidan,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,33.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.313162,134.753895
+M6.9_Kobe,Seidan,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,33.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.310545,134.748855
 M6.9_Kobe,Akashi City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,88.0,0.0,57.0,0.0,6.0,X_SAFE_DAMAGED_FATAL,34.651818,134.995287
 M6.9_Kobe,"Tarumi-ku, Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,14.0,1547.0,0.0,497.0,0.0,394.0,X_SAFE_DAMAGED_FATAL,34.679642,135.172422
-M6.9_Kobe,Ashiya City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,5.0,101.0,0.0,32.0,0.0,33.0,X_SAFE_DAMAGED_FATAL,34.726365,135.304816
+M6.9_Kobe,Ashiya City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,5.0,101.0,0.0,32.0,0.0,33.0,X_SAFE_DAMAGED_FATAL,34.727021,135.304095
 M6.9_Kobe,Nishinomiya City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,1000.0,0.0,200.0,0.0,114.0,X_SAFE_DAMAGED_FATAL,34.732054,135.324474
 M6.9_Kobe,Takarazuka City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,489.0,0.0,39.0,0.0,68.0,X_SAFE_DAMAGED_FATAL,34.799483,135.360153
 M6.9_Kobe,Itami City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,525.0,0.0,26.0,0.0,3.0,X_SAFE_DAMAGED_FATAL,34.782478,135.417251
@@ -870,14 +870,14 @@ M6.9_Kobe,Amagasaki City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emer
 M6.9_Kobe,Kawanishi City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,265.0,0.0,27.0,0.0,3.0,X_SAFE_DAMAGED_FATAL,34.830183,135.417219
 M6.9_Kobe,Awaji City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,4.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.439694,134.914971
 M6.9_Kobe,Hokudan,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,9.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.519668,134.888012
-M6.9_Kobe,Higashiura,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,3.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.541891,134.97752
+M6.9_Kobe,Higashiura,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,3.0,0.0,1.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.548478,134.986762
 M6.9_Kobe,Ichinomiya,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1.0,0.0,0.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
 M6.9_Kobe,Tsuna,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,24.0,0.0,4.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
 M6.9_Kobe,Sumoto City,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,95.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.342951,134.895422
-M6.9_Kobe,Seidan,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,9.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.313162,134.753895
+M6.9_Kobe,Seidan,Hyogo,S (Steel),Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,9.0,0.0,0.0,0.0,0.0,X_SAFE_DAMAGED_FATAL,34.310545,134.748855
 M6.9_Kobe,Akashi City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,147.0,0.0,572.0,0.0,84.0,X_SAFE_DAMAGED_FATAL,34.651818,134.995287
 M6.9_Kobe,"Tarumi-ku, Suma-ku, Nagata-ku,Hyogo-ku, Chuo-ku, Nada-ku, Higashinada-ku",Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,10.0,1973.0,0.0,2624.0,0.0,3312.0,X_SAFE_DAMAGED_FATAL,34.679642,135.172422
-M6.9_Kobe,Ashiya City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,16.0,53.0,0.0,47.0,0.0,132.0,X_SAFE_DAMAGED_FATAL,34.726365,135.304816
+M6.9_Kobe,Ashiya City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,16.0,53.0,0.0,47.0,0.0,132.0,X_SAFE_DAMAGED_FATAL,34.727021,135.304095
 M6.9_Kobe,Nishinomiya City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,6.0,589.0,0.0,596.0,0.0,840.0,X_SAFE_DAMAGED_FATAL,34.732054,135.324474
 M6.9_Kobe,Takarazuka City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,437.0,0.0,342.0,0.0,148.0,X_SAFE_DAMAGED_FATAL,34.799483,135.360153
 M6.9_Kobe,Itami City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,352.0,0.0,221.0,0.0,50.0,X_SAFE_DAMAGED_FATAL,34.782478,135.417251
@@ -885,19 +885,19 @@ M6.9_Kobe,Amagasaki City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency
 M6.9_Kobe,Kawanishi City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1192.0,0.0,639.0,0.0,95.0,X_SAFE_DAMAGED_FATAL,34.830183,135.417219
 M6.9_Kobe,Awaji City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,4.0,0.0,0.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.439694,134.914971
 M6.9_Kobe,Hokudan,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,0.0,0.0,4.0,0.0,9.0,X_SAFE_DAMAGED_FATAL,34.519668,134.888012
-M6.9_Kobe,Higashiura,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,2.0,0.0,6.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.541891,134.97752
+M6.9_Kobe,Higashiura,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,2.0,0.0,6.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.548478,134.986762
 M6.9_Kobe,Ichinomiya,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,1.0,0.0,0.0,0.0,3.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
 M6.9_Kobe,Tsuna,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,52.0,0.0,31.0,0.0,25.0,X_SAFE_DAMAGED_FATAL,34.447296,134.875921
 M6.9_Kobe,Sumoto City,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,119.0,0.0,27.0,0.0,2.0,X_SAFE_DAMAGED_FATAL,34.342951,134.895422
-M6.9_Kobe,Seidan,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,2.0,0.0,1.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.313162,134.753895
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Modern Timber Frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,13.0,5.0,1.0,3.0,1.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Shinkabe/Okabe Traditional Timber Frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,1.0,1.0,4.0,9.0,43.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Structural Masonry,EEFIT report + Cambridge Earthquake Impact Database,0.0,0.0,0.0,0.0,0.0,1.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-5 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (pre-1981),EEFIT report + Cambridge Earthquake Impact Database,0.0,19.0,2.0,1.0,1.0,0.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,6-14 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (1981-1994),EEFIT report + Cambridge Earthquake Impact Database,0.0,15.0,1.0,2.0,4.0,2.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,3-7 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (1981-1994),EEFIT report + Cambridge Earthquake Impact Database,0.0,27.0,5.0,3.0,2.0,6.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-6 storey Steel Moment Resisting Frame (pre &,EEFIT report + Cambridge Earthquake Impact Database,0.0,4.0,2.0,2.0,3.0,4.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
-M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-3 storey Light Metal Frame (pre &,EEFIT report + Cambridge Earthquake Impact Database,0.0,7.0,1.0,6.0,6.0,5.0,Unknown_D0_D1_D2_D3_D4_D5,34.72921,135.314645
+M6.9_Kobe,Seidan,Hyogo,Wood,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,2.0,0.0,1.0,0.0,1.0,X_SAFE_DAMAGED_FATAL,34.310545,134.748855
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Modern Timber Frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,13.0,5.0,1.0,3.0,1.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Shinkabe/Okabe Traditional Timber Frame,EEFIT report + Cambridge Earthquake Impact Database,0.0,1.0,1.0,4.0,9.0,43.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,Structural Masonry,EEFIT report + Cambridge Earthquake Impact Database,0.0,0.0,0.0,0.0,0.0,1.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-5 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (pre-1981),EEFIT report + Cambridge Earthquake Impact Database,0.0,19.0,2.0,1.0,1.0,0.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,6-14 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (1981-1994),EEFIT report + Cambridge Earthquake Impact Database,0.0,15.0,1.0,2.0,4.0,2.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,3-7 storey Reinforced Concrete Moment Resistant Frame with Shear Walls (1981-1994),EEFIT report + Cambridge Earthquake Impact Database,0.0,27.0,5.0,3.0,2.0,6.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-6 storey Steel Moment Resisting Frame (pre &,EEFIT report + Cambridge Earthquake Impact Database,0.0,4.0,2.0,2.0,3.0,4.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
+M6.9_Kobe,"Nishinomiya City, Ashiya City",Hyogo,2-3 storey Light Metal Frame (pre &,EEFIT report + Cambridge Earthquake Impact Database,0.0,7.0,1.0,6.0,6.0,5.0,Unknown_D0_D1_D2_D3_D4_D5,34.729538,135.314285
 M6.9_Kobe,Tarumi-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,6.0,789.0,0.0,13.0,0.0,12.0,X_SAFE_DAMAGED_FATAL,34.630552,135.056782
 M6.9_Kobe,Suma-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,2.0,336.0,0.0,17.0,0.0,24.0,X_SAFE_DAMAGED_FATAL,34.658631,135.133538
 M6.9_Kobe,Nagata-ku,Hyogo,CR/LFINF,Building_Research_Institute_1996 - Emergency Risk Assessment,0.0,386.0,0.0,21.0,0.0,28.0,X_SAFE_DAMAGED_FATAL,34.66568,135.150866
@@ -998,10 +998,10 @@ M9.1_Tohoku,Hitachi City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transp
 M9.1_Tohoku,Hitachi City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,429.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.556896,140.62645
 M9.1_Tohoku,Hitachi City,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,22.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.556896,140.62645
 M9.1_Tohoku,Hitachi City,Ibaraki,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",78.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.556896,140.62645
-M9.1_Tohoku,Hitachinaka City,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",40.0,0.0,9.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.395214,140.535648
-M9.1_Tohoku,Hitachinaka City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,3.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.395214,140.535648
-M9.1_Tohoku,Hitachinaka City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",19.0,0.0,829.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.395214,140.535648
-M9.1_Tohoku,Hitachinaka City,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",12.0,0.0,24.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.395214,140.535648
+M9.1_Tohoku,Hitachinaka City,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",40.0,0.0,9.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.394968,140.535599
+M9.1_Tohoku,Hitachinaka City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,3.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.394968,140.535599
+M9.1_Tohoku,Hitachinaka City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",19.0,0.0,829.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.394968,140.535599
+M9.1_Tohoku,Hitachinaka City,Ibaraki,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",12.0,0.0,24.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.394968,140.535599
 M9.1_Tohoku,Hokota City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,1.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.229593,140.534459
 M9.1_Tohoku,Hokota City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,13.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.229593,140.534459
 M9.1_Tohoku,Ichinomiya-machi,Chiba,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,21.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.372802,140.368662
@@ -1134,16 +1134,16 @@ M9.1_Tohoku,Soma City,Fukushima,Steel,"Ministry of Land, Infrastructure, Transpo
 M9.1_Tohoku,Soma City,Fukushima,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",142.0,0.0,222.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,37.796658,140.919503
 M9.1_Tohoku,Soma City,Fukushima,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,23.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,37.796658,140.919503
 M9.1_Tohoku,Soma City,Fukushima,Unknown ,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",23.0,0.0,10.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,37.796658,140.919503
-M9.1_Tohoku,Sosa City,Chiba,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,2.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.707736,140.563918
-M9.1_Tohoku,Sosa City,Chiba,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,53.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.707736,140.563918
-M9.1_Tohoku,Sosa City,Chiba,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,1.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.707736,140.563918
+M9.1_Tohoku,Sosa City,Chiba,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,2.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.707884,140.564226
+M9.1_Tohoku,Sosa City,Chiba,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,53.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.707884,140.564226
+M9.1_Tohoku,Sosa City,Chiba,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,1.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,35.707884,140.564226
 M9.1_Tohoku,Tagajo City,Miyagi,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,16.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,38.291806,141.004794
 M9.1_Tohoku,Tagajo City,Miyagi,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,15.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,38.291806,141.004794
 M9.1_Tohoku,Tagajo City,Miyagi,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,96.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,38.291806,141.004794
 M9.1_Tohoku,Tagajo City,Miyagi,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,48.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,38.291806,141.004794
-M9.1_Tohoku,Takahagi City,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,4.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.71274,140.711411
-M9.1_Tohoku,Takahagi City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,3.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.71274,140.711411
-M9.1_Tohoku,Takahagi City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,21.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.71274,140.711411
+M9.1_Tohoku,Takahagi City,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,4.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.719976,140.715841
+M9.1_Tohoku,Takahagi City,Ibaraki,Steel,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,3.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.719976,140.715841
+M9.1_Tohoku,Takahagi City,Ibaraki,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,21.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.719976,140.715841
 M9.1_Tohoku,Tanohata-mura,Iwate,Wooden,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,8.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,39.930467,141.888963
 M9.1_Tohoku,Tanohata-mura,Iwate,Prefabricated Structures,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",0.0,0.0,2.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,39.930467,141.888963
 M9.1_Tohoku,Tokai-mura,Ibaraki,CR/LFINF,"Ministry of Land, Infrastructure, Transport and Tourism (MLIT) + Cambridge Earthquake Impact Database",5.0,0.0,0.0,0.0,0.0,0.0,UNKNOWN_PARTIAL_DAMAGE,36.472661,140.566211
@@ -1202,10 +1202,10 @@ M9.1_Tohoku,Okuma-machi,Fukushima,,Fire and Disaster Management Agency (FDMA) + 
 M9.1_Tohoku,Naraha-machi,Fukushima,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,50.0,COMPLETE_DESTRUCTION_OR_MISSING,37.282609,140.993345
 M9.1_Tohoku,Iwaki City,Fukushima,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,6585.0,COMPLETE_DESTRUCTION_OR_MISSING,37.01279,140.848444
 M9.1_Tohoku,Kitaibaraki City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,339.0,COMPLETE_DESTRUCTION_OR_MISSING,36.840214,140.785955
-M9.1_Tohoku,Takahagi City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,131.0,COMPLETE_DESTRUCTION_OR_MISSING,36.71274,140.711411
+M9.1_Tohoku,Takahagi City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,131.0,COMPLETE_DESTRUCTION_OR_MISSING,36.719976,140.715841
 M9.1_Tohoku,Hitachi City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,403.0,COMPLETE_DESTRUCTION_OR_MISSING,36.556896,140.62645
 M9.1_Tohoku,Tokai-mura,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,56.0,COMPLETE_DESTRUCTION_OR_MISSING,36.472661,140.566211
-M9.1_Tohoku,Hitachinaka City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,79.0,COMPLETE_DESTRUCTION_OR_MISSING,36.395214,140.535648
+M9.1_Tohoku,Hitachinaka City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,79.0,COMPLETE_DESTRUCTION_OR_MISSING,36.394968,140.535599
 M9.1_Tohoku,Oarai-machi,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,10.0,COMPLETE_DESTRUCTION_OR_MISSING,36.313338,140.574722
 M9.1_Tohoku,Hokota City,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,96.0,COMPLETE_DESTRUCTION_OR_MISSING,36.229593,140.534459
 M9.1_Tohoku,Kajima,Ibaraki,,Fire and Disaster Management Agency (FDMA) + Nishiyama_et_al_2011,0.0,0.0,0.0,0.0,0.0,368.0,COMPLETE_DESTRUCTION_OR_MISSING,36.314032,140.57355
@@ -1242,7 +1242,7 @@ M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.
 M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,166.0,380.0,40.0,8.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODARATE_DAMAGE_DS3_EXTENSIVE_DS4_COMPLETE,45.365844,15.657521
 M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,205.0,569.0,118.0,41.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODARATE_DAMAGE_DS3_EXTENSIVE_DS4_COMPLETE,45.365844,15.657521
 M5.1_Zagreb,Croatia,,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,0.0,909.0,0.0,0.0,DAMAGED_UNITS,45.365844,15.657521
-M5.1_Zagreb,City of Zagreb,City of Zagreb,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,17166.0,39977.0,4472.0,1173.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.80395,15.952725
+M5.1_Zagreb,City of Zagreb,City of Zagreb,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,17166.0,39977.0,4472.0,1173.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.801101,15.93889
 M5.1_Zagreb,Zagreb County,Zagreb County,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,388.0,833.0,26.0,31.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.740272,16.072248
 M5.1_Zagreb,Krapina-Zagorje County,Krapina-Zagorje County,,Government of Croatia: https://www.oporavak-i-pripravnost.hr/UserDocsImages//dokumenti/RDNA_2021_07_01_web_ENG.pdf,0.0,0.0,603.0,1347.0,102.0,39.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,46.224714,15.679292
 M6.3_Petrijna,Croatia,,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,24243.0,58765.0,7494.0,2785.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DAMAGE_DS3_EXTENSIVE_DS4_COMPLETE,45.365844,15.657521
@@ -1254,12 +1254,12 @@ M6.3_Petrijna,Sisak-Moslavina County,Sisak-Moslavina County,,Government of Croat
 M6.3_Petrijna,Zagreb County,Zagreb County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,2079.0,4909.0,574.0,177.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.740272,16.072248
 M6.3_Petrijna,Karlovac County,Karlovac County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,1130.0,2513.0,218.0,35.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.489252,15.54863
 M6.3_Petrijna,Krapina-Zagorje County,Krapina-Zagorje County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,367.0,847.0,84.0,29.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,46.224714,15.679292
-M6.3_Petrijna,City of Zagreb,City of Zagreb,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,274.0,672.0,101.0,23.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.80395,15.952725
+M6.3_Petrijna,City of Zagreb,City of Zagreb,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,274.0,672.0,101.0,23.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.801101,15.93889
 M6.3_Petrijna,Sisak-Moslavina County,Sisak-Moslavina County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,77.0,186.0,18.0,14.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.48763,16.372819
 M6.3_Petrijna,Zagreb County,Zagreb County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,52.0,113.0,7.0,2.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.740272,16.072248
 M6.3_Petrijna,Karlovac County,Karlovac County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,38.0,78.0,0.0,2.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.489252,15.54863
 M6.3_Petrijna,Krapina-Zagorje County,Krapina-Zagorje County,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,39.0,82.0,3.0,1.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,46.224714,15.679292
-M6.3_Petrijna,City of Zagreb,City of Zagreb,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,17.0,35.0,1.0,0.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.80395,15.952725
+M6.3_Petrijna,City of Zagreb,City of Zagreb,,Government of Croatia: https://documents1.worldbank.org/curated/en/311901608097332728/pdf/Croatia-Earthquake-Rapid-Damage-and-Needs-Assessment-2020.pdf,0.0,0.0,17.0,35.0,1.0,0.0,LIGHTLY_DAMAGED_DAMAGED_UNITS_DS2_MODERATE_DS3_EXTENSIVE_DS4_COMPLETE,45.801101,15.93889
 M6.8_Cyprus,Paphos,Paphos,,"Kalogeras, Ioannis & Stavrakakis, G. & Solomi, K.. (1999). The October 9,1996 earthquake in Cyprus: Seismological, macroseismic and strong motion data. Annals of Geophysics. 42. 10.4401/ag-3702. ",0.0,0.0,1700.0,5200.0,1800.0,500.0,LIGHT_DAMAGE_DAMAGED_UNITS_DS2_MODERATE_HEAVY_DAMAGE_DS3_EXTENSIVE_DS4_COMPLETE,34.774399,32.423159
 M6.8_Cyprus,Limassol,Limassol,,"Kalogeras, Ioannis & Stavrakakis, G. & Solomi, K.. (1999). The October 9,1996 earthquake in Cyprus: Seismological, macroseismic and strong motion data. Annals of Geophysics. 42. 10.4401/ag-3702. ",0.0,0.0,3000.0,8000.0,2000.0,500.0,LIGHT_DAMAGE_DAMAGED_UNITS_DS2_MODERATE_HEAVY_DAMAGE_DS3_EXTENSIVE_DS4_COMPLETE,34.68529,33.033266
 M6.8_Cyprus,Larnaka,Larnaka,,"Kalogeras, Ioannis & Stavrakakis, G. & Solomi, K.. (1999). The October 9,1996 earthquake in Cyprus: Seismological, macroseismic and strong motion data. Annals of Geophysics. 42. 10.4401/ag-3702. ",0.0,0.0,300.0,700.0,100.0,10.0,LIGHT_DAMAGE_DAMAGED_UNITS_DS2_MODERATE_HEAVY_DAMAGE_DS3_EXTENSIVE_DS4_COMPLETE,34.92361,33.623618
